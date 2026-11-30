@@ -1,5 +1,6 @@
 /research-challenge-02-submission.zip
 /RL_Research_Challenge_02_STUDENT_EN.zip
+/docs/papers/*.pdf
 __pycache__/
 *.py[cod]
 .venv/
