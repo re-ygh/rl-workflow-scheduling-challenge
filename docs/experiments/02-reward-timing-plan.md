@@ -1,6 +1,6 @@
 # آزمایش ۰۲ · زمان ثبت دیرکرد در پاداش آموزش
 
-تاریخ ثبت و پایلوت: ۳۰ نوامبر ۲۰۲۶. وضعیت: پیاده‌سازی و پایلوت توسعه انجام شده‌اند.
+تاریخ ثبت و پایلوت: ۳۰ نوامبر ۲۰۲۶. وضعیت: پایلوت و بنچمارک رسمی اجرا و بازپخش شدند.
 
 ## سؤال و طرح مقایسه
 
@@ -35,3 +35,44 @@ python -B deadline_priority.py run --pilot --episodes 20 --workers 1 --variants 
 - نسخهٔ سیاست، تنزیل، داده‌ها، موعدها و ارزیاب از پایلوت به بنچمارک منتقل شوند. سه مجموعهٔ ۴۵تایی با `benchmark.batch_validate` ارزیابی شوند.
 - چهار معیار در واحد خام، درصد تغییر در صورت داشتن مخرج مثبت، و هزینهٔ محاسبات گزارش شوند. برای ۳۰ گراف مصنوعی از اختلاف جفتی، بازهٔ بوت‌استرپ طبقه‌بندی‌شدهٔ ۹۵٪ و آزمون Wilcoxon با تصحیح Holm روی چهار معیار استفاده شود. برای هر گراف علمی، پنج بذر توصیفی‌اند.
 - داده‌های رسمی قبلاً در آزمایش ۱ بررسی شده‌اند و مشاهدهٔ همان نتایج انگیزهٔ آزمایش ۲ بوده است. مقایسه روی این بنچمارک اکتشافی است. برای ادعای تعمیم، یک مجموعهٔ دست‌نخورده و پروتکل ازپیش‌ثبت‌شده لازم است.
+
+## دستور بازتولید بنچمارک
+
+دستورها از پوشهٔ `deadline-priority-experiment` و با Python و وابستگی‌های ثبت‌شده اجرا می‌شوند. هر شبیه‌سازی از همان مجموعهٔ ۳۳ گراف و موعدهای رسمی استفاده می‌کند.
+
+```powershell
+$runs = 'local-runs/reward-timing/official'
+python -B deadline_priority.py run --episodes 20 --workers 12 --variants full untrained --tardiness-reward assignment --output "$runs/assignment"
+python -B deadline_priority.py run --episodes 20 --workers 12 --variants full --tardiness-reward interval --output "$runs/interval"
+python -B -m benchmark.batch_validate --schedules "$runs/assignment/schedules" --output "$runs/assignment/validated_metrics.csv"
+python -B -m benchmark.batch_validate --schedules "$runs/interval/schedules" --output "$runs/interval/validated_metrics.csv"
+python -B -m benchmark.batch_validate --schedules "$runs/assignment/ablations/untrained" --output "$runs/assignment/validated_untrained.csv"
+python -B compare_reward_timing.py --runs "$runs" --output reward-timing-results/official
+```
+
+ابزار مقایسه شناسهٔ نمونه، گروه، بذر، بودجه و تطابق معیارهای ثبت‌شده با بازپخش را در هر سه حالت کنترل می‌کند. جدول اجراها هزینهٔ محاسبات را ثبت می‌کند. زمان اجرا به سخت‌افزار و تعداد کارگرها وابسته است.
+
+## نتیجه روی بنچمارک رسمی
+
+نسخهٔ اجرا `469a315` بود. هر ۱۳۵ زمان‌بندی در سه اجرای مستقل `batch_validate` پذیرفته شد. برای هر حالت آموزش‌دیده، ۷۵۰٬۰۰۰ گام شبیه‌ساز و ۱۲٬۰۰۰ به‌روزرسانی انجام شد. در ممیزی ۷۵٬۰۰۰ تصمیم دو حالت آموزش‌دیده، همهٔ جفت‌های مجاز امتیاز داشتند و جفت انتخاب‌شده در هر تصمیم دارای بیشترین امتیاز بود. [محیط اجرا](../../deadline-priority-experiment/reward-timing-results/official/environment.json) · [پوشش تخصیصی](../../deadline-priority-experiment/reward-timing-results/official/action_coverage_assignment.csv) · [پوشش بازه‌ای](../../deadline-priority-experiment/reward-timing-results/official/action_coverage_interval.csv)
+
+جدول، درصد بهبود میانگین گروه با پاداش بازه‌ای نسبت به پاداش تخصیصی بازآموزی‌شده را نشان می‌دهد. مقدار مثبت یعنی معیار کمتر شده است.
+
+| گروه | زمان اتمام | انرژی | هزینه | دیرکرد |
+|---|---:|---:|---:|---:|
+| S1 | +۰٫۱۸٪ | +۰٫۱۴٪ | −۰٫۱۶٪ | +۶۷٫۴۴٪ |
+| S2 | +۰٫۴۳٪ | +۰٫۲۹٪ | −۰٫۰۴٪ | +۹۶٫۵۱٪ |
+| S3 | +۰٫۰۱٪ | +۰٫۰۲٪ | +۰٫۰۱٪ | +۶۶٫۷۸٪ |
+| CyberShake | −۰٫۸۵٪ | −۰٫۶۱٪ | +۰٫۰۱٪ | +۹۷٫۷۴٪ |
+| Inspiral | −۰٫۳۲٪ | −۰٫۲۱٪ | +۰٫۰۲٪ | +۹۸٫۰۲٪ |
+| Montage | +۳٫۸۲٪ | +۲٫۷۷٪ | −۰٫۰۱٪ | +۹۳٫۳۲٪ |
+
+دیرکرد در ۲۹ گراف از ۳۰ گراف مصنوعی کاهش یافت. میانگین بهبود درصدی جفت‌ها ۷۷٫۴٪ و میانهٔ آن ۹۴٫۷٪ بود. بازهٔ بوت‌استرپ ۹۵٪ برای میانگین بهبود درصدی ۶۷٫۳٪ تا ۸۶٫۷٪ و مقدار `p` پس از تصحیح Holm برابر `5.22e-8` بود. سه معیار دیگر در تحلیل جفتی به آستانهٔ ۰٫۰۵ نرسیدند. در مقایسهٔ توصیفی با کنترل بدون آموزش، دیرکرد بازه‌ای در پنج گروه کمتر بود. در Montage میانگین آن ۵۸۱٫۳۰ ثانیه و برای کنترل ۲۰۵٫۵۰ ثانیه بود. [آمار جفتی](../../deadline-priority-experiment/reward-timing-results/official/paired_synthetic.csv) · [میانگین و انحراف معیار گروه‌ها](../../deadline-priority-experiment/reward-timing-results/official/groups.csv)
+
+مجموع زمان آموزش ثبت‌شده در رکوردهای تک‌اجرا برای حالت تخصیصی ۱٬۱۳۴٫۳ و برای حالت بازه‌ای ۱٬۱۵۰٫۲ ثانیه بود. زمان‌های تک‌اجرا روی یک میزبان و با ۱۲ کارگر ثبت شدند و جمع آن‌ها با زمان سپری‌شدهٔ اجرای دسته‌ای فرق دارد. [رکورد هر اجرا](../../deadline-priority-experiment/reward-timing-results/official/runs.csv)
+
+این نتیجهٔ اکتشافی در مدل اولویت موعد به دست آمد. تعمیم به گراف‌های جدید به ارزیابی مستقل نیاز دارد. مقایسهٔ جفتی با DAQ-TORL به زمان‌بندی‌های تک‌اجرای مرجع و بازپخش آن‌ها نیاز دارد. پنج بذر هر گراف علمی به‌صورت توصیفی تفسیر می‌شوند.
+
+بازآموزی حالت تخصیصی در ۴۱ مورد از ۴۵ اجرا با جدول آرشیوی آزمایش ۱ در تلرانس بازپخش برابر بود. چهار مورد متفاوت همگی از Inspiral بودند. برای بررسی اثر تغییر کد، هر پنج بذر Inspiral را با کد `242a28c` و وابستگی‌های همین محیط دوباره اجرا کردیم. هر پنج CSV زمان‌بندی با اجرای تخصیصی جدید بایت‌به‌بایت برابر بودند. علت تفاوت با بخشی از آرشیو مشخص نشد. مقایسهٔ اصلی این آزمایش از بازآموزی هم‌محیط استفاده می‌کند.
+
+زمان‌بندی‌های قابل بازپخش در سه پوشهٔ داخل [آرشیو](../../deadline-priority-experiment/reward-timing-results/official/schedules.zip) آمده‌اند. پس از باز کردن آرشیو، هر پوشه را به `benchmark.batch_validate --schedules` بدهید. مدل‌ها، رکوردهای خام آموزش و ردپاها با دستورهای بازتولید در `local-runs/reward-timing/official` ایجاد می‌شوند. بررسی ردپا از `diagnose.check_traces` روی پوشهٔ هر حالت آموزش‌دیده استفاده می‌کند.
