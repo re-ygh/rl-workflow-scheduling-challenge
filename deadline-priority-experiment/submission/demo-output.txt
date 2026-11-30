@@ -1,0 +1,15 @@
+Decision 170 at simulated time 30735.027 s
+9 feasible pairs, 9 scored, 0 masked
+Weights M/E/C/L: 0.093 0.085 0.089 0.733
+task/VM | score | latest child delay (s) | mean child tardiness (s) | occupancy penalty (s)
+Selected     T380/VM_C1 | -4.7271 | 1140.8343 | 10766.3395 | 41.6984
+Alternative  T380/VM_F3 | -4.9103 | 1823.4868 | 11448.9919 | 0.0000
+
+Schedule replay passed. Physical outcomes:
+{
+  "makespan_s": 137920.0540525581,
+  "energy_j": 180803126.70088848,
+  "cost_cents": 1811441.1344769774,
+  "sla_tardiness_s": 2926498.1696641515,
+  "assignments": 750
+}

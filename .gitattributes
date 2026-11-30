@@ -1,0 +1,7 @@
+# Preserve the instructor's recorded hashes on Windows and Linux.
+docs/course/** -text
+deadline-priority-experiment/benchmark/** -text
+deadline-priority-experiment/data/** -text
+deadline-priority-experiment/deadlines/** -text
+deadline-priority-experiment/smoke_test.py -text
+deadline-priority-experiment/tests/test_environment.py -text

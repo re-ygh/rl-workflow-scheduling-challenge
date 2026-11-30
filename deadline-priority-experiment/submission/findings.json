@@ -1,0 +1,48 @@
+{
+  "runs": {
+    "full": 45,
+    "no_forecast": 45,
+    "fixed_weights": 45,
+    "simple_forecast": 45,
+    "untrained": 45
+  },
+  "decisions": 37500,
+  "pairs": 3380315,
+  "max_pairs": 1603,
+  "occupancy_positive_pairs": 42493,
+  "occupancy_positive_events": 4999,
+  "full_actor_forecast_zeroed_choice_changes": 6425,
+  "median_weight_ranges": {
+    "M": 0.16036304181240907,
+    "E": 0.11571619665124412,
+    "C": 0.10782238583402468,
+    "L": 0.36072230276876144
+  },
+  "diagnostic_forks": 72,
+  "diagnostic_steps": 1755,
+  "diagnostic_observed": 29,
+  "diagnostic_observed_prediction_changes": 1,
+  "forecast_errors": {
+    "full_s": {
+      "mae": 1051.4432281529514,
+      "median_absolute_error": 550.6929442572873,
+      "bias": -1051.4432281529514,
+      "error_p10_p90": [
+        -1920.9765803633634,
+        -2.1539533272502025
+      ]
+    },
+    "simple_s": {
+      "mae": 1058.2488350440503,
+      "median_absolute_error": 550.6929442572873,
+      "bias": -1058.2488350440503,
+      "error_p10_p90": [
+        -2043.203835003139,
+        -2.1539533272502025
+      ]
+    }
+  },
+  "paper_positive_cells": 12,
+  "paper_top_cells": 1,
+  "verified_daq_comparison": false
+}

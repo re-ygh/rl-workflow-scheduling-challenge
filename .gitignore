@@ -1,0 +1,9 @@
+/research-challenge-02-submission.zip
+/RL_Research_Challenge_02_STUDENT_EN.zip
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.local
+/deadline-priority-experiment/local-runs/

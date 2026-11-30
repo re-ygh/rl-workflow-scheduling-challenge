@@ -1,0 +1,9 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "logical_cpus": 16,
+  "workers": 8,
+  "python": "3.13.17",
+  "numpy": "2.2.6",
+  "accelerator": "none"
+}
