@@ -11,10 +11,13 @@ from benchmark import replay_schedule
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stem",default="s1_big_tasks500_vms5_ccr1p0_rep1__seed42")
+    parser.add_argument("--study",choices=("queue","pressure"),default="pressure")
     args=parser.parse_args()
+    if args.study == "pressure":
+        import queue_pressure
     stem=args.stem
     instance=stem.split("__seed")[0]
-    out=ROOT/"queue-results"
+    out=ROOT/(args.study+"-results")
     with TemporaryDirectory() as directory:
         params=argparse.Namespace(model=out/"models/full"/(stem+".npz"),
             deadlines=ROOT/"deadlines"/(instance+".csv"),instance=ROOT/"data"/(instance+".json"),
@@ -29,4 +32,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
