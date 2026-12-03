@@ -20,3 +20,5 @@
 کارهای بعدی، دریافت مرجع DAQ-TORL، سنجش سازوکار روی داده‌های دست‌نخورده و تکمیل شواهد اجزای روش برای مقاله‌اند. [مسیر پژوهش](RESEARCH_ROADMAP.md)
 
 2026-12-04 — Ready-queue displacement pilot completed. Four development configurations at 20 episodes selected discount 0.96 and initial penalty 4. Official settings frozen. See [experiment 03](experiments/03-ready-queue-displacement.md).
+
+2026-12-04 — Displacement alone had mixed official outcomes. A second development sweep selected penalty 4 for a finish-gap feature weighted by exposed ready deadlines. See [experiment 04](experiments/04-ready-deadline-exposure.md).
