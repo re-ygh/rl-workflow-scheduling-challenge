@@ -18,3 +18,5 @@
 مقایسهٔ آماری جفتی با DAQ-TORL به نتایج تک‌اجرای آن از همان ارزیاب نیاز دارد. بستهٔ استاد فعلاً میانگین‌های چاپ‌شده در مقاله را در اختیارمان می‌گذارد. شرط ممتاز پروژه بهبود بیش از ۵٪ در هر چهار معیار و هر شش گروه نسبت به مرجع معتبر است. [صورت پروژه](course/RL_Research_Challenge.pdf) · [پروتکل](course/BENCHMARK_PROTOCOL.md)
 
 کارهای بعدی، دریافت مرجع DAQ-TORL، سنجش سازوکار روی داده‌های دست‌نخورده و تکمیل شواهد اجزای روش برای مقاله‌اند. [مسیر پژوهش](RESEARCH_ROADMAP.md)
+
+2026-12-04 — Ready-queue displacement pilot completed. Four development configurations at 20 episodes selected discount 0.96 and initial penalty 4. Official settings frozen. See [experiment 03](experiments/03-ready-queue-displacement.md).
