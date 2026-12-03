@@ -14,3 +14,5 @@ python -B pressure_evaluate.py
 
 For the no-forecast and no-displacement controls, both the feature encoder and the actor of the follow-up return the exact corresponding experiment 03 representation and coefficients. Those matched 20-episode runs are shared. The independent command to retrain them is the same training command with --variants no_forecast no_displacement and a fresh output directory. Each run and control has the same instance and seed on both sides. Schedules and data are in pressure-results.
 
+
+Prospective secondary replication fixed before running: eight layered DAGs with seeds 15011–15018, task counts 80, 110, 140 and 170 repeated twice, communication multipliers 2, 8, 20, 80 rotated for the second block. Compare frozen exposure and prior interval actors at 20 episodes. Report all four metrics descriptively. Use python -B pressure_replication.py. Outputs are in pressure-replication. These workflows share the development generator.
