@@ -113,6 +113,38 @@ def paired(rows, comparator, rng):
     return output
 
 
+def ablation_comparison(rows):
+    full = {key(row): row for row in rows if row["variant"] == "full"}
+    controls = sorted({row["variant"] for row in rows if row["variant"].startswith("no_")
+                       or row["variant"] in ("fixed_preferences", "untrained")})
+    for variant in controls:
+        control = {key(row): row for row in rows if row["variant"] == variant}
+        matched = sorted(full.keys() & control.keys())
+        groups = sorted({full[item]["group"] for item in matched})
+        for group in groups:
+            samples = [item for item in matched if full[item]["group"] == group]
+            for metric in METRICS:
+                primary = [float(full[k][metric]) for k in samples]
+                ablation = [float(control[k][metric]) for k in samples]
+                yield {"variant": variant, "group": group, "metric": metric, "matched_runs": len(samples),
+                       "full_mean": mean(primary), "full_sd": stdev(primary) if len(samples) > 1 else None,
+                       "ablation_mean": mean(ablation), "ablation_sd": stdev(ablation) if len(samples) > 1 else None,
+                       "raw_full_reduction": mean(ablation) - mean(primary),
+                       "full_gain_pct": gain(mean(ablation), mean(primary))}
+
+
+def instance_table(rows):
+    primary = [row for row in rows if row["variant"] == "full"]
+    for instance in sorted({row["instance"] for row in primary}):
+        repeated = [row for row in primary if row["instance"] == instance]
+        record = {"instance": instance, "group": repeated[0]["group"], "seeds": len(repeated)}
+        for metric in METRICS:
+            values = [float(row[metric]) for row in repeated]
+            record[f"{metric}_mean"] = mean(values)
+            record[f"{metric}_sd"] = stdev(values) if len(values) > 1 else None
+        yield record
+
+
 def forecast_stats(path):
     bins = {phase: [] for phase in ("all", "early", "middle", "late")}
     with gzip.open(path, "rt", encoding="utf-8") as file:
@@ -192,8 +224,11 @@ def main():
     rng = np.random.default_rng(42)
     out = args.output or args.run / "results"
     out.mkdir(exist_ok=True, parents=True)
-    write_csv(out / "per_run_metrics.csv", [
-        {k: row[k] for k in ("instance", "seed", "variant", "group", *METRICS)} for row in rows])
+    physical = [{k: row[k] for k in ("instance", "seed", "variant", "group", *METRICS)} for row in rows]
+    write_csv(out / "per_run_metrics.csv", [row for row in physical if row["variant"] == "full"])
+    write_csv(out / "all_run_metrics.csv", physical)
+    write_csv(out / "per_instance_table.csv", list(instance_table(rows)))
+    write_csv(out / "ablation_comparison.csv", list(ablation_comparison(rows)))
     write_csv(out / "budget.csv", [
         dict(instance=row["instance"], seed=row["seed"], variant=row["variant"], **row["budget"],
              **{field: row.get(field) for field in ("training_wall_s", "inference_wall_s", "latency_mean_s",
@@ -207,7 +242,10 @@ def main():
         matched_groups[variant] = {cell: values for cell, values in groups.items()
                                    if {key(r) for r in rows if r["variant"] == variant and r["group"] == cell[0]}
                                    == full_sets.get(cell[0])}
-    write_csv(out / "group_comparisons.csv", group_table(matched_groups, paper, floors))
+    comparisons = group_table(matched_groups, paper, floors)
+    write_csv(out / "group_comparisons.csv", comparisons)
+    if len(comparisons) == 24 and all(row["comparison_scope"] == "all expected runs" for row in comparisons):
+        write_csv(out / "24_cell_table.csv", comparisons)
     write_csv(out / "stats_synthetic.csv", [
         result for variant in variants if variant != "full" for result in paired(rows, variant, rng)])
     evidence = []

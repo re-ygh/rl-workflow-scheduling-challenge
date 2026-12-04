@@ -23,8 +23,7 @@ def finish(fig, folder, name):
 
 def outcome_plot(rows, folder):
     fig, axs = plt.subplots(2, 2, figsize=(10, 7), layout="constrained")
-    variants = [v for v in ("full", "current_submission", "daqtorl", "mineft", "no_future",
-                            "fixed_preferences", "no_central") if any(r["variant"] == v for r in rows)]
+    variants = [v for v in ("full", "current_submission", "daqtorl", "mineft") if any(r["variant"] == v for r in rows)]
     groups = list(dict.fromkeys(r["group"] for r in rows))
     width = 0.8 / len(variants)
     for axis, key, title in zip(axs.flat, METRICS, LABELS):
@@ -99,6 +98,27 @@ def trade_off_plot(stats, budget, folder):
     finish(fig, folder, "trade_offs_and_compute")
 
 
+def ablation_plot(rows, folder):
+    fig, axs = plt.subplots(2, 2, figsize=(11, 7), layout="constrained")
+    groups = sorted({row["group"] for row in rows})
+    variants = sorted({row["variant"] for row in rows})
+    width = 0.8 / len(variants)
+    for axis, key, title in zip(axs.flat, METRICS, LABELS):
+        for i, method in enumerate(variants):
+            data = {row["group"]: row for row in rows if row["metric"] == key and row["variant"] == method}
+            labels = [g for g in groups if g in data]
+            positions = [groups.index(g) + (i - (len(variants) - 1) / 2) * width for g in labels]
+            axis.bar(positions, [float(data[g]["raw_full_reduction"]) for g in labels],
+                     width, label=method.replace("_", " "))
+        axis.axhline(0, color="#303842", linewidth=0.8)
+        axis.set_xticks(np.arange(len(groups)), groups, rotation=20)
+        axis.set_ylabel(title)
+        axis.grid(axis="y", alpha=0.25)
+    axs.flat[0].legend(frameon=False, fontsize=8)
+    fig.suptitle("Outcome reduction from the full model on matched ablation inputs")
+    finish(fig, folder, "matched_ablations")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
@@ -107,9 +127,12 @@ def main():
     out = results / "plots"
     out.mkdir(exist_ok=True)
     outcome_plot(csv_rows(results / "group_summary.csv"), out)
-    trade_off_plot(csv_rows(results / "per_run_metrics.csv"), csv_rows(results / "budget.csv"), out)
+    trade_off_plot(csv_rows(results / "all_run_metrics.csv"), csv_rows(results / "budget.csv"), out)
     for path in sorted(folder.glob("full/evidence/*.jsonl.gz")):
         trace_plot(path, out)
+    ablations = results / "ablation_comparison.csv"
+    if ablations.exists():
+        ablation_plot(csv_rows(ablations), out)
     forecast = results / "forecasts.csv"
     if forecast.exists():
         calibration_plot(csv_rows(forecast), out)
