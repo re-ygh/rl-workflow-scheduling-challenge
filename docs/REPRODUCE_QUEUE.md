@@ -30,11 +30,13 @@ python -B pressure_pilot.py
 python -B queue_pressure.py run --episodes 20 --workers 6 --tardiness-reward interval --variants full flat_gap fixed_weights untrained --output pressure-results
 python -B chance_control.py
 python -B pressure_evaluate.py
+python -B pressure_audit.py
 python -B pressure_replication.py
 python -B queue_charts.py pressure-results
 python -m pip install -r requirements-report.txt
 python -B queue_manuscript.py
 python -B queue_manuscript.py --pressure
+python -B queue_checklist.py
 python -B package_research.py ../research-submission.zip
 ```
 

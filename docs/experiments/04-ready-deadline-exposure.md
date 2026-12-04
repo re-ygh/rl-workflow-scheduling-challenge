@@ -16,3 +16,7 @@ For the no-forecast and no-displacement controls, both the feature encoder and t
 
 
 Prospective secondary replication fixed before running: eight layered DAGs with seeds 15011–15018, task counts 80, 110, 140 and 170 repeated twice, communication multipliers 2, 8, 20, 80 rotated for the second block. Compare frozen exposure and prior interval actors at 20 episodes. Report all four metrics descriptively. Use python -B pressure_replication.py. Outputs are in pressure-replication. These workflows share the development generator.
+
+## Outcomes
+
+The final policy improved 11/24 official group means against ce69451. All 45 schedules passed replay and all 2,379,246 pair logits were recovered from checkpoints over 37,500 decisions. The exposure fraction alone changed 25 greedy choices on the trained trajectory. Its matched flat-gap control produced no Holm-significant synthetic differences. The additional uniform control was bettered on 27/30 synthetic tardiness outcomes, adjusted p = 1.30e-5. No official internal four-metric superiority is supported. The follow-up improved average tardiness by 35.91% on eight new layered workflows, comprising six zero ties, one gain and one loss. See [raw group results](../../deadline-priority-experiment/pressure-results/groups.csv) and [manuscript](../../deadline-priority-experiment/pressure-results/delivery/manuscript.pdf).

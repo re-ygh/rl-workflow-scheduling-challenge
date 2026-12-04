@@ -22,3 +22,5 @@
 2026-12-04 — Ready-queue displacement pilot completed. Four development configurations at 20 episodes selected discount 0.96 and initial penalty 4. Official settings frozen. See [experiment 03](experiments/03-ready-queue-displacement.md).
 
 2026-12-04 — Displacement alone had mixed official outcomes. A second development sweep selected penalty 4 for a finish-gap feature weighted by exposed ready deadlines. See [experiment 04](experiments/04-ready-deadline-exposure.md).
+
+2026-12-04 — Both official studies completed. The final exposure actor improved 11 of 24 means over the archived interval actor. Tardiness fell 94.86% on S3 and 99.28% on CyberShake, with substantial regressions in S2 and Inspiral. Every final full-cohort schedule passed batch replay. The flat-gap comparison did not reach adjusted significance for any synthetic metric. The reference archive inventory, manuscript, controls, raw evidence, bounds and live defense are indexed in [the primary submission](../deadline-priority-experiment/pressure-results/README.md).

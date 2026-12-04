@@ -14,3 +14,7 @@ python -B queue_evaluate.py
 
 The matched controls remove the new displacement feature, both action-conditioned forecasts, or state-dependent preferences. An initialized actor runs without training. Results, models, decision traces and replayable schedules belong in queue-results. Development results are in queue-pilot. The paper's aggregate DAQ-TORL values are descriptive. A verified paired DAQ-TORL reference is external to the supplied archive.
 
+
+## Outcomes
+
+All 225 run/control schedules passed replay. Mean tardiness improved in S3, CyberShake and Inspiral and worsened in S1, S2 and Montage against the previous interval actor. None of the four synthetic comparisons with that actor passed Holm correction. Inspect [the paired tests](../../deadline-priority-experiment/queue-results/paired.csv) and [group means](../../deadline-priority-experiment/queue-results/groups.csv). The follow-up added a separately ablated deadline exposure feature.

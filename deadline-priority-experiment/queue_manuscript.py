@@ -33,12 +33,12 @@ def num(n):
 class Document:
     def __init__(self,path,slides=False):
         self.slides=slides
-        self.size=landscape(A4) if slides else A4
+        self.size=(960,540) if slides else A4
         self.w,self.h=self.size
-        self.c=Canvas(str(path),pagesize=self.size)
+        self.c=Canvas(str(path),pagesize=self.size,invariant=1)
         self.c.setTitle("Ready queue displacement in workflow scheduling")
         self.n=0
-        self.margin=43
+        self.margin=52 if slides else 43
         self.width=self.w-2*self.margin
 
     def page(self,title):
@@ -49,7 +49,7 @@ class Document:
         self.c.setFont("Helvetica-Bold",10)
         self.c.drawString(self.margin,self.y,"DISTRIBUTED SYSTEMS   /   RESEARCH CHALLENGE 02")
         self.y-=28
-        self.par(title,26 if self.slides else 23,bold=True)
+        self.par(title,33 if self.slides else 23,bold=True)
         self.c.setStrokeColor(HexColor("#9fbeb8"))
         self.c.line(self.margin,32,self.w-self.margin,32)
         self.c.setFont("Helvetica",9)
@@ -57,7 +57,7 @@ class Document:
         self.c.drawRightString(self.w-self.margin,18,str(self.n))
 
     def par(self,text,size=None,bold=False):
-        size=size or (16 if self.slides else 11.8)
+        size=size or (21 if self.slides else 11.8)
         style=ParagraphStyle("body",fontName="Helvetica-Bold" if bold else "Helvetica",
             fontSize=size,leading=size*1.36,textColor=HexColor("#182d32"))
         item=Paragraph(escape(text),style)
@@ -76,10 +76,10 @@ class Document:
         tab=Table([headers]+list(rows),colWidths=[self.width*x for x in widths])
         tab.setStyle(TableStyle([("FONTNAME",(0,0),(-1,0),"Helvetica-Bold"),
             ("TEXTCOLOR",(0,0),(-1,0),HexColor("#ffffff")),("BACKGROUND",(0,0),(-1,0),HexColor("#19594f")),
-            ("FONTSIZE",(0,0),(-1,-1),12 if self.slides else 9.4),
+            ("FONTSIZE",(0,0),(-1,-1),16 if self.slides else 9.4),
             ("ROWBACKGROUNDS",(0,1),(-1,-1),[HexColor("#f0f5f3"),HexColor("#ffffff")]),
-            ("ALIGN",(1,0),(-1,-1),"RIGHT"),("TOPPADDING",(0,0),(-1,-1),3),
-            ("BOTTOMPADDING",(0,0),(-1,-1),3)]))
+            ("ALIGN",(1,0),(-1,-1),"RIGHT"),("TOPPADDING",(0,0),(-1,-1),7 if self.slides else 3),
+            ("BOTTOMPADDING",(0,0),(-1,-1),7 if self.slides else 3)]))
         _,h=tab.wrap(self.width,1000)
         self.y-=h
         if self.y<40: raise ValueError(f"Table overflow {self.n}")
@@ -117,7 +117,10 @@ def main():
     title = "Deadline exposure and rival displacement in workflow scheduling" if PRESSURE else "Ready queue displacement in learned workflow scheduling"
     paper.page(title)
     paper.heading("Abstract")
-    paper.par(f"Scheduling a ready task changes both its descendants' release times and the choices available to other tasks that are ready now. We test whether an actor benefits from a per-placement estimate of the deadline delay imposed on its most urgent ready competitor. The method scores the complete task-machine product and trains separately on each workflow. Across 45 replayed schedules it lowers {improvements} of 24 group means relative to the previous interval-reward actor. Removing the feature from the trained scores changes {flips:,} of {decisions:,} decisions. A capacity and energy relaxation bounds the room for simultaneous improvement under the released machine profiles.")
+    if PRESSURE:
+        paper.par(f"We ask whether an actor can improve workflow scheduling by pricing both the VM reservation imposed on an urgent rival and the ready deadlines crossed by a slower placement. A four-graph development sweep selected the initial penalty before the 45-run benchmark. The full policy lowered {improvements}/24 group means relative to the previous interval-reward actor. Group tardiness fell 94.86% on S3 and 99.28% on CyberShake, but rose 258.40% on S2 and 513.90% on Inspiral. None of the four synthetic paired comparisons reached Holm-adjusted significance. A linear relaxation places joint time-energy-cost improvement below 5% against the printed means in every group.")
+    else:
+        paper.par(f"Scheduling a ready task changes both its descendants' release times and the choices available to other tasks that are ready now. We test whether an actor benefits from a per-placement estimate of the deadline delay imposed on its most urgent ready competitor. The method scores the complete task-machine product and trains separately on each workflow. Across 45 replayed schedules it lowers {improvements} of 24 group means relative to the previous interval-reward actor. Removing the feature from the trained scores changes {flips:,} of {decisions:,} decisions. A capacity and energy relaxation bounds the room for simultaneous improvement under the released machine profiles.")
     paper.heading("Research question")
     paper.par("Does an estimate of the opportunity cost of occupying a free machine improve a policy that already sees immediate placement costs and predicted effects on direct children? The independent variable is a learned input for displaced work. The primary engineering comparator uses the previous branch's full interval-reward policy. A freshly retrained removal control isolates the additional input under the current runtime.")
     if PRESSURE:
@@ -174,6 +177,8 @@ def main():
             pt.append([str(k)]+[f"{v:.3f}" for v in ratios+[mean(ratios)]])
         paper.table(["Initial penalty","Time","Energy","Cost","Late","Mean"],pt)
         paper.par("Flat-gap retraining sets q to zero while keeping the coefficient, training schedule, rival displacement and child projections. The no-displacement arm removes both new inputs. The no-forecast arm additionally removes direct-child projections. Their encoders and actors are exactly those of the earlier trained removal controls, so these two controls share their runs.")
+        modulation=read("modulation_audit.csv")
+        paper.par(f"At deterministic inference the deadline fraction changes {int(sums(modulation,'choices_changed')):,} of {decisions:,} argmax decisions when its contribution alone is removed. It increases the gap feature on {int(sums(modulation,'modulated_pairs')):,} pairs. The retrained comparison below allows the other parameters to adapt.",10)
         raw=[r for r in read("paired.csv") if r["comparator"]=="flat_gap"]
         paper.table(["Full vs flat gap","Wins","Ties","Losses","Holm p"],[[SHORT[i],r["wins"],r["ties"],r["losses"],f"{float(r['holm_p']):.3g}"] for i,r in enumerate(raw)])
         phase=read("paired_vs_first_study.csv")
@@ -260,8 +265,10 @@ def main():
     paper.page("Four outcomes across the six workflow groups")
     paper.par("Each panel plots the physical group means from the independently replayed schedules. Logarithmic axes retain detail across synthetic and scientific workloads with very different durations. The tables report the corresponding dispersion and signed effect sizes.")
     fig=ROOT/"outcomes.png"
-    paper.c.drawImage(str(fig),paper.margin,paper.y-350,width=paper.width,height=350,preserveAspectRatio=True,anchor="c")
-    paper.y-=365
+    paper.c.drawImage(str(fig),paper.margin,paper.y-290,width=paper.width,height=290,preserveAspectRatio=True,anchor="c")
+    paper.y-=302
+    if PRESSURE:
+        paper.par("Tardiness fell on 5/10 S1, 4/10 S2 and 8/10 S3 instances. All five CyberShake seeds improved and all five Inspiral seeds regressed. On S2 repeat 10, tardiness rose from 386,827 to 4,098,653 seconds. Large tails explain why a count of wins can disagree with a group mean.",10.5)
     paper.par("Read each pair of bars within its group. The 30 synthetic DAGs supply the independent matched observations for inference. The five repeats per scientific topology quantify training-seed variability on a fixed workflow.")
     paper.heading("Conclusion")
     best=max(group.values(),key=lambda r:float(r["gain_vs_prior_interval"]))
@@ -309,5 +316,6 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
 
