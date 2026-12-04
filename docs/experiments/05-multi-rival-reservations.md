@@ -28,3 +28,12 @@ python -B -m benchmark.batch_validate --schedules local-runs/multi-rival-frozen/
 
 The Windows benchmark runner applies its frozen settings inside every spawned worker. Early initialization checks in a separate output directory identified scheduling results from workers that inherited the previous actor. The corrected run uses a separate configuration-checked output and excludes those records. The sole training budget is exactly 20 episodes.
 
+## Official results and failure diagnosis
+
+All 45 final schedules passed independent benchmark replay. The reservation actor improved 10 of 24 group means over the deadline-exposure actor and 11 of 24 over the interval actor. None of the four pooled 30-DAG comparisons reached Holm-adjusted significance against either archived comparator. Mean Inspiral tardiness fell 37.11% relative to exposure. CyberShake had zero tardiness at all five seeds. S2 and Montage performed worse in mean tardiness. The prior submission stays the primary submission.
+
+The S2 repeat 10 regression from the original follow-up was substantially reduced, from 4,098,653 to 241,330 seconds. The largest reduction came from already-ready tasks waiting for placement, from 2,874,881 to 152,931 seconds. Other S2 runs regressed and explain the poorer group mean. For Montage seed 1042 tardiness rose from 2,456 to 28,282 seconds. About 21,556 seconds had accrued before tasks were ready and 6,296 while ready tasks awaited placement. Time from assignment to start contributed about one second. This breakdown locates where lateness accumulated. It cannot by itself establish why the learned policy created that dependency backlog.
+
+In the held-out small-graph test the 33.95% group-mean tardiness gain over the exposure actor consisted of two wins, seven ties and three losses. The reported 64.46% gain over the older interval actor consisted of ten wins and two losses. These samples originate from one generator. The official dataset has also informed earlier research on this project.
+
+[Official comparisons](../../deadline-priority-experiment/multi-rival-results/groups.csv) · [Paired tests](../../deadline-priority-experiment/multi-rival-results/paired.csv) · [Tardiness breakdown](../../deadline-priority-experiment/multi-rival-results/tardiness_components.csv)
