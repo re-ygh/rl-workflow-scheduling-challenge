@@ -78,8 +78,8 @@ class Document:
             ("TEXTCOLOR",(0,0),(-1,0),HexColor("#ffffff")),("BACKGROUND",(0,0),(-1,0),HexColor("#19594f")),
             ("FONTSIZE",(0,0),(-1,-1),12 if self.slides else 9.4),
             ("ROWBACKGROUNDS",(0,1),(-1,-1),[HexColor("#f0f5f3"),HexColor("#ffffff")]),
-            ("ALIGN",(1,0),(-1,-1),"RIGHT"),("TOPPADDING",(0,0),(-1,-1),5),
-            ("BOTTOMPADDING",(0,0),(-1,-1),5)]))
+            ("ALIGN",(1,0),(-1,-1),"RIGHT"),("TOPPADDING",(0,0),(-1,-1),3),
+            ("BOTTOMPADDING",(0,0),(-1,-1),3)]))
         _,h=tab.wrap(self.width,1000)
         self.y-=h
         if self.y<40: raise ValueError(f"Table overflow {self.n}")
@@ -200,6 +200,8 @@ def main():
     significant=[SHORT[i] for i,m in enumerate(METRICS) if float(stats["prior_interval",m]["holm_p"])<.05 and float(stats["prior_interval",m]["raw_ci_low"])>0]
     paper.par("Synthetic endpoints with an improvement-direction raw interval and Holm p below 0.05: "+(", ".join(significant) if significant else "none")+". The paired.csv file contains raw-unit intervals, ties, losses and corrected tests for every control. Correction is within each comparator, so comparisons across controls remain exploratory.")
     paper.par("An ablation estimates the effect of training with a component available. An inference-time removal asks a different question about the current coefficients. Both are reported because a component can change decisions frequently while the retrained policy learns compensating behavior.")
+    sg=next(r for r in read("paired.csv") if r["comparator"]=="untrained" and r["metric"]=="sla_tardiness_s")
+    paper.par(f"Relative to its own initialized control the full actor reduces total tardiness on {sg['wins']} synthetic DAGs, ties on {sg['ties']}, and loses on {sg['losses']}. The Holm-adjusted p-value is {float(sg['holm_p']):.3g}. This comparison measures the incremental effect of learning on a deliberately informed initialization.",10.5)
     paper.page("Forecast accuracy and decision authority")
     paper.par(f"The independent trace audit verified the complete ordered Cartesian product at all {decisions:,} decisions and all {pairs:,} pair scores. Recomputing logits from checkpoints recovered the chosen action at every event. Setting all newly introduced queue-feature contributions to zero at inference changed {flips:,} choices ({100*flips/decisions:.2f}%). {int(sums(audit,'positive_pairs')):,} pair estimates had positive displacement.")
     paper.table(["Quantity","Result"],[
@@ -248,7 +250,7 @@ def main():
             wins=sum(float(x[m])<float(y[m]) for x,y in zip(b,a))
             rep_table.append([label,num(base),num(new),f"{100*(1-new/base):+.2f}%",str(wins)+"/8"])
         paper.table(["Outcome","Prior mean","Exposure mean","Gain","Wins"],rep_table,[.2,.24,.24,.18,.14])
-        paper.par("Means use seconds for makespan and total tardiness, joules for energy and cents for cost. These eight pairs are a separate exploratory replication and do not enter the official 30-block hypothesis tests. The possibility of different behavior on other workflow generators remains open.")
+        paper.par("Means use seconds for makespan and total tardiness, joules for energy and cents for cost. Tardiness was zero for both methods on six workflows. Seed 15014 improved from 280,247 to 122,093 seconds, while seed 15017 regressed from 73,124 to 104,366 seconds. Those two cases account for the entire mean tardiness effect. These eight pairs are a separate exploratory replication and do not enter the official 30-block hypothesis tests. The possibility of different behavior on other workflow generators remains open.")
         paper.heading("Training and assessment decisions")
         paper.par("The branch preserves the two pilot sets, the first official study and the follow-up. All endpoints, including regressions and untrained controls, are reported. The same four-objective normalized reward is used in all interval-trained arms. Selection on the development DAGs gives no guarantee of ranking the methods correctly on the larger official graphs.")
         paper.par("A useful follow-up would vary deadline tightness on a separate test population. Here the official release fixes it. Neither the replicated result nor a comparison with the rounded paper values establishes top-tier DAQ superiority. The supplied student ZIP contains the paper, simulator, fixed inputs and deadlines; the external paired reference remains unavailable.")
@@ -304,4 +306,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
 
