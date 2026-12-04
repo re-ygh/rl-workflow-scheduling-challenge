@@ -115,6 +115,23 @@ The forecast gate passed on 43 of 45 runs. The preference variation gate passed 
 
 [Batch-validated metrics](../local-runs/eacr/official/full/validated_metrics.csv) | [Group comparisons](../local-runs/eacr/official/results/group_comparisons.csv) | [Paired statistics](../local-runs/eacr/official/results/stats_synthetic.csv) | [Joint bounds](../local-runs/eacr/official/results/joint_bounds.csv)
 
+### Matched update-budget ablations
+
+The full model and each trained removal condition used twenty RL episodes on nine synthetic development DAGs and seed 42 on each of the three scientific topologies. Replay optimization was supplemented or capped to give each trained variant the full model's update count on the matching input. The untrained control kept zero updates. Independent replay checked all seventy-two control schedules. Throughout this comparison the full policy had zero tardiness.
+
+| Variant | Outcomes matched the full model | Positive tardiness | Lower makespan than the full model |
+|---|---:|---:|---:|
+| Fixed preferences | 12 / 12 | 0 / 12 | 0 / 12 |
+| No future estimator | 9 / 12 | 2 / 12 | 1 / 12 |
+| No central module | 11 / 12 | 1 / 12 | 1 / 12 |
+| No induced set attention | 7 / 12 | 5 / 12 | 2 / 12 |
+| No imitation | 0 / 12 | 12 / 12 | 3 / 12 |
+| Untrained | 0 / 12 | 12 / 12 | 4 / 12 |
+
+This experiment shows that fixed preferences reproduced all four physical outcomes on the development comparison, including the zero tardiness. Removing future reasoning or attention sometimes led to different schedules, but those differences provide no evidence that the full model outperforms its imitation reference. The largest contrast came from removing imitation. A few removal runs reduced makespan while increasing tardiness, illustrating that the learned selection can change the trade-off under the same benchmark. The nine matched synthetic ablation DAGs support diagnosis on this development set. Confirmatory inference across 30 DAGs instead applies to the main comparisons against the archived team submission and DAQ-TORL reconstruction.
+
+[Matched physical outcomes](../local-runs/eacr/official/results/ablation_comparison.csv) | [Gradient and simulator budgets](../local-runs/eacr/official/results/budget.csv)
+
 ## Physical limits
 
 The largest of the workload/capacity lower bound and the transfer-free critical path on the fastest VM is a lower bound on makespan. An energy lower bound follows from total idle power times the makespan bound plus minimum extra joules per MI times workload. Minimum VM price per MI gives a cost lower bound. On the released workloads, the group-average makespan lower bounds for S1, S2, S3 and Inspiral exceed 95 percent of the corresponding published makespan means. The independent single-metric bounds do not certify simultaneous improvements. The project's existing joint capacity, energy and cost bounds report an upper bound below five percent in every group against the printed reference. The strict comparison against a validated DAQ-TORL execution must be assessed against that execution's values.
