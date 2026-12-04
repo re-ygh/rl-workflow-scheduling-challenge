@@ -68,6 +68,9 @@ def rival_probes():
 def evaluate():
     baseline = [r for r in rows(ROOT / "reward-timing-results/official/runs.csv") if r["arm"]=="interval"]
     records = {"prior_interval":baseline}
+    chance = OUT / "chance" / "metrics.csv"
+    if chance.exists():
+        records["uniform_chance"] = rows(chance)
     runtime = []
     for arm in policy.run.VARIANTS:
         schedules = OUT / ("schedules" if arm == "full" else "ablations/" + arm)

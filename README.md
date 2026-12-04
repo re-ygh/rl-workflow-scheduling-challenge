@@ -1,3 +1,7 @@
+# Deadline exposure and ready queue displacement
+
+The current research submission is in [pressure-results](deadline-priority-experiment/pressure-results). Open the [English manuscript](deadline-priority-experiment/pressure-results/delivery/manuscript.pdf), [defense slides](deadline-priority-experiment/pressure-results/delivery/defense.pdf), [12-minute defense guide](docs/DEFENSE_QUEUE.md) and [reproduction guide](docs/REPRODUCE_QUEUE.md). The prior displacement study, matched controls, parameter sweeps and independently replayed schedules are included. The [course reference inventory](docs/COURSE_REFERENCE.md) explains the scope of the DAQ comparison.
+
 # پروژهٔ زمان‌بندی گردش کار با یادگیری تقویتی
 
 این پوشه مربوط به Research Challenge 02 درس مبانی رایانش توزیع‌شده است. مسئله، انتخاب هم‌زمان کار و ماشین برای یک گراف وابستگی، با هدف کاهش زمان اتمام، انرژی، هزینه و دیرکرد است.
@@ -26,3 +30,4 @@ python -B demo.py
 ```
 
 دو ZIP اولیه در نسخهٔ محلی نگه داشته شده‌اند. فایل‌های مورد نیاز برای اجرای کد، بازپخش زمان‌بندی‌ها و خواندن گزارش‌ها در مسیرهای بالا آماده‌اند.
+

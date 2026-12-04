@@ -202,6 +202,9 @@ def main():
     paper.par("An ablation estimates the effect of training with a component available. An inference-time removal asks a different question about the current coefficients. Both are reported because a component can change decisions frequently while the retrained policy learns compensating behavior.")
     sg=next(r for r in read("paired.csv") if r["comparator"]=="untrained" and r["metric"]=="sla_tardiness_s")
     paper.par(f"Relative to its own initialized control the full actor reduces total tardiness on {sg['wins']} synthetic DAGs, ties on {sg['ties']}, and loses on {sg['losses']}. The Holm-adjusted p-value is {float(sg['holm_p']):.3g}. This comparison measures the incremental effect of learning on a deliberately informed initialization.",10.5)
+    if PRESSURE:
+        chance=[stats["uniform_chance",m] for m in METRICS]
+        paper.par("Against uniform feasible-pair sampling, the trained actor wins " + ", ".join(f"{r['wins']}/30 on {SHORT[i].lower()}" for i,r in enumerate(chance)) + ". This additional behavioral control measures performance against chance. The initialized control above isolates the effect of training more closely.",10.5)
     paper.page("Forecast accuracy and decision authority")
     paper.par(f"The independent trace audit verified the complete ordered Cartesian product at all {decisions:,} decisions and all {pairs:,} pair scores. Recomputing logits from checkpoints recovered the chosen action at every event. Setting all newly introduced queue-feature contributions to zero at inference changed {flips:,} choices ({100*flips/decisions:.2f}%). {int(sums(audit,'positive_pairs')):,} pair estimates had positive displacement.")
     paper.table(["Quantity","Result"],[

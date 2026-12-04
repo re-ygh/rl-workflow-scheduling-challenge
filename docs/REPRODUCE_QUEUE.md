@@ -28,6 +28,7 @@ python -B queue_trace.py
 python -B queue_charts.py queue-results
 python -B pressure_pilot.py
 python -B queue_pressure.py run --episodes 20 --workers 6 --tardiness-reward interval --variants full flat_gap fixed_weights untrained --output pressure-results
+python -B chance_control.py
 python -B pressure_evaluate.py
 python -B pressure_replication.py
 python -B queue_charts.py pressure-results
