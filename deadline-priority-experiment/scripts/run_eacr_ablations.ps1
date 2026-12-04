@@ -7,6 +7,14 @@ param(
 $ErrorActionPreference = "Stop"
 Push-Location (Split-Path $PSScriptRoot)
 try {
+    $Prestage = "$Output/ablation-prestage.pid"
+    while (Test-Path -LiteralPath $Prestage) {
+        $Owner = Get-Content -LiteralPath $Prestage -Raw -ErrorAction SilentlyContinue
+        if (-not $Owner) { break }
+        $Active = Get-Process -Id ([int]$Owner) -ErrorAction SilentlyContinue
+        if (-not $Active) { break }
+        Start-Sleep -Seconds 30
+    }
     python -B -m rlsched.bench --config $Config --output $Output --subset dev --workers $Workers --match-updates --variants no_future fixed_preferences no_central no_set_attention no_bc untrained
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
     python -B -m analysis.feasibility
