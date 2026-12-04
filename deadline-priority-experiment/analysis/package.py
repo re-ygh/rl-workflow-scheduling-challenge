@@ -35,7 +35,7 @@ def package(run, output):
         archive.write(root.parent / "docs/experiments/06-counterfactual-regret.md",
                       "docs/experiments/06-counterfactual-regret.md")
         archive.write(root / "pressure-results/validated_metrics.csv", f"{prefix}/pressure-results/validated_metrics.csv")
-        for name in ("queue_bounds.py", "analyze.py", "scheduler.py"):
+        for name in ("queue_bounds.py", "analyze.py", "scheduler.py", "run.py"):
             archive.write(root / name, f"{prefix}/{name}")
         for path in files(run):
             archive.write(path, f"{prefix}/local-runs/eacr/official/{path.relative_to(run).as_posix()}")
