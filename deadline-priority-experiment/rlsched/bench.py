@@ -18,14 +18,20 @@ def development(group, seed):
     return seed in (42, 1042, 2042) if group in ("S1", "S2", "S3") else seed == 42
 
 
-def execute(entry, config, root, variant):
+def execute(entry, config, root, variant, match_updates=False):
     instance, group, seed, filename = entry
     output = root / variant / "schedules" / filename
     deadline = Path("deadlines") / f"{instance.stem}.csv"
     record_path = output.parent.parent / "logs" / f"{output.stem}.result.json"
+    matched_updates = None
+    if match_updates and variant in VARIANTS and variant not in ("full", "untrained"):
+        source = root / "full" / "logs" / f"{output.stem}.result.json"
+        if not source.exists():
+            raise ValueError(f"Full model result required before matching updates: {source}")
+        matched_updates = json.loads(source.read_text(encoding="utf-8"))["budget"]["gradient_updates"]
     if record_path.exists() and output.exists():
         record = json.loads(record_path.read_text(encoding="utf-8"))
-        if record.get("config") != config:
+        if record.get("config") != config or record.get("matched_updates") != matched_updates:
             raise ValueError(f"{record_path} already uses a different config")
         if replay_schedule(instance, deadline, output) != {
             key: record[key] for key in ("makespan_s", "energy_j", "cost_cents", "sla_tardiness_s", "assignments")
@@ -47,7 +53,7 @@ def execute(entry, config, root, variant):
                   **replay_schedule(instance, deadline, output), "config": config}
         record_path.write_text(json.dumps(record, indent=2), encoding="utf-8")
     else:
-        record = run(instance, deadline, seed, output, config, variant)
+        record = run(instance, deadline, seed, output, config, variant, matched_updates=matched_updates)
     return variant, filename, group, record
 
 
@@ -58,6 +64,7 @@ def main():
     parser.add_argument("--workers", type=int, default=3)
     parser.add_argument("--subset", choices=("dev", "confirmatory", "all"), default="dev")
     parser.add_argument("--variants", nargs="+", choices=(*VARIANTS, *CONTROLS), default=["full"])
+    parser.add_argument("--match-updates", action="store_true")
     parser.add_argument("--instance", action="append", help="Limit to specific workflow stems")
     args = parser.parse_args()
     config_bytes = args.config.read_bytes()
@@ -74,7 +81,7 @@ def main():
         parser.error("This output directory was used with a different config")
     metadata.write_text(digest + "\n", encoding="ascii")
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        futures = {pool.submit(execute, entry, config, args.output, variant): (entry[3], variant)
+        futures = {pool.submit(execute, entry, config, args.output, variant, args.match_updates): (entry[3], variant)
                    for entry in entries for variant in args.variants}
         for item in as_completed(futures):
             variant, name, group, record = item.result()

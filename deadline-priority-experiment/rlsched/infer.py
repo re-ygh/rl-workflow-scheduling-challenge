@@ -21,7 +21,9 @@ def write_jsonl(file, row):
     file.write(json.dumps(row, allow_nan=False, separators=(",", ":")) + "\n")
 
 
-def run(instance, deadlines, seed, output, config, variant="full", checkpoint=None):
+def run(instance, deadlines, seed, output, config, variant="full", checkpoint=None, matched_updates=None):
+    if matched_updates is not None and matched_updates < 1:
+        raise ValueError("matched_updates must be positive")
     if config["episodes"] < 1:
         raise ValueError("episodes must be positive")
     output.parent.mkdir(exist_ok=True, parents=True)
@@ -41,7 +43,8 @@ def run(instance, deadlines, seed, output, config, variant="full", checkpoint=No
             curves.flush()
             probes.flush()
 
-        trainer = Trainer(Workflow(instance, deadlines), config, seed, variant, lambda row: write_jsonl(probes, row))
+        trainer = Trainer(Workflow(instance, deadlines), config, seed, variant,
+                          lambda row: write_jsonl(probes, row), matched_updates=matched_updates)
         if checkpoint is None:
             trainer.train(record_curve)
             torch.save({"model": trainer.model.state_dict(), "seed": seed, "variant": variant,
@@ -70,7 +73,7 @@ def run(instance, deadlines, seed, output, config, variant="full", checkpoint=No
               "latency_mean_s": float(latency.mean()), "latency_p95_s": float(np.quantile(latency, 0.95)),
               "parameters": sum(p.numel() for p in trainer.model.parameters()),
               "platform": platform.platform(), "torch": torch.__version__, "numpy": np.__version__,
-              "config": config}
+              "config": config, "matched_updates": matched_updates}
     (logs / f"{name}.result.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
     print(json.dumps(record), flush=True)
     return record
@@ -85,9 +88,10 @@ def main():
     parser.add_argument("--variant", choices=VARIANTS, default="full")
     parser.add_argument("--config", type=Path, default=ROOT / "config/eacr-start.json")
     parser.add_argument("--checkpoint", type=Path)
+    parser.add_argument("--matched-updates", type=int)
     args = parser.parse_args()
     run(args.instance, args.deadlines, args.seed, args.out,
-        json.loads(args.config.read_text(encoding="utf-8-sig")), args.variant, args.checkpoint)
+        json.loads(args.config.read_text(encoding="utf-8-sig")), args.variant, args.checkpoint, args.matched_updates)
 
 
 if __name__ == "__main__":

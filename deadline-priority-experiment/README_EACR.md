@@ -17,7 +17,6 @@ Synthetic development inputs are repeats 1?3 of each scenario. Scientific inputs
 
 ```powershell
 ./scripts/run_eacr.ps1 -Subset dev -Config config/eacr-cpu.json -Output local-runs/eacr/cpu-dev
-./scripts/run_eacr_ablations.ps1 -Config config/eacr-cpu.json -Output local-runs/eacr/ablations
 python -B -m analysis.plots local-runs/eacr/cpu-dev
 ```
 
@@ -37,5 +36,8 @@ After a development configuration passes, record its SHA-256, Git revision, and 
 
 ```powershell
 ./scripts/run_eacr.ps1 -Subset all -Config config/eacr-frozen.json -Output local-runs/eacr/official
+./scripts/run_eacr_ablations.ps1 -Config config/eacr-frozen.json -Output local-runs/eacr/official
 python -B -m analysis.plots local-runs/eacr/official
 ```
+
+The ablation wrapper reads each completed full model's update count. Variants train on twenty real episodes and supplement or cap replay updates to match that count. The untrained control retains zero policy updates. Runtime and simulator steps remain separate comparisons.

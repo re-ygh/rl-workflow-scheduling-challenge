@@ -26,3 +26,9 @@ python -B -m analysis.stats local-runs/eacr/cpu-dev --also local-runs/eacr/cpu-s
 ```
 
 [Run guide](../../deadline-priority-experiment/README_EACR.md) ? [Development manuscript](../../deadline-priority-experiment/eacr-paper/manuscript.md) ? [Replayed CPU panel](../../deadline-priority-experiment/local-runs/eacr/combined-dev/validated_metrics.csv) ? [Matched CPU panel](../../deadline-priority-experiment/local-runs/eacr/combined-dev/results/group_comparisons.csv) ? [S1 ablations](../../deadline-priority-experiment/local-runs/eacr/cpu-s1/results/per_run_metrics.csv) ? [Contrast forecasts](../../deadline-priority-experiment/local-runs/eacr/contrast-dev/results/forecasts.csv) ? [Independent score auditor](../../deadline-priority-experiment/analysis/audit.py)
+
+## Six-workflow CPU panel
+
+All six schedules passed independent replay and the complete 5,250-decision score audit. All reached zero tardiness and slightly lower cost than the corresponding current-submission schedules. Makespan rose by 0.09 to 2.04 percent and energy rose by 0.06 to 1.42 percent. Every outcome matched the minimum-EFT reference to numerical precision. On S1 repeat 1, removing the imitation warm start produced 2.45 million seconds of tardiness. The other four ablations matched the full schedule. Together these observations point to the imitation as the main explanation for the CPU profile's result on that S1 input.
+
+The frozen bounded-preference configuration subsequently passed the S1 development gates. It still matched the minimum-EFT schedule on that input. The first update-matched no-future run also matched it. The team submission remains the group-level comparison reference throughout the full evaluation. [Frozen configuration](../../deadline-priority-experiment/config/eacr-frozen.json) ? [Run record](../../deadline-priority-experiment/eacr-paper/LOG.md) ? [Optimistic joint bounds](../../deadline-priority-experiment/local-runs/eacr/combined-dev/results/joint_bounds.csv)

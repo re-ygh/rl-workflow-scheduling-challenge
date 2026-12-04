@@ -45,12 +45,13 @@ def seed_all(seed, threads):
 
 
 class Trainer:
-    def __init__(self, workflow, config, seed, variant, forecast_log):
+    def __init__(self, workflow, config, seed, variant, forecast_log, matched_updates=None):
         self.config = config
         self.variant = variant
         self.random = seed_all(seed, config["threads"])
         self.budget = Counter()
         self.forecast_log = forecast_log
+        self.matched_updates = matched_updates
         reference = mineft.run(workflow)
         self.budget["reference_steps"] = len(reference.decisions)
         self.features = Features(workflow, reference.result(), config.get("contrast", False))
@@ -132,6 +133,8 @@ class Trainer:
         return int(output["scores"][0].argmax()), *self.history(output)
 
     def update(self, loss):
+        if self.matched_updates is not None and self.budget["gradient_updates"] >= self.matched_updates:
+            return
         self.optimizer.zero_grad(set_to_none=True)
         loss.backward()
         torch.nn.utils.clip_grad_norm_(self.model.parameters(), 5)
@@ -161,6 +164,8 @@ class Trainer:
             optimizer = torch.optim.Adam(self.model.imitation.parameters(), lr=0.15)
             for _ in range(3):
                 for start in range(0, len(records), self.config["bc_batch"]):
+                    if self.matched_updates is not None and self.budget["gradient_updates"] >= self.matched_updates:
+                        break
                     examples = records[start:start + self.config["bc_batch"]]
                     logits = [self.model.imitation(torch.from_numpy(d.observation.pairs[:, -4:].copy())).T
                               for d, _ in examples]
@@ -260,6 +265,8 @@ class Trainer:
         old_probability = -0.5 * ((old - behavior) / deviation).square().sum(-1)
         advantage = float(np.clip(reward - baseline, -2, 2))
         for _ in range(self.config.get("preference_epochs", 1)):
+            if self.matched_updates is not None and self.budget["gradient_updates"] >= self.matched_updates:
+                break
             _, logits = self.model.preferences(summaries, memories, previous)
             log_probability = -0.5 * ((old - logits) / deviation).square().sum(-1)
             ratio = (log_probability - old_probability).clamp(-12, 12).exp()
@@ -393,4 +400,10 @@ class Trainer:
             baseline = 0.9 * baseline + 0.1 * reward
             self.budget["episodes"] += 1
             log({"episode": episode + 1, "reward": reward, **env.result(), **dict(self.budget)})
+        if self.matched_updates is not None:
+            if not self.replay:
+                raise ValueError("A trained ablation needs replay samples to match the update budget")
+            while self.budget["gradient_updates"] < self.matched_updates:
+                self.learn()
+                self.budget["matched_replay_updates"] += 1
         self.refresh_graph()
