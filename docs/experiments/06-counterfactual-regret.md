@@ -1,0 +1,28 @@
+# Experiment 06. Externality-aware counterfactual regret scoring
+
+## Question
+
+Does learning the effect of a placement on competing placements and future descendants improve the team's event-driven scheduler? The proposed policy estimates action effects with supervised paired simulator forks, conditions its forecast on the complete feasible set, and learns recurrent objective weights. The previous deadline-exposure submission is the primary team comparator. Minimum-EFT, uniform random and a paper-based DAQ-TORL reconstruction use the same simulator and fixed due dates. The reimplementation is labelled separately from the reported paper means.
+
+## Protocol
+
+The candidate development pool comprises synthetic repeats 1?3 and seed 42 on CyberShake, Inspiral and Montage. The actual first CPU panel used repeat 1 from each synthetic group and seed 42 on each scientific topology. Every learned run received 20 RL episodes. The full model and most ablations also received a single minimum-EFT imitation rollout with extra updates recorded in the budget. The main CPU trial uses smaller replay batches and samples fewer forks than the prompt's starting settings. The cost of the different components means matching episodes alone does not match compute. Each independent audit replays the simulator and checks the logged feasible set, all scores and the chosen argmax.
+
+- The original pilot regressed on all four outcomes on S1 repeat 1.
+- The CPU profile reached zero tardiness and a small cost reduction on that input, with worse makespan and energy compared with the submitted actor. Full, no-future, fixed-preference and no-central-module runs produced byte-identical schedules there. The result gives no evidence that the forecast or the weights improved the schedule.
+- Direct probe supervision alone reached the prompt's rank-correlation threshold on one target. Contrastive prediction anchored on the strongest forecast-free learned score reached it on seven targets out of nine on S1 repeat 1. Several of the highest-correlation targets have explicit analytic priors. An adaptive PPO pilot still fell short of the weight-variation gate.
+- No confirmatory result or paired statistical superiority against the printed DAQ-TORL means follows from this panel. The paired test code requires a same-instance comparator, with 30 independent synthetic DAGs for a confirmatory claim.
+
+## Reproduction and evidence
+
+Run from the experiment folder. The original course materials and prior submission files were preserved.
+
+```powershell
+python -B -m analysis.integrity
+python -B -m unittest discover -s research_tests -v
+python -B -m analysis.audit local-runs/eacr/combined-dev
+python -B -m benchmark.batch_validate --schedules local-runs/eacr/combined-dev/schedules --output local-runs/eacr/combined-dev/validated_metrics.csv --allow-partial
+python -B -m analysis.stats local-runs/eacr/cpu-dev --also local-runs/eacr/cpu-synthetic-dev --also local-runs/eacr/cpu-s3-dev --output local-runs/eacr/combined-dev/results
+```
+
+[Run guide](../../deadline-priority-experiment/README_EACR.md) ? [Development manuscript](../../deadline-priority-experiment/eacr-paper/manuscript.md) ? [Replayed CPU panel](../../deadline-priority-experiment/local-runs/eacr/combined-dev/validated_metrics.csv) ? [Matched CPU panel](../../deadline-priority-experiment/local-runs/eacr/combined-dev/results/group_comparisons.csv) ? [S1 ablations](../../deadline-priority-experiment/local-runs/eacr/cpu-s1/results/per_run_metrics.csv) ? [Contrast forecasts](../../deadline-priority-experiment/local-runs/eacr/contrast-dev/results/forecasts.csv) ? [Independent score auditor](../../deadline-priority-experiment/analysis/audit.py)
