@@ -44,8 +44,11 @@ def package(run, output):
         if corrupt:
             raise ValueError(f"Archive integrity check failed for {corrupt}")
     temporary.replace(output)
+    checksum = hashlib.sha256()
     with output.open("rb") as file:
-        digest = hashlib.file_digest(file, "sha256").hexdigest()
+        for chunk in iter(lambda: file.read(1 << 20), b""):
+            checksum.update(chunk)
+    digest = checksum.hexdigest()
     output.with_suffix(".sha256").write_text(f"{digest}  {output.name}\n", encoding="ascii")
     print(f"{output} | SHA-256 {digest}")
 
