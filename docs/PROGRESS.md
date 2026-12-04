@@ -28,3 +28,5 @@
 2026-12-04 — Reservation forecast with known VM release times and overlapping input transfers was implemented on research/multi-rival-reservations. Development selected one rival and coefficient 4. In the 12-workflow held-out test, the four group means improved 5.81%, 3.23%, 0.20% and 64.46% relative to interval reward. Official comparison and ablation are running separately. [Study 05](experiments/05-multi-rival-reservations.md).
 
 2026-12-04 — Reservation study finished. All 90 full and removal-control schedules passed independent replay. The harmonized rival forecast reduced MAE from 985.60 seconds to 254.44 seconds on 491 fork probes. The final policy did not show a statistically reliable aggregate schedule advantage. The archived diagnosis explains the S2 repeat 10 gain and the Montage dependency backlog. [Results and limits](experiments/05-multi-rival-reservations.md).
+
+2026-12-04 — Recorded instructor clarification relayed by student. Printed means are accepted as the first-stage target. A common archived seed 42 was scored for the three fixed scientific workflows. See [reference clarification](COURSE_REFERENCE.md) and the linked scorecard.
