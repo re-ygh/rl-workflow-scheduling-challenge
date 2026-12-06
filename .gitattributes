@@ -5,3 +5,5 @@ deadline-priority-experiment/data/** -text
 deadline-priority-experiment/deadlines/** -text
 deadline-priority-experiment/smoke_test.py -text
 deadline-priority-experiment/tests/test_environment.py -text
+
+*.pdf binary

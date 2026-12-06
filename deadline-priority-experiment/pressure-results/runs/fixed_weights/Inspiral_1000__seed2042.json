@@ -1,0 +1,168 @@
+{
+  "instance": "Inspiral_1000",
+  "group": "Inspiral",
+  "seed": 2042,
+  "variant": "fixed_weights",
+  "episodes": 20,
+  "tardiness_reward": "interval",
+  "train_steps": 20000,
+  "train_pairs": 2129752,
+  "gradient_updates": 320,
+  "selection_parameters": 52,
+  "critic_parameters": 8,
+  "train_s": 58.82685720000882,
+  "inference_s": 2.7581048000138253,
+  "online_fork_steps": 0,
+  "learning_curve": [
+    {
+      "makespan_s": 5505.749179657782,
+      "energy_j": 6544265.984757128,
+      "cost_cents": 69082.89265080485,
+      "sla_tardiness_s": 17945.042846951976,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5456.793077414671,
+      "energy_j": 6503480.995878444,
+      "cost_cents": 69123.060974724,
+      "sla_tardiness_s": 53784.03377868394,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5492.436312527187,
+      "energy_j": 6533635.557998701,
+      "cost_cents": 69167.47265285206,
+      "sla_tardiness_s": 19406.60188419065,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5411.333500749059,
+      "energy_j": 6467266.272342881,
+      "cost_cents": 69156.55175076413,
+      "sla_tardiness_s": 41854.56230435476,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5477.41700209507,
+      "energy_j": 6520949.123375326,
+      "cost_cents": 69080.9505102733,
+      "sla_tardiness_s": 57949.039989815996,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5447.9658079955125,
+      "energy_j": 6495652.469386249,
+      "cost_cents": 69116.36375067204,
+      "sla_tardiness_s": 70787.81468657522,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5466.007403706331,
+      "energy_j": 6512487.36383987,
+      "cost_cents": 69182.4091630934,
+      "sla_tardiness_s": 32017.744279615705,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5578.8126216163355,
+      "energy_j": 6606382.1371285,
+      "cost_cents": 68980.7733661245,
+      "sla_tardiness_s": 22349.428482043448,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5500.051984549705,
+      "energy_j": 6540653.322387361,
+      "cost_cents": 69119.26876150668,
+      "sla_tardiness_s": 53795.39999256419,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5512.556778093757,
+      "energy_j": 6552776.659613774,
+      "cost_cents": 69132.42439895865,
+      "sla_tardiness_s": 41391.15421397108,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5503.18051555849,
+      "energy_j": 6542580.691545884,
+      "cost_cents": 69212.58744496756,
+      "sla_tardiness_s": 18725.41637899533,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5463.426850654022,
+      "energy_j": 6509136.087253055,
+      "cost_cents": 69033.35883550414,
+      "sla_tardiness_s": 32810.3379435455,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5612.556979400117,
+      "energy_j": 6632853.402803111,
+      "cost_cents": 69064.27191705782,
+      "sla_tardiness_s": 9135.447196307861,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5486.709386670534,
+      "energy_j": 6527900.710057626,
+      "cost_cents": 69111.23006390342,
+      "sla_tardiness_s": 13511.712698486153,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5422.830320322873,
+      "energy_j": 6475400.784329509,
+      "cost_cents": 69164.62680222787,
+      "sla_tardiness_s": 46707.27576858208,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5442.453896034043,
+      "energy_j": 6491754.771155024,
+      "cost_cents": 69082.22399818266,
+      "sla_tardiness_s": 30396.90450635128,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5457.368188321354,
+      "energy_j": 6505120.836633807,
+      "cost_cents": 69128.24817114254,
+      "sla_tardiness_s": 20690.186807134043,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5464.798423821192,
+      "energy_j": 6508850.795213857,
+      "cost_cents": 69131.01344633418,
+      "sla_tardiness_s": 33781.45276824424,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5479.396121510711,
+      "energy_j": 6523878.62135866,
+      "cost_cents": 69187.55826571221,
+      "sla_tardiness_s": 33937.104132102635,
+      "assignments": 1000
+    },
+    {
+      "makespan_s": 5591.521425549726,
+      "energy_j": 6617617.748868654,
+      "cost_cents": 69070.22022592503,
+      "sla_tardiness_s": 3805.1880256206955,
+      "assignments": 1000
+    }
+  ],
+  "steps": 1000,
+  "pairs": 105485,
+  "max_pairs": 1603,
+  "score_ms_mean": 1.0840088,
+  "score_ms_p95": 2.092085,
+  "makespan_s": 5524.701966221311,
+  "energy_j": 6559820.883285228,
+  "cost_cents": 69050.46422238715,
+  "sla_tardiness_s": 16691.822973714527,
+  "assignments": 1000
+}
