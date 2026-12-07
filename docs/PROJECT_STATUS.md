@@ -10,14 +10,15 @@
 | تحلیل دیرکرد | ممیزی Montage هر ۱٬۰۰۰ موعد را از minimum-EFT بازسازی کرد. مقایسه با میانگین چاپی دیرکرد توصیفی است و زمان‌بندی‌های تک‌اجرای نویسندگان برای مقایسهٔ جفتی در دسترس نبودند. [ممیزی موعدها](MONTAGE_DEADLINE_COMPARISON.md) |
 | مدل یادگیری تقویتی EACR | پنج اجرای مستقل با وزن تقلید ۰٫۰۲۵ روی Montage همان چهار معیار minimum-EFT را دادند. هزینهٔ هر پنج اجرا ۳٬۴۸۶٫۳۲ سنت و دیرکرد صفر بود. [آزمایش پنج بذر](experiments/12-eacr-montage-five-seeds.md) |
 | بنچمارک گسترده و حذف اجزا | گزارش EACR از بازپخش ۴۵ زمان‌بندی و تکمیل ۷۲ اجرای کنترلی خبر می‌دهد. شواهد خامِ کامل این بخش زیر `local-runs` و خارج از Git هستند. گزارش و کد بازتولید در [آزمایش ۰۶](experiments/06-counterfactual-regret.md) و [راهنمای EACR](../deadline-priority-experiment/README_EACR.md) آمده‌اند. |
-| بهینه‌سازی آفلاین Montage | کمترین هزینهٔ معتبر ثبت‌شده برای بذر ۴۲ اکنون ۳٬۴۳۹٫۶۱۵ سنت است. دیرکرد صفر و زمان و انرژی به‌ترتیب ۷٫۱۱٪ و ۵٫۲۵٪ بهتر از میانگین مقاله‌اند. هزینه هنوز ۰٫۶۱۵ سنت بالاتر از هدف عملی است. [آزمایش ۲۵ و شواهد](experiments/25-montage-early-window.md) · [گواه ناسازگاری دو هدف پنج‌درصدی](experiments/26-montage-time-cost-certificate.md) |
+| بهینه‌سازی آفلاین Montage | کمترین هزینهٔ معتبر ثبت‌شده برای بذر ۴۲ اکنون ۳٬۴۳۸٫۱۹۶ سنت است، یعنی ۰٫۸۰۴ سنت کمتر از میانگین چاپی. دیرکرد صفر و زمان و انرژی به‌ترتیب ۷٫۱۱٪ و ۵٫۲۵٪ بهتر از میانگین چاپی‌اند. نتیجه از تعمیر آفلاین یک زمان‌بندی به دست آمد. [آزمایش ۳۱ و شواهد](experiments/31-montage-deadline-repair.md) · [گواه ناسازگاری دو هدف پنج‌درصدی](experiments/26-montage-time-cost-certificate.md) |
 | مقاله و ارائه | نسخهٔ تحویلِ مواجهه با دیرکرد و اسلایدها موجودند. خروجی تک‌بذر آفلاین در گزارش آزمایش ثبت شده و نتیجهٔ سیاست یادگرفته‌شده یا نتیجهٔ پنج‌بذری آن روش محسوب نمی‌شود. [مقاله](../deadline-priority-experiment/pressure-results/delivery/manuscript.pdf) · [اسلایدها](../deadline-priority-experiment/pressure-results/delivery/defense.pdf) · [راهنمای بازتولید](REPRODUCE_QUEUE.md) |
 
 ## خروجی‌های منتخب بذر ۴۲
 
 | خروجی | هزینه، سنت | زمان اتمام، ثانیه | انرژی، ژول | دیرکرد، ثانیه |
 |---|---:|---:|---:|---:|
-| [کم‌هزینه‌ترین خروجی معتبر آزمایش ۲۵](experiments/25-montage-early-window/results/Montage_1000__seed42_early_window.csv) | **3,439.6151** | 301.5509 | 349,628.10 | 0 |
+| [کم‌هزینه‌ترین خروجی معتبر آزمایش ۳۱](experiments/31-montage-deadline-repair/swap-results/proposal-2.csv) | **3,438.1963** | 301.5453 | 349,618.72 | 0 |
+| [زمان و انرژی کمتر در آزمایش ۲۷](experiments/27-montage-early-continuation/results/Montage_1000__seed42_early_continuation.csv) | 3,439.3686 | 300.6248 | 348,839.69 | 0 |
 | [کم‌هزینه‌ترین خروجی بایگانی‌شدهٔ آزمایش ۲۳](experiments/23-montage-joint-allocation/results/Montage_1000__seed42_lowest_cost.csv) | 3,440.1546 | 301.1089 | 349,258.87 | 0 |
 | [کمترین زمان و انرژی میان خروجی‌های آزمایش ۲۳](experiments/23-montage-joint-allocation/results/Montage_1000__seed42_fastest.csv) | 3,446.9704 | **300.5372** | **348,699.49** | 0 |
 | [پیشنهاد ارزان آزمایش ۱۹ با انرژی خارج از سقف](experiments/19-montage-cost-aware-suffix/results/Montage_1000__seed42_lowest_cost_trial.csv) | 3,432.2708 | 308.3641 | 355,264.48 | 0 |

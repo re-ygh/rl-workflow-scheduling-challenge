@@ -1,0 +1,19 @@
+test_rival_excludes_selected_task_and_has_alternative (test_displacement.DisplacementTests.test_rival_excludes_selected_task_and_has_alternative) ... ok
+test_single_vm_and_single_task (test_displacement.DisplacementTests.test_single_vm_and_single_task) ... ok
+test_complete_cartesian_candidates (test_environment.BenchmarkTests.test_complete_cartesian_candidates) ... ok
+test_every_schedule_and_replay (test_environment.BenchmarkTests.test_every_schedule_and_replay) ... ok
+test_fork_is_independent (test_environment.BenchmarkTests.test_fork_is_independent) ... ok
+test_invalid_task (test_environment.BenchmarkTests.test_invalid_task) ... ok
+test_inventory (test_environment.BenchmarkTests.test_inventory) ... ok
+test_reservation_uses_busy_alternative_and_overlaps_transfer (test_multi_rival.ReservationForecastTests.test_reservation_uses_busy_alternative_and_overlaps_transfer) ... ok
+test_gap_modulation_and_reused_controls (test_pressure.PressureTests.test_gap_modulation_and_reused_controls) ... ok
+test_analytic_policy_gradient (test_scheduler.SchedulerTests.test_analytic_policy_gradient) ... ok
+test_counterfactual_projection_respects_occupied_alternative (test_scheduler.SchedulerTests.test_counterfactual_projection_respects_occupied_alternative) ... ok
+test_interval_reward_charges_blocked_tasks_and_final_interval (test_scheduler.SchedulerTests.test_interval_reward_charges_blocked_tasks_and_final_interval) ... ok
+test_learn_then_replay_deterministically (test_scheduler.SchedulerTests.test_learn_then_replay_deterministically) ... ok
+test_vectorized_and_independent_forecasts_agree (test_scheduler.SchedulerTests.test_vectorized_and_independent_forecasts_agree) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.466s
+
+OK
