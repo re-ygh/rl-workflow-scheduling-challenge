@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import runpy; runpy.run_path('../docs/experiments/27-montage-early-continuation/inspect_trial.py', run_name='__main__')
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "../docs/experiments/27-montage-early-continuation/inspect_trial.py", line 67, in <module>
+    main(args.trials, args.out)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "../docs/experiments/27-montage-early-continuation/inspect_trial.py", line 33, in main
+    assert all(evidence[field] == float(row[field]) for field in EARLY["METRICS"])
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
