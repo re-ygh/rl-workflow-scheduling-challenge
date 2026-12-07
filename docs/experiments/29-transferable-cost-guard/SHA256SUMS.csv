@@ -19,4 +19,4 @@ docs/experiments/29-transferable-cost-guard/results/schedules/s3_big_tasks1000_v
 docs/experiments/29-transferable-cost-guard/results/selection.json,490,44b8a297d5e564717f741a94501103533af964c9fa0a1d2ce93e8d5511604368
 docs/experiments/29-transferable-cost-guard/results/summary.json,592,870a581fbba8c912c0826637c48928b95804b068bc35fbd44b2fdf76d81bbaff
 docs/experiments/29-transferable-cost-guard/verification.json,1740,ed85b51f7aafca69c5bafed90736ce6a9a6a612d5a60fe42607976b973d0a8b0
-docs/experiments/29-transferable-cost-guard.md,8070,75f6f9071c44c877865935d911f15018ab87e16ab0fd69b2f813f582cd50b1dd
+docs/experiments/29-transferable-cost-guard.md,8068,a62eaa5bd1fa5a7f67027f46ba878f86c7db01860e9fa0f865f3d4a30b2cf628

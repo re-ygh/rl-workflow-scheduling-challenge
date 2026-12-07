@@ -50,4 +50,4 @@ docs/experiments/32-lookahead-cost-guard/results/schedules/s3_big_tasks1000_vms5
 docs/experiments/32-lookahead-cost-guard/results/selection.json,612,54e7d22b76d2530f9aaf672161293032c18bb8b0d2868ca43fade078ae334d2b
 docs/experiments/32-lookahead-cost-guard/results/summary.json,1002,9a8fd9832ff94ca830e950d04be752c0e8af0e48c518ea0cdc4886d77bdb38d1
 docs/experiments/32-lookahead-cost-guard/verification.json,1095,be72ede8dd809476f8860846a02e9d27c9b41b2926bad1bc0653b6bcac0741e9
-docs/experiments/32-lookahead-cost-guard.md,8365,4302d97e59a4e39db6141dc70819a8622d4a612c1329b28486923f8e4dc1b168
+docs/experiments/32-lookahead-cost-guard.md,8363,aedaff75ad803d1f4b46e9fc107ada4eb43bdc19437d9465cf709324d6bbd127
