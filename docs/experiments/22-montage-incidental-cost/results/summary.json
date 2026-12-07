@@ -1,0 +1,120 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "groups_per_policy": 352,
+  "search_wall_s": 20.781752800001414,
+  "control": {
+    "prefix_status_counts": {
+      "prefix_completed": 221,
+      "prefix_energy_pruned": 44,
+      "prefix_time_or_deadline_pruned": 86,
+      "no_compatible_prefix_action": 1
+    },
+    "prefixes_with_incidental_c1": 205,
+    "tail_status_counts": {
+      "not_searched": 288,
+      "valid": 64
+    },
+    "tail_energy_pruned": 2496,
+    "best_group": {
+      "group": 165,
+      "requested_placements": "ID00973:VM_F1 ID00874:VM_F2",
+      "fixed_prefix": 982,
+      "prefix_status": "prefix_completed",
+      "rebuilt_prefix_steps": 14,
+      "incidental_reassignments": 2,
+      "nominal_savings_cents": 4.151588102428336,
+      "requested_delta_cents": -4.151588102428336,
+      "incidental_c1_delta_cents": 4.139885336363244,
+      "other_incidental_delta_cents": 0,
+      "net_prefix_delta_cents": -0.011702766065091907,
+      "incidental_moves_into_c1": 2,
+      "finalist": 1,
+      "tail_status": "valid",
+      "tail_branches_checked": 77,
+      "tail_energy_pruned": 39,
+      "makespan_s": 301.0930422698736,
+      "energy_j": 349245.69508375303,
+      "cost_cents": 3440.179743305649,
+      "sla_tardiness_s": 0.0
+    },
+    "replay": {
+      "makespan_s": 301.0930422698736,
+      "energy_j": 349245.69508375303,
+      "cost_cents": 3440.179743305649,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    }
+  },
+  "aware": {
+    "prefix_status_counts": {
+      "prefix_completed": 219,
+      "prefix_energy_pruned": 44,
+      "prefix_time_or_deadline_pruned": 86,
+      "no_compatible_prefix_action": 3
+    },
+    "prefixes_with_incidental_c1": 215,
+    "tail_status_counts": {
+      "not_searched": 288,
+      "valid": 64
+    },
+    "tail_energy_pruned": 2496,
+    "best_group": {
+      "group": 162,
+      "requested_placements": "ID00947:VM_F1 ID00874:VM_F2",
+      "fixed_prefix": 985,
+      "prefix_status": "prefix_completed",
+      "rebuilt_prefix_steps": 11,
+      "incidental_reassignments": 4,
+      "nominal_savings_cents": 4.153908415518578,
+      "requested_delta_cents": -4.153908415518577,
+      "incidental_c1_delta_cents": 2.4877171003842964,
+      "other_incidental_delta_cents": 1.6874018908000732,
+      "net_prefix_delta_cents": 0.02121057566579232,
+      "incidental_moves_into_c1": 2,
+      "finalist": 1,
+      "tail_status": "valid",
+      "tail_branches_checked": 77,
+      "tail_energy_pruned": 39,
+      "makespan_s": 301.1181293928733,
+      "energy_j": 349266.8335494168,
+      "cost_cents": 3440.21265664738,
+      "sla_tardiness_s": 0.0
+    },
+    "replay": {
+      "makespan_s": 301.1181293928733,
+      "energy_j": 349266.8335494168,
+      "cost_cents": 3440.21265664738,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    }
+  },
+  "result": {
+    "makespan_s": 301.0748918423348,
+    "energy_j": 349230.5606564565,
+    "cost_cents": 3440.191446071714,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "experiment_21": {
+    "makespan_s": 301.0748918423348,
+    "energy_j": 349230.5606564565,
+    "cost_cents": 3440.191446071714,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "goal_reached": false,
+  "independent_replay_passed": true,
+  "input_sha256": {
+    "experiment_21": "c2c11de821bf382126d582c23b7fbce0577eb3c96c7e94ddaa1c8e16ec08e783",
+    "instance": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c"
+  }
+}
