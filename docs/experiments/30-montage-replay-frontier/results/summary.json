@@ -1,0 +1,132 @@
+{
+  "revision": "dfe62d6cf22fb1b1796aa68890fe87629110b130",
+  "evaluator_sha256": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c",
+  "instance_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "deadlines_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+  "paths_replayed": 50,
+  "unique_schedules_replayed": 31,
+  "quality_eligible": 28,
+  "under_cost_target": 0,
+  "frontier_size": 9,
+  "best_cost": {
+    "makespan_s": 300.62482021790305,
+    "energy_j": 348839.6934361863,
+    "cost_cents": 3439.368592079823,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000,
+    "sha256": "99ac832dbd0aa5d4404484053110782864894f10e0a98e284dd4827c377dfffc",
+    "paths": [
+      "docs/experiments/27-montage-early-continuation/results/Montage_1000__seed42_early_continuation.csv"
+    ]
+  },
+  "frontier": [
+    {
+      "makespan_s": 300.62482021790305,
+      "energy_j": 348839.6934361863,
+      "cost_cents": 3439.368592079823,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "99ac832dbd0aa5d4404484053110782864894f10e0a98e284dd4827c377dfffc",
+      "paths": [
+        "docs/experiments/27-montage-early-continuation/results/Montage_1000__seed42_early_continuation.csv"
+      ]
+    },
+    {
+      "makespan_s": 300.57984193683865,
+      "energy_j": 348733.1877372645,
+      "cost_cents": 3446.9291571923586,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "a8a42a24f9820891fd61b1baceb1a40aa3ebf49c1bf3cc1af420dba6574bb848",
+      "paths": [
+        "docs/experiments/23-montage-joint-allocation/supervisor-rerun/Montage_1000__seed42_fastest.csv",
+        "docs/experiments/23-montage-joint-allocation/supervisor-rerun/Montage_1000__seed42_lowest_energy.csv"
+      ]
+    },
+    {
+      "makespan_s": 300.53723337125246,
+      "energy_j": 348699.492011741,
+      "cost_cents": 3446.9704469900557,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "837efff7bb9d6679f9d8edec472171811b38f8c48a1a5a9826a309f7714e8454",
+      "paths": [
+        "docs/experiments/23-montage-joint-allocation/results/Montage_1000__seed42_fastest.csv",
+        "docs/experiments/23-montage-joint-allocation/results/Montage_1000__seed42_lowest_energy.csv"
+      ]
+    },
+    {
+      "makespan_s": 300.12552531896597,
+      "energy_j": 348307.0835161781,
+      "cost_cents": 3452.990438056684,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "07fc6d96dd29cf07f81167b4d67ec527c1699e59d17d44b9da49dbf7024e6058",
+      "paths": [
+        "docs/experiments/18-montage-sequential-release/results/Montage_1000__seed42_sequential_release.csv"
+      ]
+    },
+    {
+      "makespan_s": 299.2642793551073,
+      "energy_j": 347580.6134468224,
+      "cost_cents": 3456.5092782912084,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "f32ff3a6d7977b6c9096127694a434f7ecf8fcec2a324e91e3a4adaa89f8bbb8",
+      "paths": [
+        "docs/experiments/17-montage-anticipatory-release/exploratory/Montage_1000__seed42_trial47.csv"
+      ]
+    },
+    {
+      "makespan_s": 299.2642793551073,
+      "energy_j": 347567.585410677,
+      "cost_cents": 3457.5969299127896,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "0937271f8361270ef391fe8bec7ee2414bb74a47b731e93e15f76f3f4e5076d0",
+      "paths": [
+        "docs/experiments/15-montage-joint-placement/results/Montage_1000__seed42_joint.csv",
+        "docs/experiments/15-montage-joint-placement/verification-rerun/Montage_1000__seed42_joint.csv",
+        "docs/experiments/16-montage-idle-slot-placement/results/Montage_1000__seed42_fallback.csv",
+        "docs/experiments/17-montage-anticipatory-release/results/Montage_1000__seed42_release.csv"
+      ]
+    },
+    {
+      "makespan_s": 297.120086455497,
+      "energy_j": 345729.5921151297,
+      "cost_cents": 3460.996092704118,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "7ff1cf191dd07a204dc9e442b23bfd425d068d55ee59e98aaa662aebd7e2599f",
+      "paths": [
+        "docs/experiments/28-montage-root-tail/results/best_root_time.csv"
+      ]
+    },
+    {
+      "makespan_s": 297.12298672888176,
+      "energy_j": 345720.1311909954,
+      "cost_cents": 3462.8958107832314,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "7f2362dba66690c8797569aa2731345609f4911239ac0ad6285df2d326cbfd85",
+      "paths": [
+        "docs/experiments/28-montage-root-tail/results/best_root_energy.csv"
+      ]
+    },
+    {
+      "makespan_s": 296.3872825018278,
+      "energy_j": 344897.2693148413,
+      "cost_cents": 3486.3219225049515,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "sha256": "97c58601fc75efa438508fb58e15afebf8dae626d2da008028f62a8622dcf495",
+      "paths": [
+        "docs/experiments/08-eacr-montage-seed42/full/schedules/Montage_1000__seed42.csv",
+        "docs/experiments/08-eacr-montage-seed42/reload/schedules/Montage_1000__seed42.csv",
+        "docs/experiments/09-eacr-montage-imitation-0005/full/schedules/Montage_1000__seed42.csv",
+        "docs/experiments/09-eacr-montage-imitation-0005/reload/schedules/Montage_1000__seed42.csv",
+        "docs/experiments/12-eacr-montage-five-seeds/legacy-reload/schedules/Montage_1000__seed42.csv"
+      ]
+    }
+  ]
+}
