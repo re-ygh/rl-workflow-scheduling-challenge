@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import runpy; runpy.run_path('../docs/experiments/34-montage-generic-repair/repair_pool.py', run_name='__main__')
+                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "../docs/experiments/34-montage-generic-repair/repair_pool.py", line 216, in <module>
+    main(parser.parse_args().out)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "../docs/experiments/34-montage-generic-repair/repair_pool.py", line 161, in main
+    found = reconstruct_panel(previous, paper)
+  File "../docs/experiments/34-montage-generic-repair/repair_pool.py", line 99, in reconstruct_panel
+    raise RuntimeError("Preregistered transfer panel no longer matches pinned trial evidence")
+RuntimeError: Preregistered transfer panel no longer matches pinned trial evidence
