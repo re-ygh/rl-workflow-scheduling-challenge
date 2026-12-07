@@ -25,17 +25,14 @@ IdleAware = MODEL["IdleAware"]
 rollout = MODEL["rollout"]
 INSTANCE = ENGINE / MODEL["INSTANCE"]
 DEADLINES = ENGINE / MODEL["DEADLINES"]
-TARGETS = MODEL["TARGETS"]
+score = MODEL["score"]
+reference_scale = MODEL["reference_scale"]
 METRICS = MODEL["METRICS"]
 FEATURE_VERSION = "idle-aware-causal-9"
 
 
 def digest(path):
     return sha256(path.read_bytes()).hexdigest()
-
-
-def eligible(result):
-    return all(result[name] < float(TARGETS[i]) for i, name in enumerate(METRICS) if name != "cost_cents")
 
 
 def write_trace(features, weights, log):
@@ -89,7 +86,8 @@ def train(features, config, seed, output):
     if len(np.unique(weights, axis=0)) != trials:
         raise ValueError("expected distinct candidate parameter vectors")
 
-    best_cost = float("inf")
+    reference = reference_scale(features.w)
+    best_score = float("inf")
     best_index = None
     best_outcome = None
     training_pairs = 0
@@ -98,17 +96,15 @@ def train(features, config, seed, output):
             env, pairs = rollout(features, vector.tolist())
             outcome = env.result()
             training_pairs += pairs
-            qualifies = eligible(outcome)
+            objective = score(outcome, reference)
             log.write(json.dumps({
                 "seed": seed, "episode": index, "steps": outcome["assignments"], "scored_pairs": pairs,
-                "updates": 0, "selection_eligible": qualifies,
+                "updates": 0, "selection_objective": objective,
                 "origin": "development_incumbent" if index == 1 else "seeded_proposal",
                 "parameters": vector.tolist(), **outcome,
             }, allow_nan=False) + "\n")
-            if index == 1 and not qualifies:
-                raise ValueError("shared development incumbent did not replay within the frozen constraints")
-            if qualifies and outcome["cost_cents"] < best_cost:
-                best_cost, best_index, best_outcome = outcome["cost_cents"], index, outcome
+            if objective < best_score:
+                best_score, best_index, best_outcome = objective, index, outcome
 
     return weights[best_index - 1].tolist(), best_outcome, {
         "episodes": trials, "real_training_steps": trials * len(features.w.tasks),

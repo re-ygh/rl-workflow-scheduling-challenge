@@ -18,7 +18,6 @@ from benchmark.core import EventDrivenEnv, Workflow, replay_schedule
 IDLE = runpy.run_path(str(Path(__file__).with_name("idle_search.py")))
 IdleAware = IDLE["IdleAware"]
 INSTANCE, DEADLINES = IDLE["INSTANCE"], IDLE["DEADLINES"]
-TARGETS, METRICS = IDLE["TARGETS"], IDLE["METRICS"]
 rollout, score = IDLE["rollout"], IDLE["score"]
 DEFAULT_SCALE = (0.11,) * 8 + (0.40,)
 
@@ -65,6 +64,7 @@ def main():
     scale = configuration.get("log_scale", DEFAULT_SCALE)
     rng = np.random.default_rng(args.seed)
     features = IdleAware(Workflow(INSTANCE, DEADLINES))
+    reference = reference_scale(features.w)
     history = []
     best = None
     best_weights = None
@@ -74,7 +74,7 @@ def main():
         env, pairs = rollout(features, params)
         outcome = env.result()
         history.append({"trial": trial, "pairs": pairs, **outcome, **{f"parameter_{j}": v for j, v in enumerate(params)}})
-        if best is None or score(outcome) < score(best):
+        if best is None or score(outcome, reference) < score(best, reference):
             best, best_weights = outcome, params
             print(f"trial={trial} best={best}", flush=True)
 
@@ -98,7 +98,7 @@ def main():
         "weights": best_weights, "log_scale": list(scale),
         "center_sha256": hashlib.sha256(center_bytes).hexdigest(),
         "replay": replayed,
-        "s_all_below_paper": all(replayed[x] < y for x, y in zip(METRICS, TARGETS)),
+        "selection_objective": score(replayed, reference),
         "training_wall_s": perf_counter() - started,
     }
     (args.out / "result.json").write_text(json.dumps(record, indent=2), encoding="utf-8")

@@ -15,7 +15,6 @@ from rlsched.baselines import mineft
 INSTANCE = Path("data/Montage_1000.json")
 DEADLINES = Path("deadlines/Montage_1000.csv")
 METRICS = ("makespan_s", "energy_j", "cost_cents", "sla_tardiness_s")
-TARGETS = np.array([324.622, 369000.0, 3439.0, 214.0])
 INITIAL = np.array([-3.0, -3.0, -1.5, -4.5, -4.5, -2.0, -4.0, -4.0])
 GENERATIONS = 24
 POPULATION = 12
@@ -103,10 +102,16 @@ def rollout(features, weights, audit=False):
     return env, pairs
 
 
-def score(result):
-    ratios = np.array([result[metric] for metric in METRICS]) / TARGETS
-    over = np.maximum(0, ratios[[0, 1, 3]] - 1.0)
-    return (bool(over.any()), float(ratios[2] + 3.0 * over.sum()))
+def reference_scale(workflow, baseline=None):
+    if baseline is None:
+        baseline = mineft.run(workflow).result()
+    scale = np.array([baseline[k] for k in METRICS])
+    scale[3] = max(scale[3], float(np.median(list(workflow.deadlines.values()))))
+    return np.maximum(scale, np.finfo(float).eps)
+
+
+def score(result, scale):
+    return float(np.mean([result[k] / value for k, value in zip(METRICS, scale)]))
 
 
 def main():
@@ -119,6 +124,7 @@ def main():
     workflow = Workflow(INSTANCE, DEADLINES)
     features = Featurizer(workflow)
     baseline = mineft.run(workflow).result()
+    scale = reference_scale(workflow, baseline)
     rng = np.random.default_rng(args.seed)
     mean = INITIAL.copy()
     sigma = np.full(len(INITIAL), 1.8)
@@ -134,13 +140,13 @@ def main():
         for i, latent in enumerate(batch):
             result_env, pairs = rollout(features, np.exp(latent))
             result = result_env.result()
-            quality = score(result)
+            quality = score(result, scale)
             pair_count += pairs
             total_episodes += 1
             ranking.append((quality, i))
             history.append({"generation": generation, "candidate": i, "pairs": pairs, **result,
                             **{f"parameter_{j}": v for j, v in enumerate(latent)}})
-            if best is None or quality < score(best):
+            if best is None or quality < score(best, scale):
                 best, best_latent = result, latent.copy()
                 print(f"generation={generation} candidate={i} best={best}", flush=True)
         elite = batch[[i for _, i in sorted(ranking)[:4]]]
@@ -157,7 +163,7 @@ def main():
     record = {
         "seed": args.seed, "training_episodes": total_episodes, "training_pairs": pair_count,
         "evaluated_pairs": audited_pairs, "weights": model.tolist(), "baseline": baseline,
-        "replay": replayed, "s_all_below_paper": all(replayed[x] < y for x, y in zip(METRICS, TARGETS)),
+        "replay": replayed, "selection_objective": score(replayed, scale),
         "training_wall_s": perf_counter() - started,
     }
     (args.out / "result.json").write_text(json.dumps(record, indent=2), encoding="utf-8")

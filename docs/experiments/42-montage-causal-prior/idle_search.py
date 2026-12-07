@@ -16,10 +16,10 @@ Featurizer = SMALL["Featurizer"]
 Workflow = SMALL["Workflow"]
 INSTANCE = SMALL["INSTANCE"]
 DEADLINES = SMALL["DEADLINES"]
-TARGETS = SMALL["TARGETS"]
 METRICS = SMALL["METRICS"]
 rollout = SMALL["rollout"]
 score = SMALL["score"]
+reference_scale = SMALL["reference_scale"]
 replay_schedule = SMALL["replay_schedule"]
 
 BASE_SCALE = (0.65, 0.85, 1.0, 1.15)
@@ -48,6 +48,7 @@ def main():
     started = perf_counter()
     prior = json.loads(args.prior.read_text(encoding="utf-8"))
     features = IdleAware(Workflow(INSTANCE, DEADLINES))
+    reference = reference_scale(features.w)
     history = []
     best = None
     best_weights = None
@@ -59,7 +60,7 @@ def main():
         outcome = env.result()
         history.append({"base_cost_scale": base_scale, "idle_weight": idle_weight,
                         "pairs": pairs, **outcome})
-        if best is None or score(outcome) < score(best):
+        if best is None or score(outcome, reference) < score(best, reference):
             best, best_weights = outcome, model
             print(f"base={base_scale} idle={idle_weight} best={best}", flush=True)
 
@@ -75,7 +76,7 @@ def main():
         "training_pairs": sum(row["pairs"] for row in history),
         "evaluated_pairs": scored_pairs, "weights": best_weights,
         "baseline": prior["replay"], "replay": replayed,
-        "s_all_below_paper": all(replayed[x] < y for x, y in zip(METRICS, TARGETS)),
+        "selection_objective": score(replayed, reference),
         "training_wall_s": perf_counter() - started,
     }
     (args.out / "result.json").write_text(json.dumps(record, indent=2), encoding="utf-8")

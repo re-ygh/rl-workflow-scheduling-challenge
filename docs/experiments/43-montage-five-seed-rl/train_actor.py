@@ -15,6 +15,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
+from rlsched.baselines import mineft
 from benchmark.core import EventDrivenEnv, Workflow, replay_schedule
 from rlsched.train import seed_all
 
@@ -26,7 +27,11 @@ DEADLINES = PROJECT / "deadlines/Montage_1000.csv"
 TEACHER_MODULE = HERE.parent / "41-montage-teacher-fidelity/context.py"
 DEMONSTRATION = HERE.parent / "34-montage-generic-repair/verified-results/qualified-89.csv"
 KEYS = ("makespan_s", "energy_j", "cost_cents", "sla_tardiness_s")
-PAPER = np.array([324.622, 369000.0, 3439.0, 214.0])
+def workflow_scale(workflow):
+    baseline = mineft.run(workflow).result()
+    scale = [baseline[key] for key in KEYS]
+    scale[3] = max(scale[3], float(np.median(list(workflow.deadlines.values()))))
+    return np.maximum(np.array(scale), np.finfo(float).eps)
 SUMMARY_DIM = 8
 
 
@@ -74,11 +79,11 @@ def json_line(stream, row):
     stream.write(json.dumps(row, allow_nan=False, separators=(",", ":")) + "\n")
 
 
-def state_context(env, state, partial):
+def state_context(env, state, partial, scale):
     n = len(env.w.tasks)
     return torch.tensor([len(env.scheduled) / n, len(env.completed) / n,
                          len(state["ready_tasks"]) / n, len(state["free_vms"]) / len(env.w.vms),
-                         *np.clip(partial / PAPER, 0, 5)], dtype=torch.float32)
+                         *np.clip(partial / scale, 0, 5)], dtype=torch.float32)
 
 
 def physical_increment(partial, pair, peak_idle, dynamic):
@@ -100,10 +105,11 @@ def episode(workflow, features, teacher, model, config, random, explore=0.0, tra
     partial = np.zeros(4)
     idle = sum(vm.idle_w for vm in workflow.vms)
     dynamic = {vm.id: vm.active_w - vm.idle_w for vm in workflow.vms}
+    scale = workflow_scale(workflow)
     data, increments = [], []
     while not env.done:
         pairs = torch.from_numpy(features.observe(env, state))
-        summary = state_context(env, state, partial)
+        summary = state_context(env, state, partial, scale)
         teacher_scores = teacher(pairs).reshape(-1)
         if model is None:
             scores = teacher_scores
@@ -140,9 +146,9 @@ def episode(workflow, features, teacher, model, config, random, explore=0.0, tra
     return env, data, np.stack(increments)
 
 
-def targets(increments, gamma, horizon):
+def targets(increments, gamma, horizon, scale):
     num_steps = len(increments)
-    scaled = -increments / (PAPER / num_steps)
+    scaled = -increments / (scale / num_steps)
     value = np.zeros_like(scaled)
     accumulator = np.zeros(4)
     for i in reversed(range(num_steps)):
@@ -154,8 +160,8 @@ def targets(increments, gamma, horizon):
     return torch.tensor(value, dtype=torch.float32), torch.tensor(forecast, dtype=torch.float32)
 
 
-def update_epoch(model, optimizer, samples, increments, config, random):
-    value_target, future_target = targets(increments, config["gamma"], config["future_horizon"])
+def update_epoch(model, optimizer, samples, increments, config, random, scale):
+    value_target, future_target = targets(increments, config["gamma"], config["future_horizon"], scale)
     total_updates = 0
     statistics = np.zeros(3)
     indexes = random.permutation(len(samples))
@@ -195,6 +201,7 @@ def update_epoch(model, optimizer, samples, increments, config, random):
 
 
 def train_rl(workflow, features, teacher, model, config, random, seed, output):
+    scale = workflow_scale(workflow)
     optimizer = torch.optim.AdamW(model.parameters(), lr=config["learning_rate"])
     total_steps = total_updates = 0
     with (output / "training.jsonl").open("x", encoding="utf-8") as log:
@@ -202,7 +209,7 @@ def train_rl(workflow, features, teacher, model, config, random, seed, output):
             progress = index / max(config["episodes"] - 1, 1)
             exploration = (1 - progress) * config["explore_start"] + progress * config["explore_end"]
             env, samples, increments = episode(workflow, features, teacher, model, config, random, exploration)
-            updates, losses = update_epoch(model, optimizer, samples, increments, config, random)
+            updates, losses = update_epoch(model, optimizer, samples, increments, config, random, scale)
             total_updates += updates
             total_steps += len(samples)
             row = {"seed": seed, "episode": index + 1, "updates": updates, "steps": len(samples),
