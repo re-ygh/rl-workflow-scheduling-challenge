@@ -1,0 +1,39 @@
+{
+  "instance": "Montage_1000",
+  "makespan_s": 342.0646891040394,
+  "energy_j": 383500.27768843475,
+  "cost_cents": 3469.608052805451,
+  "sla_tardiness_s": 20742.58483564829,
+  "assignments": 1000,
+  "instance_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "deadlines_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+  "seed": 42,
+  "variant": "untrained",
+  "config": {
+    "episodes": 20,
+    "width": 32,
+    "batch": 64,
+    "lr": 0.002,
+    "gamma": 0.98,
+    "probe_every": 32,
+    "probe_horizon": 3,
+    "deadline_penalty": 0.1,
+    "imitation_loss": 0.25
+  },
+  "budget": {
+    "reference_episodes": 1,
+    "reference_steps": 1000,
+    "fork_episodes": 63,
+    "fork_steps": 252
+  },
+  "train_fork_episodes": 0,
+  "train_fork_steps": 0,
+  "eval_probe_episodes": 63,
+  "eval_probe_steps": 252,
+  "training_s": 2.503675799998746,
+  "evaluation_with_diagnostics_s": 6.8991318000007595,
+  "score_ms_mean": 1.4965518000335578,
+  "score_ms_p95": 2.1724500008531322,
+  "model_parameters": 3963,
+  "schedule_sha256": "0c3132172c713c5aa264a4f7fd45ef1ee3518b29cf5e5936795b76ac89490f9e"
+}
