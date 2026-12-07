@@ -1,0 +1,7 @@
+path,sha256,bytes
+docs/experiments/39-learned-screen-probe.md,2fa2b4e772850efc2e3fcbd918a51b15725c8dbaf892d728c8be9fbaea37e8da,6927
+docs/experiments/39-learned-screen-probe/probe.py,845cfde8c0d4498ac1ac41d0728466b334c4739bb1e40106b9d21ea6a50a95a6,13000
+docs/experiments/39-learned-screen-probe/results/summary.json,4dbfe45dd7ce5d908f784ba686beaefbd9e321651308bb9816772ab79ef8f9f9,20525
+docs/experiments/39-learned-screen-probe/results/test_predictions.csv,a57b185121fe14214e4a1e6fb0a5b305f5563034539121fe71c706b2434ed67e,26417
+docs/experiments/39-learned-screen-probe/results/training_features.csv,d3bb31d8f64c72f184e7f87873689b4f49287ddb0ff3450965176c3e28c27e3c,16884
+docs/experiments/39-learned-screen-probe/verification.json,0f1aa5922fb3b052a9b302d43738da2351291cb600f0900e88975de7a19137d0,344
