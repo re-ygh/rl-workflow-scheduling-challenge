@@ -1,0 +1,11 @@
+{
+  "episodes": 20,
+  "width": 32,
+  "batch": 64,
+  "lr": 0.002,
+  "gamma": 0.98,
+  "probe_every": 32,
+  "probe_horizon": 3,
+  "deadline_penalty": 0.1,
+  "imitation_loss": 0.25
+}

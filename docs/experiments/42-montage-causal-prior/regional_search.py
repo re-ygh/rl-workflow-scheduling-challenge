@@ -19,6 +19,7 @@ IDLE = runpy.run_path(str(Path(__file__).with_name("idle_search.py")))
 IdleAware = IDLE["IdleAware"]
 INSTANCE, DEADLINES = IDLE["INSTANCE"], IDLE["DEADLINES"]
 rollout, score = IDLE["rollout"], IDLE["score"]
+reference_scale = IDLE["reference_scale"]
 DEFAULT_SCALE = (0.11,) * 8 + (0.40,)
 
 
