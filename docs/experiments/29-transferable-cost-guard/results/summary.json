@@ -1,0 +1,27 @@
+{
+  "development": [
+    {
+      "arm": "guard_0.00",
+      "slack_fraction": 0.0,
+      "median_cost_gain_pct": 0.0,
+      "qualifies": false
+    },
+    {
+      "arm": "guard_0.05",
+      "slack_fraction": 0.05,
+      "median_cost_gain_pct": -0.011957064465401146,
+      "qualifies": false
+    },
+    {
+      "arm": "guard_0.10",
+      "slack_fraction": 0.1,
+      "median_cost_gain_pct": -0.03244587001610101,
+      "qualifies": false
+    }
+  ],
+  "frozen": null,
+  "fresh": null,
+  "replayed_schedules": 15,
+  "training_episodes": 0,
+  "hypothetical_steps": 0
+}
