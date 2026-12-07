@@ -28,6 +28,8 @@
 
 مسیرهای بازپخش مستقل و مقایسه در [راستی‌آزمایی آزمایش ۲۳](experiments/23-montage-joint-allocation/verification.json) و [جدول مقایسه با آزمایش ۲۲](experiments/23-montage-joint-allocation/results/comparison.csv) آمده‌اند.
 
+دور پایانی همان زمان‌بندی آزمایش ۳۴ را بایت‌به‌بایت بازتولید کرد. [بازپخش مستقل، آزمون‌ها و پرامپت بعدی](experiments/40-supervisor-final-reproduction.md)
+
 ## نقشهٔ شاخه‌های GitHub
 
 | شاخه | کاربرد |
