@@ -1,0 +1,32 @@
+{
+ "instance": "s1_big_tasks500_vms5_ccr1p0_rep4",
+ "seed": 3042,
+ "makespan_s": 115091.01309970232,
+ "energy_j": 128115863.43152785,
+ "cost_cents": 1478061.758921442,
+ "sla_tardiness_s": 98657.32983798867,
+ "assignments": 500,
+ "weights": [
+  1.2714781126533965,
+  0.007433788939174338,
+  0.12329592536199831,
+  0.004065898428525687,
+  0.39120379630715174,
+  0.2204173019679568,
+  0.0009047629126302495,
+  0.10884115867722312,
+  0.34280169338443983,
+  0.006198964499742023,
+  0.011871016621335495
+ ],
+ "training_episodes": 20,
+ "training_steps": 10000,
+ "training_scored_pairs": 94080,
+ "evaluated_pairs": 5180,
+ "selected_episode": 17,
+ "training_s": 2.810464321999916,
+ "inference_s": 0.2554932739999458,
+ "gradient_updates": 0,
+ "forks": 0,
+ "reference_minimum_eft_runs": 1
+}
