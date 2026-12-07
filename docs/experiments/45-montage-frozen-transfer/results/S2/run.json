@@ -1,0 +1,13 @@
+{
+  "group": "S2",
+  "checkpoint_sha256": "8c9e6b7dba8ee0c218289857348ca728f3501336c67c4a1bcfa53638976caa41",
+  "actor_sources": {
+    "docs/experiments/42-montage-causal-prior/train_frozen.py": "408ac4c6aeb9e4c170a52d3f42c0868e7fe6db85ed46e391a641a97051ce526d",
+    "docs/experiments/42-montage-causal-prior/idle_search.py": "84b760c333940847a011bca5ae53a0bd70defd816a784b05676dcceaec65b2a3",
+    "docs/experiments/42-montage-causal-prior/train.py": "6c7136512f8749e69dab60db44bfcd32f97b26d35e702becc3922983cca4d0b2",
+    "deadline-priority-experiment/benchmark/core.py": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c"
+  },
+  "topologies": 10,
+  "replayed_schedules": 10,
+  "training_episodes_on_target": 0
+}

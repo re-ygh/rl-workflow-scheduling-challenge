@@ -1,0 +1,14 @@
+{
+  "independent_schedule_replays": 40,
+  "distinct_topologies": 32,
+  "argmax_decisions_recomputed": 24500,
+  "candidate_scores_recomputed": 710607,
+  "schedule_and_input_hashes_match": true,
+  "group_summary_recomputed": true,
+  "scientific_seed_slots_byte_identical_within_topology": true,
+  "general_tests_passed": 14,
+  "research_tests_passed": 4,
+  "smoke_test_passed": true,
+  "syntax_checked_files": 2,
+  "protected_files_verified": 71
+}
