@@ -202,6 +202,7 @@ def report(output, workers):
                                "replay_diagnostic": reason})
     write_csv(folder / "24_cells.csv", summary)
     write_csv(folder / "failed_cells.csv", losses)
+    write_csv(folder / "losing_cells.csv", [row for row in losses if not row["tier_a_cell"]])
     write_csv(folder / "ablation_groups.csv", outcomes)
     write_csv(folder / "per_run.csv", rows)
     write_csv(folder / "budget.csv", budgets)
