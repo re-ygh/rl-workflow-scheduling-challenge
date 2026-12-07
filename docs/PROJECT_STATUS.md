@@ -1,0 +1,38 @@
+# وضعیت پروژه و خروجی‌های منتخب
+
+به‌روزرسانی ۷ دسامبر ۲۰۲۶، روی شاخهٔ `experiment/eacr-single-run-20261207`.
+
+## وضعیت هر بخش
+
+| بخش | وضعیت و مدرک |
+|---|---|
+| بنچمارک و بازپخش | ورودی‌ها، موعدها و ارزیاب رسمی درس در مخزن موجودند. دستور بازپخش و حدود مقایسه با DAQ-TORL در [مرجع درس](COURSE_REFERENCE.md) ثبت شده‌اند. |
+| تحلیل دیرکرد | ممیزی Montage هر ۱٬۰۰۰ موعد را از minimum-EFT بازسازی کرد. مقایسه با میانگین چاپی دیرکرد توصیفی است و زمان‌بندی‌های تک‌اجرای نویسندگان برای مقایسهٔ جفتی در دسترس نبودند. [ممیزی موعدها](MONTAGE_DEADLINE_COMPARISON.md) |
+| مدل یادگیری تقویتی EACR | پنج اجرای مستقل با وزن تقلید ۰٫۰۲۵ روی Montage همان چهار معیار minimum-EFT را دادند. هزینهٔ هر پنج اجرا ۳٬۴۸۶٫۳۲ سنت و دیرکرد صفر بود. [آزمایش پنج بذر](experiments/12-eacr-montage-five-seeds.md) |
+| بنچمارک گسترده و حذف اجزا | گزارش EACR از بازپخش ۴۵ زمان‌بندی و تکمیل ۷۲ اجرای کنترلی خبر می‌دهد. شواهد خامِ کامل این بخش زیر `local-runs` و خارج از Git هستند. گزارش و کد بازتولید در [آزمایش ۰۶](experiments/06-counterfactual-regret.md) و [راهنمای EACR](../deadline-priority-experiment/README_EACR.md) آمده‌اند. |
+| بهینه‌سازی آفلاین Montage | کمترین هزینهٔ معتبر ثبت‌شده برای بذر ۴۲ اکنون ۳٬۴۴۰٫۱۵ سنت است. دیرکرد صفر و زمان و انرژی به‌ترتیب ۷٫۲۴٪ و ۵٫۳۵٪ بهتر از میانگین مقاله‌اند. هزینه هنوز ۱٫۱۵ سنت بالاتر از هدف است. [آزمایش ۲۳ و شواهد](experiments/23-montage-joint-allocation.md) |
+| مقاله و ارائه | نسخهٔ تحویلِ مواجهه با دیرکرد و اسلایدها موجودند. خروجی تک‌بذر آفلاین در گزارش آزمایش ثبت شده و نتیجهٔ سیاست یادگرفته‌شده یا نتیجهٔ پنج‌بذری آن روش محسوب نمی‌شود. [مقاله](../deadline-priority-experiment/pressure-results/delivery/manuscript.pdf) · [اسلایدها](../deadline-priority-experiment/pressure-results/delivery/defense.pdf) · [راهنمای بازتولید](REPRODUCE_QUEUE.md) |
+
+## خروجی‌های منتخب بذر ۴۲
+
+| خروجی | هزینه، سنت | زمان اتمام، ثانیه | انرژی، ژول | دیرکرد، ثانیه |
+|---|---:|---:|---:|---:|
+| [کم‌هزینه‌ترین خروجی معتبر آزمایش ۲۳](experiments/23-montage-joint-allocation/results/Montage_1000__seed42_lowest_cost.csv) | **3,440.1546** | 301.1089 | 349,258.87 | 0 |
+| [کمترین زمان و انرژی میان خروجی‌های آزمایش ۲۳](experiments/23-montage-joint-allocation/results/Montage_1000__seed42_fastest.csv) | 3,446.9704 | **300.5372** | **348,699.49** | 0 |
+| [پیشنهاد ارزان آزمایش ۱۹ با انرژی خارج از سقف](experiments/19-montage-cost-aware-suffix/results/Montage_1000__seed42_lowest_cost_trial.csv) | 3,432.2708 | 308.3641 | 355,264.48 | 0 |
+| میانگین مقاله | 3,439 | 324.622 | 369,000 | 214 |
+
+مسیرهای بازپخش مستقل و مقایسه در [راستی‌آزمایی آزمایش ۲۳](experiments/23-montage-joint-allocation/verification.json) و [جدول مقایسه با آزمایش ۲۲](experiments/23-montage-joint-allocation/results/comparison.csv) آمده‌اند.
+
+## نقشهٔ شاخه‌های GitHub
+
+| شاخه | کاربرد |
+|---|---|
+| `main` | شاخهٔ پیش‌فرض مخزن |
+| `experiment/eacr-single-run-20261207` | مسیر فعال و یکپارچهٔ آزمایش‌های Montage و مستندات این صفحه |
+| `aradrp-rl-workflow-scheduling-challenge` | آزمایش زمان‌بندی پاداش دیرکرد و [درخواست ادغام ۱](https://github.com/re-ygh/rl-workflow-scheduling-challenge/pull/1) |
+| `research/ready-queue-displacement` | پژوهش صف آماده و مواجهه با دیرکرد |
+| `research/multi-rival-reservations` | پژوهش رزرو ماشین برای چند کار |
+| `research/counterfactual-regret` | پیاده‌سازی و گزارش EACR و [درخواست ادغام ۲](https://github.com/re-ygh/rl-workflow-scheduling-challenge/pull/2) |
+
+در تاریخ ثبت این صفحه، HEAD هر چهار شاخهٔ پژوهشی در تاریخچهٔ شاخهٔ فعال قرار دارد. درخواست‌های ادغام ۱ و ۲ به `main` باز هستند. [مقایسهٔ شاخهٔ فعال با main](https://github.com/re-ygh/rl-workflow-scheduling-challenge/compare/main...experiment/eacr-single-run-20261207) · [فهرست آزمایش‌ها](experiments/README.md)

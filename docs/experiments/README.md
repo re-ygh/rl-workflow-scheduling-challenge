@@ -1,0 +1,29 @@
+# فهرست آزمایش‌ها
+
+| آزمایش | موضوع |
+|---|---|
+| [۰۱](01-deadline-priority.md) | اولویت‌دهی با موعد کارهای وابسته |
+| [۰۲](02-reward-timing-plan.md) | زمان ثبت دیرکرد در پاداش |
+| [۰۳](03-ready-queue-displacement.md) | جابه‌جایی در صف کارهای آماده |
+| [۰۴](04-ready-deadline-exposure.md) | سنجش مواجهه با دیرکرد |
+| [۰۵](05-multi-rival-reservations.md) | اثر رزرو ماشین بر چند کار |
+| [۰۶](06-counterfactual-regret.md) | مدل EACR و بنچمارک |
+| [۰۷](07-eacr-single-run.md) | اجرای مستقل EACR روی یک ورودی |
+| [۰۸](08-eacr-montage-seed42.md) | Montage بذر ۴۲ |
+| [۰۹](09-eacr-montage-imitation-0005.md) | کاهش وزن تقلید |
+| [۱۰](10-eacr-score-attribution.md) | سهم اجزای امتیاز EACR |
+| [۱۱](11-eacr-montage-warm-start-only.md) | تقلید فقط در پیش‌آموزش |
+| [۱۲](12-eacr-montage-five-seeds.md) | پنج بذر رسمی Montage |
+| [۱۳](13-eacr-montage-cost-bias.md) | اصلاح آفلاین هزینه |
+| [۱۴](14-eacr-montage-paired-swaps.md) | جابه‌جایی هماهنگ دو کار |
+| [۱۵](15-montage-joint-placement.md) | تخصیص هم‌زمان چند جایگاه |
+| [۱۶](16-montage-idle-slot-placement.md) | هزینهٔ ماشین جایگزین |
+| [۱۷](17-montage-anticipatory-release.md) | آزادسازی زودتر ماشین |
+| [۱۸](18-montage-sequential-release.md) | آزادسازی پیاپی |
+| [۱۹](19-montage-cost-aware-suffix.md) | زمان‌بندی هزینه‌آگاه انتهای Montage |
+| [۲۰](20-montage-energy-constrained-suffix.md) | سقف مستقیم انرژی |
+| [۲۱](21-montage-pre-tail-reallocation.md) | تغییر گروهی پیش از چهار کار آخر |
+| [۲۲](22-montage-incidental-cost.md) | هزینهٔ جابه‌جایی جانبی در انتخاب گروه |
+| [۲۳](23-montage-joint-allocation.md) | بهینه‌سازی مشترک موج پایانی و زنجیرهٔ آخر |
+
+هر گزارش شرایط اجرا و مسیر شواهد خودش را دارد. مرور وضعیت پروژه و مسیر خروجی‌های منتخب در [وضعیت پروژه](../PROJECT_STATUS.md) آمده است.

@@ -1,0 +1,62 @@
+{
+  "experiment_22_official_replay": {
+    "makespan_s": 301.0748918423348,
+    "energy_j": 349230.5606564565,
+    "cost_cents": 3440.191446071714,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "initial_solver_statuses": {
+    "0": 2,
+    "1": 6
+  },
+  "target_search_solver_statuses": {
+    "2": 6
+  },
+  "target_search_scope": "Infeasibility applies to this model, with the tested windows, fixed preceding decisions and first tail VMs.",
+  "outputs": {
+    "lowest_cost": {
+      "official_replay": {
+        "makespan_s": 301.10892389397003,
+        "energy_j": 349258.8745609651,
+        "cost_cents": 3440.154570651737,
+        "sla_tardiness_s": 0.0,
+        "assignments": 1000
+      },
+      "trial": 1,
+      "fixed_prefix": 982,
+      "changed_parallel_assignments": 8,
+      "changed_tail_assignments": 0,
+      "cost_target_pass": false
+    },
+    "fastest": {
+      "official_replay": {
+        "makespan_s": 300.53723337125246,
+        "energy_j": 348699.492011741,
+        "cost_cents": 3446.9704469900557,
+        "sla_tardiness_s": 0.0,
+        "assignments": 1000
+      },
+      "trial": 8,
+      "fixed_prefix": 956,
+      "changed_parallel_assignments": 32,
+      "changed_tail_assignments": 1,
+      "cost_target_pass": false
+    },
+    "lowest_energy": {
+      "official_replay": {
+        "makespan_s": 300.53723337125246,
+        "energy_j": 348699.492011741,
+        "cost_cents": 3446.9704469900557,
+        "sla_tardiness_s": 0.0,
+        "assignments": 1000
+      },
+      "trial": 8,
+      "fixed_prefix": 956,
+      "changed_parallel_assignments": 32,
+      "changed_tail_assignments": 1,
+      "cost_target_pass": false
+    }
+  },
+  "fastest_and_lowest_energy_are_one_schedule": true
+}
