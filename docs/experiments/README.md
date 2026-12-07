@@ -33,5 +33,10 @@
 | [۲۹](29-transferable-cost-guard.md) | آزمون برخط قید محلی هزینه |
 | [۳۰](30-montage-replay-frontier.md) | جبههٔ زمان‌بندی‌های بازپخش‌شده |
 | [۳۱](31-montage-deadline-repair.md) | اصلاح دیرکرد یک کار با تخصیص ثابت |
+| [۳۲](32-lookahead-cost-guard.md) | پیش‌نگری هزینه با شبیه‌ساز کامل |
+| [۳۳](33-lookahead-deadline-stress.md) | آزمون جفتی تنگی موعد |
+| [۳۴](34-montage-generic-repair.md) | ترمیم عمومی دیرکرد روی ماشین ثابت |
+| [۳۵](35-lookahead-screening.md) | غربال کوتاه و تأیید کامل |
+| [۳۶](36-lookahead-official-replay.md) | پیش‌نگری ثابت روی ۳۳ ورودی درس |
 
 هر گزارش شرایط اجرا و مسیر شواهد خودش را دارد. مرور وضعیت پروژه و مسیر خروجی‌های منتخب در [وضعیت پروژه](../PROJECT_STATUS.md) آمده است.
