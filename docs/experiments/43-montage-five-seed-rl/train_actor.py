@@ -27,6 +27,7 @@ DEADLINES = PROJECT / "deadlines/Montage_1000.csv"
 TEACHER_MODULE = HERE.parent / "41-montage-teacher-fidelity/context.py"
 DEMONSTRATION = HERE.parent / "34-montage-generic-repair/verified-results/qualified-89.csv"
 KEYS = ("makespan_s", "energy_j", "cost_cents", "sla_tardiness_s")
+
 def workflow_scale(workflow):
     baseline = mineft.run(workflow).result()
     scale = [baseline[key] for key in KEYS]
@@ -227,7 +228,7 @@ def main(seed, config_path, output, checkpoint):
     random = seed_all(seed, config["threads"])
     workflow = Workflow(DATA, DEADLINES)
     teacher_api = runpy.run_path(TEACHER_MODULE)
-    feature_version = teacher_api["PILOT"]["FEATURE_VERSION"]
+    feature_version = teacher_api["PILOT"]["FEATURE_VERSION"] + "-instance-reference"
     features = teacher_api["PairFeatures"](workflow)
     output.mkdir(parents=True, exist_ok=False)
     started = perf_counter()
