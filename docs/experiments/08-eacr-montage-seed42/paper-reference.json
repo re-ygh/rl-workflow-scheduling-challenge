@@ -1,0 +1,31 @@
+{
+  "source": "Instructor-supplied DAQ-TORL_paper.pdf, Table 10, PDF page 13",
+  "pdf_sha256": "febdab9c045301cc5ab6c7e85060160da9bc58f8b50e1e33c4f5c953e216ddfe",
+  "archive_member": "RL_Research_Challenge_02/paper/DAQ-TORL_paper.pdf",
+  "publisher_doi": "10.1016/j.future.2026.108881",
+  "aggregation": "Five stochastic runs on fixed Montage topology, mean and sample SD",
+  "paper_units": {
+    "makespan": "seconds",
+    "energy": "1e6 joules",
+    "cost": "1e3 cents",
+    "tardiness": "1e3 seconds"
+  },
+  "scaled_means": [
+    324.622,
+    0.369,
+    3.439,
+    0.214
+  ],
+  "replay_unit_means": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "replay_unit_sample_sd": {
+    "makespan_s": 2.1,
+    "energy_j": 2000,
+    "cost_cents": 3,
+    "sla_tardiness_s": 154
+  }
+}

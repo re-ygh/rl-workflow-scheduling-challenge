@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "makespan_s": 296.3872825018278,
+    "energy_j": 344897.2693148413,
+    "cost_cents": 3486.3219225049515,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "workflow_load_wall_s": 0.005798700003651902,
+  "schedule_generation_wall_s": 0.5517847999872174,
+  "replay_verified": true,
+  "single_metric_optimistic_floors": {
+    "makespan_s": 268.2891376611072,
+    "energy_j": 289545.9499574173,
+    "cost_cents": 1882.0523615592854,
+    "sla_tardiness_s": 0.0
+  },
+  "lp_makespan_floor_s": 268.2891376611072,
+  "optimistic_upper_bound_common_gain_pct_makespan_energy_cost": 4.000459664062783,
+  "bound_scope": "Fractional-work LP relaxation; ignores transfer, indivisibility, dependencies beyond a makespan floor; optimistic upper bound, not an achievable schedule or quality estimate of EACR."
+}

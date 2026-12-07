@@ -1,0 +1,124 @@
+{
+  "comparisons": [
+    {
+      "metric": "makespan_s",
+      "new": 303.34802596233305,
+      "previous_0025": 296.3872825018278,
+      "delta_vs_previous_0025": 6.960743460505228,
+      "improvement_pct_vs_previous_0025": -2.3485297350645604,
+      "previous_0005": 296.3872825018278,
+      "delta_vs_previous_0005": 6.960743460505228,
+      "improvement_pct_vs_previous_0005": -2.3485297350645604,
+      "minimum_eft": 296.3872825018278,
+      "delta_vs_minimum_eft": 6.960743460505228,
+      "improvement_pct_vs_minimum_eft": -2.3485297350645604,
+      "paper": 324.622,
+      "delta_vs_paper": -21.27397403766696,
+      "improvement_pct_vs_paper": 6.553460343928309
+    },
+    {
+      "metric": "energy_j",
+      "new": 350839.60557117953,
+      "previous_0025": 344897.2693148413,
+      "delta_vs_previous_0025": 5942.336256338225,
+      "improvement_pct_vs_previous_0025": -1.7229293430310495,
+      "previous_0005": 344897.2693148413,
+      "delta_vs_previous_0005": 5942.336256338225,
+      "improvement_pct_vs_previous_0005": -1.7229293430310495,
+      "minimum_eft": 344897.2693148413,
+      "delta_vs_minimum_eft": 5942.336256338225,
+      "improvement_pct_vs_minimum_eft": -1.7229293430310495,
+      "paper": 369000,
+      "delta_vs_paper": -18160.394428820466,
+      "improvement_pct_vs_paper": 4.9215161053714
+    },
+    {
+      "metric": "cost_cents",
+      "new": 3461.1604601984686,
+      "previous_0025": 3486.3219225049515,
+      "delta_vs_previous_0025": -25.161462306482917,
+      "improvement_pct_vs_previous_0025": 0.7217194185098144,
+      "previous_0005": 3486.3219225049515,
+      "delta_vs_previous_0005": -25.161462306482917,
+      "improvement_pct_vs_previous_0005": 0.7217194185098144,
+      "minimum_eft": 3486.3219225049515,
+      "delta_vs_minimum_eft": -25.161462306482917,
+      "improvement_pct_vs_minimum_eft": 0.7217194185098144,
+      "paper": 3439,
+      "delta_vs_paper": 22.160460198468627,
+      "improvement_pct_vs_paper": -0.6443867461026062
+    },
+    {
+      "metric": "sla_tardiness_s",
+      "new": 39375.02390549936,
+      "previous_0025": 0.0,
+      "delta_vs_previous_0025": 39375.02390549936,
+      "improvement_pct_vs_previous_0025": null,
+      "previous_0005": 0.0,
+      "delta_vs_previous_0005": 39375.02390549936,
+      "improvement_pct_vs_previous_0005": null,
+      "minimum_eft": 0.0,
+      "delta_vs_minimum_eft": 39375.02390549936,
+      "improvement_pct_vs_minimum_eft": null,
+      "paper": 214,
+      "delta_vs_paper": 39161.02390549936,
+      "improvement_pct_vs_paper": -18299.543881074467
+    }
+  ],
+  "timings": [
+    {
+      "phase": "training",
+      "new": 497.11355779999576,
+      "previous_0025": 277.5403277000005,
+      "previous_0005": 289.0627075000084,
+      "minimum_eft": null,
+      "paper": 206.63
+    },
+    {
+      "phase": "inference",
+      "new": 10.523821000009775,
+      "previous_0025": 5.537638699999661,
+      "previous_0005": 11.100023399994825,
+      "minimum_eft": 0.5488772999960929,
+      "paper": 2.675
+    },
+    {
+      "phase": "process_total",
+      "new": 511.7348687,
+      "previous_0025": 286.3503061,
+      "previous_0005": 304.1806945,
+      "minimum_eft": null,
+      "paper": null
+    }
+  ],
+  "budget": {
+    "reference_steps": 1000,
+    "bc_steps": 1000,
+    "bc_episodes": 1,
+    "gradient_updates": 2010,
+    "imitation_readout_updates": 189,
+    "fork_calls": 3775,
+    "fork_steps": 18875,
+    "direct_forecast_updates": 1018,
+    "real_training_steps": 20000,
+    "preference_updates": 120,
+    "episodes": 20,
+    "inference_steps": 1000
+  },
+  "audit_decisions": 1000,
+  "scored_pairs": 73847,
+  "independent_replay_passed": true,
+  "checkpoint_reload_byte_identical": true,
+  "exact_warm_start_readout_match_to_0025": true,
+  "all_rl_episodes_online_and_target_imitation_zero": true,
+  "evaluation_imitation_zero": true,
+  "baseline_artifacts_checked": {
+    "previous_0025": 25,
+    "previous_0005": 27
+  },
+  "decision_index_pair_differences": {
+    "previous_0025": 995,
+    "previous_0005": 995,
+    "minimum_eft": 995
+  }
+}

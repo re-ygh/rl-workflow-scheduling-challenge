@@ -55,6 +55,8 @@ def run(instance, deadlines, seed, output, config, variant="full", checkpoint=No
                     seed, variant, config, Path(instance).stem):
                 raise ValueError("Checkpoint metadata differs from requested run")
             trainer.model.load_state_dict(saved["model"], strict=True)
+            # The stage-specific scale is configuration, rather than a saved tensor.
+            trainer.use_post_warm_start_scoring()
             trainer.refresh_graph()
         train_time = perf_counter() - start
     with gzip.open(evidence / f"{name}.jsonl.gz", "wt", encoding="utf-8") as events:
@@ -74,6 +76,8 @@ def run(instance, deadlines, seed, output, config, variant="full", checkpoint=No
               "parameters": sum(p.numel() for p in trainer.model.parameters()),
               "platform": platform.platform(), "torch": torch.__version__, "numpy": np.__version__,
               "config": config, "matched_updates": matched_updates}
+    if "post_warm_start_imitation_scale" in config:
+        record["evaluation_imitation_scale"] = trainer.model.imitation_scale
     (logs / f"{name}.result.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
     print(json.dumps(record), flush=True)
     return record

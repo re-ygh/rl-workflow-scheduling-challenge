@@ -6,4 +6,9 @@ deadline-priority-experiment/deadlines/** -text
 deadline-priority-experiment/smoke_test.py -text
 deadline-priority-experiment/tests/test_environment.py -text
 
+# Experiment manifests hash the original artifact bytes, including line endings.
+docs/experiments/[0-9][0-9]-*/** -text whitespace=cr-at-eol
+# A saved Git patch uses spaces on empty context lines.
+docs/experiments/[0-9][0-9]-*/**/*.patch whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+
 *.pdf binary

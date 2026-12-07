@@ -385,9 +385,16 @@ class Trainer:
         self.budget["inference_steps"] = len(latencies)
         return env, np.asarray(latencies), None
 
+    def use_post_warm_start_scoring(self):
+        scale = self.config.get("post_warm_start_imitation_scale")
+        if scale is not None:
+            # The target policy scores next actions during RL as well.
+            self.model.imitation_scale = self.target.imitation_scale = scale
+
     def train(self, log):
         if self.variant not in ("no_bc", "untrained"):
             self.warm_start()
+        self.use_post_warm_start_scoring()
         if self.variant == "untrained":
             return
         baseline = 0.0
@@ -399,7 +406,11 @@ class Trainer:
             self.update_preferences(trajectory, reward, baseline)
             baseline = 0.9 * baseline + 0.1 * reward
             self.budget["episodes"] += 1
-            log({"episode": episode + 1, "reward": reward, **env.result(), **dict(self.budget)})
+            record = {"episode": episode + 1, "reward": reward, **env.result(), **dict(self.budget)}
+            if "post_warm_start_imitation_scale" in self.config:
+                record["imitation_scale"] = self.model.imitation_scale
+                record["target_imitation_scale"] = self.target.imitation_scale
+            log(record)
         if self.matched_updates is not None:
             if not self.replay:
                 raise ValueError("A trained ablation needs replay samples to match the update budget")

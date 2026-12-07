@@ -1,0 +1,10 @@
+{
+  "source": "DAQ-TORL Table 17, PDF page 15",
+  "pdf_sha256": "febdab9c045301cc5ab6c7e85060160da9bc58f8b50e1e33c4f5c953e216ddfe",
+  "runtime_s": {
+    "training": 206.63,
+    "inference": 2.675,
+    "process_total": null
+  },
+  "scope": "Published per-instance solver training and deterministic inference. This comparison does not control hardware, instrumentation or candidate scoring."
+}
