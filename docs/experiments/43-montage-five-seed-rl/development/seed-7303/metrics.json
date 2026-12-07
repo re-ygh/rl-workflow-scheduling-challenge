@@ -1,0 +1,47 @@
+{
+  "seed": 7303,
+  "makespan_s": 301.5065286580721,
+  "energy_j": 349586.55246531917,
+  "cost_cents": 3438.188439456489,
+  "sla_tardiness_s": 0.0,
+  "assignments": 1000,
+  "budget": {
+    "episodes": 20,
+    "real_training_steps": 20000,
+    "gradient_updates": 840,
+    "future_horizon": 4
+  },
+  "imitation": {
+    "seed": 7303,
+    "teacher_states": 1000,
+    "teacher_pairs": 83986,
+    "teacher_exact": 1000,
+    "minimum_raw_margin": 4.316227998430064e-07,
+    "normalized_target_max_abs_error": 6.202568414437337e-08,
+    "normalized_target_mean_abs_error": 1.959997511038323e-09,
+    "config": {
+      "width": 2048,
+      "ridge": 1e-09,
+      "score_margin": 0.3,
+      "threads": 1
+    },
+    "training_wall_s": 1.601640300010331
+  },
+  "imitation_control": {
+    "makespan_s": 301.5065286580721,
+    "energy_j": 349586.55246531917,
+    "cost_cents": 3438.188439456489,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "training_wall_s": 52.855796799995005,
+  "inference_wall_s": 4.079873499998939,
+  "config_sha256": "213e00e34041e887bc1d8daf3d118b196d42f8e7d2529dd720bc6c1c0d11c2a0",
+  "data_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "deadlines_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+  "schedule_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "teacher_training_only_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.2.6",
+  "python": "3.13.17"
+}

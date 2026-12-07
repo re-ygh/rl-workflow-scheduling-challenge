@@ -1,0 +1,41 @@
+{
+  "replayed_without_teacher_file": true,
+  "checkpoint_strict_load": true,
+  "first_decision_argmax_equivariant_on_permuted_pair_matrix": true,
+  "syntax_checked_scripts": [
+    "teacher.py",
+    "context.py"
+  ],
+  "seeds": {
+    "7301": {
+      "replay": {
+        "makespan_s": 301.5065286580721,
+        "energy_j": 349586.55246531917,
+        "cost_cents": 3438.188439456489,
+        "sla_tardiness_s": 0.0,
+        "assignments": 1000
+      },
+      "schedule_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+      "checkpoint_sha256": "a1efbf0f61224906cc2d42a62d26c8f6260e660f3f84c5cc6b873b90d883ef30",
+      "permuted_first_pair_matrix_raw_cost_score_relative_roundoff": 1.4671445059392395e-05,
+      "evaluated_pairs": 83986,
+      "min_score_margin": 0.9999999999999999,
+      "median_score_margin": 1.0
+    },
+    "7302": {
+      "replay": {
+        "makespan_s": 301.5065286580721,
+        "energy_j": 349586.55246531917,
+        "cost_cents": 3438.188439456489,
+        "sla_tardiness_s": 0.0,
+        "assignments": 1000
+      },
+      "schedule_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+      "checkpoint_sha256": "6296dafee0c0721f3aaca7f2da1d5a6ec755cacfa396a4a3f9b08e57b33820a2",
+      "permuted_first_pair_matrix_raw_cost_score_relative_roundoff": 3.973235833674462e-05,
+      "evaluated_pairs": 83986,
+      "min_score_margin": 0.9999999999999999,
+      "median_score_margin": 1.0
+    }
+  }
+}
