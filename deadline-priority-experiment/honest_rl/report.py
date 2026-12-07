@@ -225,6 +225,17 @@ def report(output, workers):
     write_csv(folder / "ablation_groups.csv", outcomes)
     write_csv(folder / "per_run.csv", rows)
     write_csv(folder / "budget.csv", budgets)
+    development = []
+    for sweep in ("development", "development-frozen"):
+        for record in json.loads((EXP / sweep / "selection.json").read_bytes()):
+            development.append({"sweep": sweep, "instance": record["instance"], "seed": record["seed"],
+                                "imitation_loss": record["weight"], **record["budget"],
+                                "train_fork_steps": record["train_fork_steps"],
+                                "eval_probe_steps": record["eval_probe_steps"],
+                                "training_s": record["training_s"],
+                                "selection_reference_episodes": int(record["weight"] == 0.1),
+                                "selection_reference_steps": record["assignments"] if record["weight"] == 0.1 else 0})
+    write_csv(folder / "development_budget.csv", development)
     write_csv(folder / "coverage_weights_diagnostics.csv", diagnostic)
     write_csv(folder / "forecast_errors.csv", prediction)
     rng = np.random.default_rng(46101)
