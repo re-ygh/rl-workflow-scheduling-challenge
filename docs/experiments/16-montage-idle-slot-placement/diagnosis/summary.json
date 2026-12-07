@@ -1,0 +1,22 @@
+{
+  "all_recorded_trial_metrics_reproduced": true,
+  "nominal_below_target": 2,
+  "executed_below_target": 0,
+  "best_nominal": {
+    "solve": 4,
+    "nominal_cost_cents": 3414.289371720194,
+    "executed_cost_cents": 3452.49007781867,
+    "execution_minus_nominal_cents": 38.200706098476076,
+    "matched_machines": 963,
+    "accepted": false
+  },
+  "best_executed": {
+    "solve": 3,
+    "nominal_cost_cents": 3421.598414838785,
+    "executed_cost_cents": 3446.194729853173,
+    "execution_minus_nominal_cents": 24.596315014387983,
+    "matched_machines": 977,
+    "accepted": false
+  },
+  "max_execution_cost_increase_cents": 38.200706098476076
+}

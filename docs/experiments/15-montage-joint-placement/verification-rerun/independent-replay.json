@@ -1,0 +1,34 @@
+{
+  "matches_original_artifact_bytes": {
+    "Montage_1000__seed42_joint.csv": true,
+    "trials.csv": true,
+    "comparison.csv": true,
+    "placement_changes.csv": true
+  },
+  "official_replay_rerun": {
+    "makespan_s": 299.2642793551073,
+    "energy_j": 347567.585410677,
+    "cost_cents": 3457.5969299127896,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "official_replay_experiment_14": {
+    "makespan_s": 300.1656869390974,
+    "energy_j": 348350.549436837,
+    "cost_cents": 3458.4281209322776,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "target_checks": {
+    "cost_below_3439": false,
+    "zero_tardiness": true,
+    "makespan_improvement_over_5_percent": true,
+    "energy_improvement_over_5_percent": true
+  },
+  "matching_solves_checked": 40,
+  "accepted_solves": [
+    18,
+    32
+  ],
+  "full_proposals_below_cost_target": 0
+}

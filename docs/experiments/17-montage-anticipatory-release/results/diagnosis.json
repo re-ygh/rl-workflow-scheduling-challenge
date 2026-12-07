@@ -1,0 +1,43 @@
+{
+  "individual_checks_passed": {
+    "target_on_requested_cheap_vm": 384,
+    "blocker_on_requested_destination": 347,
+    "blocker_dispatched_before_target": 2,
+    "cheap_vm_free_by_original_target_event": 382,
+    "target_dispatched_before_old_blocker_finished": 383
+  },
+  "both_requested_placements_realized": 347,
+  "checks_failed_among_both_placements": {
+    "blocker_dispatched_before_target": 345,
+    "cheap_vm_free_by_original_target_event": 2,
+    "target_dispatched_before_old_blocker_finished": 1
+  },
+  "cost_reduced_vs_incumbent": 131,
+  "cheapest_trial_78": {
+    "trial": "78",
+    "queue": "saving",
+    "target": "ID00508",
+    "blocker": "ID00008",
+    "cheap_vm": "VM_F5",
+    "requested_blocker_vm": "VM_F1",
+    "actual_blocker_vm": "VM_F1",
+    "original_target_vm": "VM_C1",
+    "actual_target_vm": "VM_F5",
+    "estimated_savings_cents": "2.936432863333721",
+    "estimated_pressure_s": "3.2213896899986594",
+    "original_target_event_s": "69.90597081936107",
+    "original_blocker_finish_s": "73.19824025213447",
+    "new_target_event_s": "69.23936708198113",
+    "new_cheap_vm_release_s": "69.23936708198113",
+    "new_blocker_order": "266",
+    "new_target_order": "258",
+    "release_realized": "False",
+    "before_cost_cents": "3457.5969299127896",
+    "accepted": "False",
+    "makespan_s": "299.45883785179916",
+    "energy_j": "347758.1257451624",
+    "cost_cents": "3455.5924482895916",
+    "sla_tardiness_s": "5.43258597415425",
+    "assignments": "1000"
+  }
+}

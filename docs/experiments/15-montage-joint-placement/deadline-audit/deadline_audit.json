@@ -1,0 +1,41 @@
+{
+  "paper_pdf_sha256": "febdab9c045301cc5ab6c7e85060160da9bc58f8b50e1e33c4f5c953e216ddfe",
+  "paper_sections": [
+    "3.3, Eq. 10",
+    "5.2",
+    "5.3",
+    "6.9",
+    "Table 10"
+  ],
+  "workflow_and_deadlines_equal_archive_bytes": true,
+  "packaged_generator_named": false,
+  "tasks": 1000,
+  "comparison_tolerance_s": 6e-10,
+  "errors": {
+    "first_minimum_eft_abs_error_s": {
+      "max": 5.115907697472721e-13,
+      "count_above_tolerance": 0
+    },
+    "lexical_minimum_eft_abs_error_s": {
+      "max": 7.684928552666435,
+      "count_above_tolerance": 70
+    }
+  },
+  "calibration_schedule_byte_identical_to_eacr_seed42": true,
+  "first_minimum_eft_metrics": {
+    "makespan_s": 296.3872825018278,
+    "energy_j": 344897.2693148413,
+    "cost_cents": 3486.3219225049515,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "lexical_minimum_eft_metrics": {
+    "makespan_s": 296.3872825018278,
+    "energy_j": 344897.2693148413,
+    "cost_cents": 3486.3219225049515,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_tardiness_mean_s": 214,
+  "paper_tardiness_sample_sd_s": 154
+}

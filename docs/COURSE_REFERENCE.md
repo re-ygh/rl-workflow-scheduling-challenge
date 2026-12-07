@@ -2,6 +2,8 @@
 
 The original student archive RL_Research_Challenge_02_STUDENT_EN.zip has SHA-256 4f517bd75791137ecf26876ad552bcb68f86c47711cf0f5e5adf294bc98c19b1. Its 78 files comprise 33 workflow JSONs, 33 calibrated deadlines, four simulator and replay modules, one environment test, the DAQ-TORL paper and six root release files. It supplies group-level paper numbers and a policy-free evaluator. There is no DAQ-TORL training implementation, checkpoint or reference schedule set in the archive. The older submission archives in the workspace contain the team's own schedules and ablations.
 
+An independent Montage audit recreated all 1,000 supplied deadlines to within 5.12e-13 seconds using Eq. (10) and the simulator's candidate order to resolve minimum-EFT ties. That calibration schedule is byte-identical to the seed-42 EACR output. The paper's published 214-second mean is suitable for a descriptive comparison on this deadline regime. Comparisons of learning mechanisms should account for the use of minimum-EFT imitation in EACR and the baseline's zero tardiness by construction. See the [Montage deadline audit](MONTAGE_DEADLINE_COMPARISON.md).
+
 ## First-stage grading clarification
 
 On 4 December 2026, the instructor's clarification relayed by the student permits taking the printed five-run mean as the target for one run. A strong single run is the first grading milestone. Stability over five distinct seeds is the subsequent full-credit milestone. The scorecard reports both any reduction and a reduction greater than 5 percent, without inferring a revised subject-by-subject weight or significance threshold.
