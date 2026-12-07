@@ -1,0 +1,39 @@
+{
+  "development": [
+    {
+      "arm": "lookahead_0.05",
+      "slack_fraction": 0.05,
+      "median_cost_gain_pct": 0.015402798516120399,
+      "planning_value_observed": true,
+      "qualifies": true
+    },
+    {
+      "arm": "lookahead_0.10",
+      "slack_fraction": 0.1,
+      "median_cost_gain_pct": 0.026815659329256756,
+      "planning_value_observed": true,
+      "qualifies": true
+    }
+  ],
+  "frozen": {
+    "arm": "lookahead_0.10",
+    "slack_fraction": 0.1,
+    "median_cost_gain_pct": 0.026815659329256756,
+    "planning_value_observed": true,
+    "qualifies": true
+  },
+  "fresh": {
+    "workflows": 6,
+    "median_cost_gain_pct": 0.20403000265882298,
+    "all_pass_quality": true,
+    "accepts": true
+  },
+  "replayed_schedules": 33,
+  "training_episodes": 0,
+  "max_proposals_per_workflow": 12,
+  "alternatives_per_step": 2,
+  "hypothetical_proposals": 50,
+  "accepted_proposals": 15,
+  "hypothetical_paths": 95,
+  "hypothetical_steps": 10625
+}
