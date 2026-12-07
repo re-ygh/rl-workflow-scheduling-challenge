@@ -43,6 +43,7 @@ def inspect(workflow, schedule, trace=None):
     state = env.observe()
     weights, pairs = [], 0
     before_ready = waiting = after_dispatch = 0.0
+    timeline = {}
     with schedule.open(newline="") as file:
         scheduled = list(csv.DictReader(file))
     recorded = None
@@ -72,6 +73,9 @@ def inspect(workflow, schedule, trace=None):
         ready = max((env.finish[p] for p in workflow.parents[task]), default=0.0)
         dispatch = env.time
         end = float(row["finish_s"])
+        start = float(row["start_s"])
+        parent = max(workflow.parents[task], key=env.finish.__getitem__, default=None)
+        timeline[task] = (parent, dispatch - ready, start - dispatch, end - start)
         late_ready, late_dispatch, late_finish = [max(0.0, moment - due) for moment in (ready, dispatch, end)]
         before_ready += late_ready
         waiting += late_dispatch - late_ready
@@ -80,8 +84,18 @@ def inspect(workflow, schedule, trace=None):
     result = env.result()
     assert np.isclose(before_ready + waiting + after_dispatch, result["sla_tardiness_s"])
     idle = sum(vm.idle_w for vm in workflow.vms) * result["makespan_s"]
+    chain = np.zeros(3)
+    latest = max(env.finish, key=env.finish.__getitem__)
+    while latest is not None:
+        latest, *segments = timeline[latest]
+        chain += segments
+    assert np.isclose(chain.sum(), result["makespan_s"])
+    min_cost = sum(task.mi for task in workflow.tasks) * min(
+        vm.price_cent_per_s / vm.mips for vm in workflow.vms)
     diagnostic = {"before_ready_s": before_ready, "ready_queue_s": waiting, "after_dispatch_s": after_dispatch,
                   "idle_energy_j": idle, "above_idle_energy_j": result["energy_j"] - idle,
+                  "chain_ready_queue_s": float(chain[0]), "chain_reserved_wait_s": float(chain[1]),
+                  "chain_execution_s": float(chain[2]), "cost_above_cheapest_assignment_cents": result["cost_cents"] - min_cost,
                   "decisions": len(scheduled), "pairs_audited": pairs}
     if weights:
         matrix = np.stack(weights)
@@ -164,8 +178,13 @@ def explain(metric, group, diagnostics, observed, reference):
         active = average("full", "above_idle_energy_j") - average("minimum_eft", "above_idle_energy_j")
         return f"Versus minimum-EFT, makespan-linked idle and above-idle energy changed by {idle:+.2f} J and {active:+.2f} J."
     if metric == "cost_cents":
-        return f"VM execution charges totaled {observed:,.2f} cents on average, {observed-reference:+.2f} cents versus minimum-EFT."
-    return f"The learned dispatch sequence finished {observed-reference:+.2f} seconds versus minimum-EFT on the same inputs."
+        premium = average("full", "cost_above_cheapest_assignment_cents")
+        return (f"The VM mix incurred {premium:,.2f} cents above the cheapest-machine allocation bound "
+                f"and {observed-reference:+.2f} cents versus minimum-EFT.")
+    labels = ("chain_ready_queue_s", "chain_reserved_wait_s", "chain_execution_s")
+    queue, reserved, compute = [average("full", label) - average("minimum_eft", label) for label in labels]
+    return (f"Versus minimum-EFT the last-finishing precedence chain changed by {queue:+.2f} s of ready-queue wait, "
+            f"{reserved:+.2f} s of reserved wait and {compute:+.2f} s of execution.")
 
 
 def report(output, workers):
