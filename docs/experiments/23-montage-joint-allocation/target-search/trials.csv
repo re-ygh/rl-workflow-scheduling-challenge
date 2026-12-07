@@ -1,0 +1,7 @@
+trial,fixed_prefix,parallel_tasks,first_tail_vm,tail_routes,solver_status,solve_wall_s,solver_gap,decoded,quality_pass,tail_route,changed_vm_assignments,makespan_s,energy_j,cost_cents,sla_tardiness_s
+1,982,14,VM_C2,65,2,0.017532500001834705,,False,False,,,,,,
+2,968,28,VM_C2,65,2,0.030148199992254376,,False,False,,,,,,
+3,940,56,VM_C2,65,2,0.12963940000918228,,False,False,,,,,,
+4,925,71,VM_C2,65,2,1.5062131000013324,,False,False,,,,,,
+5,900,96,VM_C2,65,2,3.6694098000007216,,False,False,,,,,,
+6,925,71,VM_C1,65,2,0.16673540000920184,,False,False,,,,,,

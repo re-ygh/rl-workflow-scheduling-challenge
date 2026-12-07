@@ -1,0 +1,126 @@
+{
+  "topologies": 12,
+  "replayed_schedules": 72,
+  "training_episodes": 0,
+  "slack_fraction": 0.1,
+  "max_proposals_per_workflow": 12,
+  "alternatives_per_step": 2,
+  "bootstrap_seed": 33033,
+  "bootstrap_replicates": 10000,
+  "conditions": {
+    "tight": {
+      "cases": 12,
+      "median_cost_gain_pct": 0.0,
+      "cluster_bootstrap_95_pct_interval": [
+        0.0,
+        0.0
+      ],
+      "range_cost_gain_pct": [
+        0.0,
+        0.0
+      ],
+      "cost_wins_ties_losses": [
+        0,
+        12,
+        0
+      ],
+      "quality_pass_cases": 12,
+      "accepts_original_gate": false,
+      "max_tardiness_delta_s": 0.0,
+      "max_makespan_regression_pct": -0.0,
+      "max_energy_regression_pct": -0.0,
+      "hypothetical_paths": 0,
+      "hypothetical_steps": 0,
+      "hypothetical_wall_s": 0.0,
+      "inference_wall_s": 0.23678179999114946,
+      "median_run_choice_ms_p95": 0.0033999967854470015,
+      "max_run_choice_ms_p95": 0.010099989594891667
+    },
+    "loose": {
+      "cases": 12,
+      "median_cost_gain_pct": 0.2378527989943452,
+      "cluster_bootstrap_95_pct_interval": [
+        0.11672261899534324,
+        0.8177168076906103
+      ],
+      "range_cost_gain_pct": [
+        0.011392487863918964,
+        1.3332106396082897
+      ],
+      "cost_wins_ties_losses": [
+        12,
+        0,
+        0
+      ],
+      "quality_pass_cases": 12,
+      "accepts_original_gate": true,
+      "max_tardiness_delta_s": 0.0,
+      "max_makespan_regression_pct": 0.9443985204379645,
+      "max_energy_regression_pct": 0.28789582720839807,
+      "hypothetical_paths": 210,
+      "hypothetical_steps": 22204,
+      "hypothetical_wall_s": 1.9739816999790492,
+      "inference_wall_s": 2.229767599972547,
+      "median_run_choice_ms_p95": 0.02710000262595713,
+      "max_run_choice_ms_p95": 0.9793000062927604
+    }
+  },
+  "pooled": {
+    "cases": 24,
+    "median_cost_gain_pct": 0.005696243931959482,
+    "cluster_bootstrap_95_pct_interval": [
+      0.005696243931959482,
+      0.06206352678156425
+    ],
+    "range_cost_gain_pct": [
+      0.0,
+      1.3332106396082897
+    ],
+    "cost_wins_ties_losses": [
+      12,
+      12,
+      0
+    ],
+    "quality_pass_cases": 24,
+    "accepts_original_gate": false,
+    "max_tardiness_delta_s": 0.0,
+    "max_makespan_regression_pct": 0.9443985204379645,
+    "max_energy_regression_pct": 0.28789582720839807,
+    "hypothetical_paths": 210,
+    "hypothetical_steps": 22204,
+    "hypothetical_wall_s": 1.9739816999790492,
+    "inference_wall_s": 2.4665493999636965,
+    "median_run_choice_ms_p95": 0.006200003554113209,
+    "max_run_choice_ms_p95": 0.9793000062927604
+  },
+  "paired_loose_minus_tight_median_pct_points": 0.2378527989943452,
+  "paired_loose_minus_tight_cluster_bootstrap_95_pct_interval": [
+    0.11672261899534324,
+    0.8177168076906103
+  ],
+  "no_fork_controls": {
+    "tight": {
+      "median_cost_gain_pct": 0.0,
+      "quality_pass_cases": 12
+    },
+    "loose": {
+      "median_cost_gain_pct": 0.013115374979682825,
+      "quality_pass_cases": 8
+    }
+  },
+  "rollout_proposals": 112,
+  "accepted_proposals": 32,
+  "wall_s": 8.12626810000802,
+  "python": "3.13.17",
+  "numpy": "2.2.6",
+  "course_evaluator_reference": "34c4e3ef4676f06968529f71751263010c6d1dae",
+  "frozen_lf_sha256": {
+    "docs/experiments/32-lookahead-cost-guard/lookahead.py": "5c477c2e91735765b42707fbedb039f63405637287f8f872ff17234709b388ee",
+    "docs/experiments/29-transferable-cost-guard/pilot.py": "4d03497ae0a6a7151e372d0d46bf66eacafddb1701ede124a971fae8d196201e",
+    "deadline-priority-experiment/benchmark/core.py": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c",
+    "deadline-priority-experiment/rlsched/fastfork.py": "a6870c46ea075cd1ad7ebc3c52ff42dd639f5ffa2f851c934378c3350b6fd1f8",
+    "deadline-priority-experiment/rlsched/baselines/mineft.py": "191ad3dd3504a7e1b95c045779059734350f2013e5c9471fa9365c07dbc15104",
+    "deadline-priority-experiment/multi_rival_trial.py": "457abb3b83e561a67fcce183001d5dd3ef389c6320151cd1543fb842cccd5a7e",
+    "deadline-priority-experiment/run.py": "3b259dc1843691d248273e51093592d27a457efbd7d44186bb807cd6ecca4d5a"
+  }
+}

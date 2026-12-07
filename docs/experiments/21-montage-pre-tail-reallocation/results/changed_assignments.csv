@@ -1,0 +1,6 @@
+task,before_last_four,experiment_20_vm,new_vm
+ID00432,True,VM_C1,VM_F1
+ID00211,True,VM_F1,VM_C1
+ID00972,True,VM_C1,VM_F2
+ID00975,True,VM_C2,VM_F2
+ID00900,True,VM_F2,VM_C1

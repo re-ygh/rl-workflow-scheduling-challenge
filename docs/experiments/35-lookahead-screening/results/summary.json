@@ -1,0 +1,100 @@
+{
+  "panel": [
+    [
+      150,
+      35001,
+      4,
+      0.95
+    ],
+    [
+      240,
+      35002,
+      30,
+      1.1
+    ],
+    [
+      330,
+      35003,
+      80,
+      1.15
+    ],
+    [
+      150,
+      35004,
+      80,
+      1.15
+    ],
+    [
+      240,
+      35005,
+      4,
+      0.95
+    ],
+    [
+      330,
+      35006,
+      30,
+      1.1
+    ]
+  ],
+  "slack_fraction": 0.1,
+  "replayed_schedules": 30,
+  "training_episodes": 0,
+  "exact_hypothetical_steps": 9812,
+  "diagnostic_shadow_steps": 5682,
+  "exact_hypothetical_wall_s": 1.1626913000218337,
+  "screens": [
+    {
+      "horizon": 8,
+      "true_accepts": 9,
+      "false_accepts": 11,
+      "true_rejects": 13,
+      "false_rejects": 0,
+      "precision": 0.45,
+      "recall": 1.0,
+      "paired_hypothetical_steps": 6062,
+      "paired_hypothetical_wall_s": 0.6649286000028951,
+      "step_saving_fraction": 0.38218507949449654,
+      "cost_delta_vs_exact_median_cents": 0.0,
+      "cost_delta_vs_exact_max_cents": 0.0,
+      "late_delta_vs_exact_max_s": 0.0,
+      "passes_paired_quality": true,
+      "qualifies": true
+    },
+    {
+      "horizon": 24,
+      "true_accepts": 9,
+      "false_accepts": 5,
+      "true_rejects": 19,
+      "false_rejects": 0,
+      "precision": 0.6428571428571429,
+      "recall": 1.0,
+      "paired_hypothetical_steps": 4482,
+      "paired_hypothetical_wall_s": 0.4743453000410227,
+      "step_saving_fraction": 0.5432123929881778,
+      "cost_delta_vs_exact_median_cents": 0.0,
+      "cost_delta_vs_exact_max_cents": 0.0,
+      "late_delta_vs_exact_max_s": 0.0,
+      "passes_paired_quality": true,
+      "qualifies": true
+    },
+    {
+      "horizon": 64,
+      "true_accepts": 9,
+      "false_accepts": 5,
+      "true_rejects": 19,
+      "false_rejects": 0,
+      "precision": 0.6428571428571429,
+      "recall": 1.0,
+      "paired_hypothetical_steps": 5696,
+      "paired_hypothetical_wall_s": 0.6378505999455228,
+      "step_saving_fraction": 0.41948634325315937,
+      "cost_delta_vs_exact_median_cents": 0.0,
+      "cost_delta_vs_exact_max_cents": 0.0,
+      "late_delta_vs_exact_max_s": 0.0,
+      "passes_paired_quality": true,
+      "qualifies": true
+    }
+  ],
+  "chosen_horizon": 24
+}

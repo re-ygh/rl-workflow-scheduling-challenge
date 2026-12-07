@@ -1,0 +1,66 @@
+{
+  "independent_replays": 15,
+  "matching_input_hash_pairs": 15,
+  "identical_cost_off_schedule_files": 3,
+  "project_unit_tests_passed": 14,
+  "research_unit_tests_passed": 4,
+  "smoke_passed": true,
+  "guard_inference_wall_s_range": [
+    0.09957829999621026,
+    0.5421550000028219
+  ],
+  "guard_choice_p95_ms_range": [
+    0.0037999998312443495,
+    0.011399999493733048
+  ],
+  "exploratory_s2_first_divergence": {
+    "reference": {
+      "decision_order": "221",
+      "event_s": "40190.884739458386",
+      "task_id": "T329",
+      "vm_id": "VM_F2",
+      "start_s": "40190.94268267062",
+      "finish_s": "42215.659909333684"
+    },
+    "guard": {
+      "decision_order": "221",
+      "event_s": "40190.884739458386",
+      "task_id": "T329",
+      "vm_id": "VM_F3",
+      "start_s": "40190.884739458386",
+      "finish_s": "42337.52063866039"
+    },
+    "task_immediate_savings_cents": 358.6049525127719,
+    "changed_vm_assignments_vs_reference": 413,
+    "new_tardy_tasks": 15,
+    "new_tardy_descendants_of_first_override": 1,
+    "total_tardiness_s": 34999.342323915225,
+    "largest_tardy_tasks": [
+      {
+        "task_id": "T483",
+        "late_s": 7839.620855185873,
+        "descendant": false
+      },
+      {
+        "task_id": "T200",
+        "late_s": 3980.7096515361773,
+        "descendant": false
+      },
+      {
+        "task_id": "T340",
+        "late_s": 3665.1847420430713,
+        "descendant": false
+      },
+      {
+        "task_id": "T311",
+        "late_s": 3211.8606008961506,
+        "descendant": false
+      },
+      {
+        "task_id": "T362",
+        "late_s": 2514.8489119980804,
+        "descendant": false
+      }
+    ]
+  }
+}

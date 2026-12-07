@@ -1,0 +1,352 @@
+{
+  "role": "behavior cloning only",
+  "rl_episodes": 0,
+  "actor": {
+    "input_dim": 54,
+    "width": 192,
+    "feature_version": 1
+  },
+  "teacher_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "identity": false,
+  "replayed": {
+    "makespan_s": 299.66750245387374,
+    "energy_j": 348090.66515917965,
+    "cost_cents": 3443.8666875758054,
+    "sla_tardiness_s": 252.36089073493488,
+    "assignments": 1000
+  },
+  "evaluated_pairs": 83429,
+  "min_score_margin": 0.000858306884765625,
+  "median_score_margin": 2.6740951538085938,
+  "seed": 7302,
+  "config": {
+    "width": 192,
+    "epochs": 120,
+    "negative_count": 16,
+    "batch_size": 24,
+    "learning_rate": 0.0015,
+    "mining_interval": 4,
+    "threads": 2
+  },
+  "feature_version": 1,
+  "input_dim": 54,
+  "teacher_pairs": 83986,
+  "teacher_exact": 871,
+  "teacher_states": 1000,
+  "feature_collisions": 0,
+  "train_pairs": 3705000,
+  "updates": 5040,
+  "curve": [
+    {
+      "epoch": 0,
+      "train_pairs": 0,
+      "updates": 0,
+      "teacher_exact": 18,
+      "teacher_states": 1000,
+      "minimum_margin": -0.4800879657268524,
+      "median_margin": -0.17997369170188904,
+      "wall_s": 0.17592370000784285
+    },
+    {
+      "epoch": 4,
+      "train_pairs": 123500,
+      "updates": 168,
+      "teacher_exact": 324,
+      "teacher_states": 1000,
+      "minimum_margin": -4.765051364898682,
+      "median_margin": -0.22173213958740234,
+      "wall_s": 1.3294263999996474
+    },
+    {
+      "epoch": 8,
+      "train_pairs": 247000,
+      "updates": 336,
+      "teacher_exact": 354,
+      "teacher_states": 1000,
+      "minimum_margin": -4.886611461639404,
+      "median_margin": -0.13240814208984375,
+      "wall_s": 2.568952800007537
+    },
+    {
+      "epoch": 12,
+      "train_pairs": 370500,
+      "updates": 504,
+      "teacher_exact": 374,
+      "teacher_states": 1000,
+      "minimum_margin": -3.1541919708251953,
+      "median_margin": -0.0887153148651123,
+      "wall_s": 3.7168780000065453
+    },
+    {
+      "epoch": 16,
+      "train_pairs": 494000,
+      "updates": 672,
+      "teacher_exact": 388,
+      "teacher_states": 1000,
+      "minimum_margin": -3.9077553749084473,
+      "median_margin": -0.07596158981323242,
+      "wall_s": 4.9065031000063755
+    },
+    {
+      "epoch": 20,
+      "train_pairs": 617500,
+      "updates": 840,
+      "teacher_exact": 407,
+      "teacher_states": 1000,
+      "minimum_margin": -4.6850810050964355,
+      "median_margin": -0.0790940523147583,
+      "wall_s": 6.1817210000008345
+    },
+    {
+      "epoch": 24,
+      "train_pairs": 741000,
+      "updates": 1008,
+      "teacher_exact": 420,
+      "teacher_states": 1000,
+      "minimum_margin": -5.989949703216553,
+      "median_margin": -0.06315946578979492,
+      "wall_s": 7.368996100005461
+    },
+    {
+      "epoch": 28,
+      "train_pairs": 864500,
+      "updates": 1176,
+      "teacher_exact": 464,
+      "teacher_states": 1000,
+      "minimum_margin": -3.1353702545166016,
+      "median_margin": -0.04337024688720703,
+      "wall_s": 8.660142600012477
+    },
+    {
+      "epoch": 32,
+      "train_pairs": 988000,
+      "updates": 1344,
+      "teacher_exact": 472,
+      "teacher_states": 1000,
+      "minimum_margin": -3.6159565448760986,
+      "median_margin": -0.015484333038330078,
+      "wall_s": 9.890350300003774
+    },
+    {
+      "epoch": 36,
+      "train_pairs": 1111500,
+      "updates": 1512,
+      "teacher_exact": 499,
+      "teacher_states": 1000,
+      "minimum_margin": -3.5763118267059326,
+      "median_margin": -0.0017774105072021484,
+      "wall_s": 11.146782300013001
+    },
+    {
+      "epoch": 40,
+      "train_pairs": 1235000,
+      "updates": 1680,
+      "teacher_exact": 515,
+      "teacher_states": 1000,
+      "minimum_margin": -5.5572919845581055,
+      "median_margin": 0.02526092529296875,
+      "wall_s": 12.327543000006699
+    },
+    {
+      "epoch": 44,
+      "train_pairs": 1358500,
+      "updates": 1848,
+      "teacher_exact": 541,
+      "teacher_states": 1000,
+      "minimum_margin": -12.264976501464844,
+      "median_margin": 0.056247711181640625,
+      "wall_s": 13.600089800005662
+    },
+    {
+      "epoch": 48,
+      "train_pairs": 1482000,
+      "updates": 2016,
+      "teacher_exact": 559,
+      "teacher_states": 1000,
+      "minimum_margin": -3.3511576652526855,
+      "median_margin": 0.0662078857421875,
+      "wall_s": 14.86711770000693
+    },
+    {
+      "epoch": 52,
+      "train_pairs": 1605500,
+      "updates": 2184,
+      "teacher_exact": 573,
+      "teacher_states": 1000,
+      "minimum_margin": -4.728011131286621,
+      "median_margin": 0.17137330770492554,
+      "wall_s": 16.118622900001355
+    },
+    {
+      "epoch": 56,
+      "train_pairs": 1729000,
+      "updates": 2352,
+      "teacher_exact": 597,
+      "teacher_states": 1000,
+      "minimum_margin": -6.050113677978516,
+      "median_margin": 0.23275375366210938,
+      "wall_s": 17.351890600009938
+    },
+    {
+      "epoch": 60,
+      "train_pairs": 1852500,
+      "updates": 2520,
+      "teacher_exact": 633,
+      "teacher_states": 1000,
+      "minimum_margin": -5.3809709548950195,
+      "median_margin": 0.37215423583984375,
+      "wall_s": 18.539461000007577
+    },
+    {
+      "epoch": 64,
+      "train_pairs": 1976000,
+      "updates": 2688,
+      "teacher_exact": 641,
+      "teacher_states": 1000,
+      "minimum_margin": -5.263545036315918,
+      "median_margin": 0.4693523645401001,
+      "wall_s": 19.819273800007068
+    },
+    {
+      "epoch": 68,
+      "train_pairs": 2099500,
+      "updates": 2856,
+      "teacher_exact": 662,
+      "teacher_states": 1000,
+      "minimum_margin": -8.128660202026367,
+      "median_margin": 0.651003360748291,
+      "wall_s": 21.209368700001505
+    },
+    {
+      "epoch": 72,
+      "train_pairs": 2223000,
+      "updates": 3024,
+      "teacher_exact": 710,
+      "teacher_states": 1000,
+      "minimum_margin": -28.925905227661133,
+      "median_margin": 0.8607854843139648,
+      "wall_s": 22.55828960001236
+    },
+    {
+      "epoch": 76,
+      "train_pairs": 2346500,
+      "updates": 3192,
+      "teacher_exact": 720,
+      "teacher_states": 1000,
+      "minimum_margin": -6.620232582092285,
+      "median_margin": 1.1764225959777832,
+      "wall_s": 23.829349200008437
+    },
+    {
+      "epoch": 80,
+      "train_pairs": 2470000,
+      "updates": 3360,
+      "teacher_exact": 735,
+      "teacher_states": 1000,
+      "minimum_margin": -5.116031646728516,
+      "median_margin": 1.6143031120300293,
+      "wall_s": 25.079655300010927
+    },
+    {
+      "epoch": 84,
+      "train_pairs": 2593500,
+      "updates": 3528,
+      "teacher_exact": 754,
+      "teacher_states": 1000,
+      "minimum_margin": -8.369623184204102,
+      "median_margin": 1.9304046630859375,
+      "wall_s": 26.24153010000009
+    },
+    {
+      "epoch": 88,
+      "train_pairs": 2717000,
+      "updates": 3696,
+      "teacher_exact": 790,
+      "teacher_states": 1000,
+      "minimum_margin": -9.299503326416016,
+      "median_margin": 2.2151031494140625,
+      "wall_s": 27.57456720000482
+    },
+    {
+      "epoch": 92,
+      "train_pairs": 2840500,
+      "updates": 3864,
+      "teacher_exact": 807,
+      "teacher_states": 1000,
+      "minimum_margin": -5.296012878417969,
+      "median_margin": 2.5471420288085938,
+      "wall_s": 28.848990099999355
+    },
+    {
+      "epoch": 96,
+      "train_pairs": 2964000,
+      "updates": 4032,
+      "teacher_exact": 786,
+      "teacher_states": 1000,
+      "minimum_margin": -28.519634246826172,
+      "median_margin": 2.2627906799316406,
+      "wall_s": 30.144410500011873
+    },
+    {
+      "epoch": 100,
+      "train_pairs": 3087500,
+      "updates": 4200,
+      "teacher_exact": 824,
+      "teacher_states": 1000,
+      "minimum_margin": -3.50640869140625,
+      "median_margin": 2.90093994140625,
+      "wall_s": 31.36604900000384
+    },
+    {
+      "epoch": 104,
+      "train_pairs": 3211000,
+      "updates": 4368,
+      "teacher_exact": 818,
+      "teacher_states": 1000,
+      "minimum_margin": -8.319787979125977,
+      "median_margin": 3.1948184967041016,
+      "wall_s": 32.6406774000061
+    },
+    {
+      "epoch": 108,
+      "train_pairs": 3334500,
+      "updates": 4536,
+      "teacher_exact": 850,
+      "teacher_states": 1000,
+      "minimum_margin": -7.774120330810547,
+      "median_margin": 3.3810462951660156,
+      "wall_s": 33.820043100000476
+    },
+    {
+      "epoch": 112,
+      "train_pairs": 3458000,
+      "updates": 4704,
+      "teacher_exact": 831,
+      "teacher_states": 1000,
+      "minimum_margin": -14.83621597290039,
+      "median_margin": 3.714519500732422,
+      "wall_s": 35.05918520000705
+    },
+    {
+      "epoch": 116,
+      "train_pairs": 3581500,
+      "updates": 4872,
+      "teacher_exact": 856,
+      "teacher_states": 1000,
+      "minimum_margin": -11.051233291625977,
+      "median_margin": 4.136983871459961,
+      "wall_s": 36.33835390000604
+    },
+    {
+      "epoch": 120,
+      "train_pairs": 3705000,
+      "updates": 5040,
+      "teacher_exact": 871,
+      "teacher_states": 1000,
+      "minimum_margin": -6.6892547607421875,
+      "median_margin": 4.2213134765625,
+      "wall_s": 37.53393810000853
+    }
+  ],
+  "training_wall_s": 37.534448600010364
+}

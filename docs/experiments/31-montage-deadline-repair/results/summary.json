@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "max_proposals": 3,
+  "trials": 3,
+  "rejected_source_official_replay": {
+    "makespan_s": 301.5453291816021,
+    "energy_j": 349618.7199791081,
+    "cost_cents": 3438.1963336429408,
+    "sla_tardiness_s": 0.7176863104586744,
+    "assignments": 1000
+  },
+  "valid_control_official_replay": {
+    "makespan_s": 300.62482021790305,
+    "energy_j": 348839.6934361863,
+    "cost_cents": 3439.368592079823,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "baseline_order_reproduced": true,
+  "goal_reached": false,
+  "selected": null,
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "result": {
+    "makespan_s": 300.62482021790305,
+    "energy_j": 348839.6934361863,
+    "cost_cents": 3439.368592079823,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "input_sha256": {
+    "trial_387": "2892151437aad77859e253b60bc0a311820a59122de53f5bda96a431bb3dcc7c",
+    "trial_387_diagnosis": "22b2595e764feaf9bc8495618aa2911a0c20a5bdb8cea4d854378e7903ebb341",
+    "valid_control": "99ac832dbd0aa5d4404484053110782864894f10e0a98e284dd4827c377dfffc",
+    "control_summary": "05afebfc59c9360645f281e87e77ed7c7c0377fbfc0c63143f1cf0497281a9c9",
+    "workflow": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c"
+  }
+}

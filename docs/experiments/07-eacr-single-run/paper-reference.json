@@ -1,0 +1,25 @@
+{
+  "source": "Instructor-supplied DAQ-TORL_paper.pdf, Table 9, PDF page 12",
+  "pdf_sha256": "febdab9c045301cc5ab6c7e85060160da9bc58f8b50e1e33c4f5c953e216ddfe",
+  "archive_member": "RL_Research_Challenge_02/paper/DAQ-TORL_paper.pdf",
+  "publisher_doi": "10.1016/j.future.2026.108881",
+  "aggregation": "S1 scenario mean over ten independent DAGs; not a single-input five-seed mean",
+  "paper_units": {
+    "makespan": "1e5 seconds",
+    "energy": "1e8 joules",
+    "cost": "1e6 cents",
+    "tardiness": "1e6 seconds"
+  },
+  "S1_scaled_row": [
+    1.313,
+    1.363,
+    1.447,
+    0.228
+  ],
+  "S1_replay_units": {
+    "makespan_s": 131300,
+    "energy_j": 136300000,
+    "cost_cents": 1447000,
+    "sla_tardiness_s": 228000
+  }
+}

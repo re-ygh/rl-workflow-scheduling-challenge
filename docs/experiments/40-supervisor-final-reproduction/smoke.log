@@ -1,0 +1,2 @@
+Tasks: 500 | VMs: 5 | Initial pairs: 75
+Completed without errors. Measured metrics: {'makespan_s': 142689.14115564307, 'energy_j': 111431904.73625463, 'cost_cents': 1721992.2210501044, 'sla_tardiness_s': 1511183.3893260881, 'assignments': 500}

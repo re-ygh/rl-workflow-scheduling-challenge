@@ -1,0 +1,91 @@
+{
+  "replayed_schedules": 54,
+  "training_episodes": 0,
+  "deadline_factor": 0.95,
+  "fraction": 0.1,
+  "wall_s": 6.015382900004624,
+  "frozen_lf_sha256": {
+    "docs/experiments/32-lookahead-cost-guard/lookahead.py": "5c477c2e91735765b42707fbedb039f63405637287f8f872ff17234709b388ee",
+    "docs/experiments/29-transferable-cost-guard/pilot.py": "4d03497ae0a6a7151e372d0d46bf66eacafddb1701ede124a971fae8d196201e",
+    "deadline-priority-experiment/benchmark/core.py": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c",
+    "deadline-priority-experiment/rlsched/fastfork.py": "a6870c46ea075cd1ad7ebc3c52ff42dd639f5ffa2f851c934378c3350b6fd1f8",
+    "deadline-priority-experiment/rlsched/baselines/mineft.py": "191ad3dd3504a7e1b95c045779059734350f2013e5c9471fa9365c07dbc15104",
+    "deadline-priority-experiment/multi_rival_trial.py": "457abb3b83e561a67fcce183001d5dd3ef389c6320151cd1543fb842cccd5a7e",
+    "deadline-priority-experiment/run.py": "3b259dc1843691d248273e51093592d27a457efbd7d44186bb807cd6ecca4d5a"
+  },
+  "course_evaluator_reference": "34c4e3ef4676f06968529f71751263010c6d1dae",
+  "development": {
+    "cases": 12,
+    "median_cost_gain_pct": 0.0,
+    "cost_gain_pct_range": [
+      0.0,
+      0.008175008259167107
+    ],
+    "cost_wins_ties_losses": [
+      2,
+      10,
+      0
+    ],
+    "quality_pass_cases": 12,
+    "accepts_original_gate": false,
+    "max_tardiness_delta_s": 0.0,
+    "max_makespan_regression_pct": -0.0,
+    "max_energy_regression_pct": -0.0,
+    "screening": {
+      "late_reference_decisions": 2400,
+      "late_references_after_budget": 0,
+      "cheaper_late_candidates": 844,
+      "late_candidates_within_eft_cap": 54,
+      "late_candidates_preserving_child_arrival": 17,
+      "late_candidates_submitted": 17
+    },
+    "exact_proposals": 17,
+    "exact_admitted": 2,
+    "exact_chosen": 2,
+    "hypothetical_paths": 34,
+    "hypothetical_steps": 3114,
+    "hypothetical_wall_s": 0.32651730002544355,
+    "inference_wall_s": 0.6451927000161959,
+    "median_run_choice_ms_p95": 0.008349998097401112,
+    "frozen_median_cost_gain_pct": 0.0,
+    "frozen_hypothetical_paths": 0,
+    "frozen_inference_wall_s": 0.30977950000669807
+  },
+  "fresh": {
+    "cases": 6,
+    "median_cost_gain_pct": 0.0,
+    "cost_gain_pct_range": [
+      0.0,
+      0.03738787676584358
+    ],
+    "cost_wins_ties_losses": [
+      1,
+      5,
+      0
+    ],
+    "quality_pass_cases": 6,
+    "accepts_original_gate": false,
+    "max_tardiness_delta_s": 0.0,
+    "max_makespan_regression_pct": -0.0,
+    "max_energy_regression_pct": -0.0,
+    "screening": {
+      "late_reference_decisions": 1200,
+      "late_references_after_budget": 0,
+      "cheaper_late_candidates": 413,
+      "late_candidates_within_eft_cap": 23,
+      "late_candidates_preserving_child_arrival": 8,
+      "late_candidates_submitted": 8
+    },
+    "exact_proposals": 8,
+    "exact_admitted": 1,
+    "exact_chosen": 1,
+    "hypothetical_paths": 16,
+    "hypothetical_steps": 1588,
+    "hypothetical_wall_s": 0.1484148000163259,
+    "inference_wall_s": 0.3048350000026403,
+    "median_run_choice_ms_p95": 0.010349998774472624,
+    "frozen_median_cost_gain_pct": 0.0,
+    "frozen_hypothetical_paths": 0,
+    "frozen_inference_wall_s": 0.15035109999007545
+  }
+}

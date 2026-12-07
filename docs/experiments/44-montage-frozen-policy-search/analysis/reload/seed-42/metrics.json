@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "config_sha256": "17014c0108b02a449c9288521b3c39b720f6cff06c6f84feed377e0756454fcf",
+  "data_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "deadlines_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+  "feature_version": "idle-aware-causal-9",
+  "makespan_s": 313.99951914671715,
+  "energy_j": 359916.9891134046,
+  "cost_cents": 3433.5313256551344,
+  "sla_tardiness_s": 32.07106763821943,
+  "assignments": 1000,
+  "budget": {
+    "episodes": 20,
+    "real_training_steps": 20000,
+    "gradient_updates": 0,
+    "training_scored_pairs": 1544358,
+    "evaluated_weight_vectors": 20,
+    "fresh_proposals": 19,
+    "prior_development_episodes": 416,
+    "selected_episode": 1,
+    "selected_origin": "development_incumbent"
+  },
+  "training_wall_s": 0.0,
+  "inference_wall_s": 2.04863619999378,
+  "evaluated_pairs": 77484,
+  "trained": false,
+  "forecast_kind": "optimistic_normalized_descendant_path_risk",
+  "policy_kind": "episodic_parameter_search"
+}

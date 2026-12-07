@@ -1,0 +1,156 @@
+{
+  "comparison": [
+    {
+      "field": "makespan_s",
+      "eacr_mean": 296.3872825018278,
+      "eacr_sample_sd": 0.0,
+      "minimum_eft_mean": 296.3872825018278,
+      "minimum_eft_sample_sd": 0.0,
+      "paper_mean": 324.622,
+      "paper_sample_sd": 2.1,
+      "eacr_gain_vs_paper_pct": 8.697721503216721
+    },
+    {
+      "field": "energy_j",
+      "eacr_mean": 344897.2693148413,
+      "eacr_sample_sd": 0.0,
+      "minimum_eft_mean": 344897.2693148413,
+      "minimum_eft_sample_sd": 0.0,
+      "paper_mean": 369000,
+      "paper_sample_sd": 2000,
+      "eacr_gain_vs_paper_pct": 6.531905334731352
+    },
+    {
+      "field": "cost_cents",
+      "eacr_mean": 3486.3219225049515,
+      "eacr_sample_sd": 0.0,
+      "minimum_eft_mean": 3486.3219225049515,
+      "minimum_eft_sample_sd": 0.0,
+      "paper_mean": 3439,
+      "paper_sample_sd": 3,
+      "eacr_gain_vs_paper_pct": -1.3760372929616616
+    },
+    {
+      "field": "sla_tardiness_s",
+      "eacr_mean": 0.0,
+      "eacr_sample_sd": 0.0,
+      "minimum_eft_mean": 0.0,
+      "minimum_eft_sample_sd": 0.0,
+      "paper_mean": 214,
+      "paper_sample_sd": 154,
+      "eacr_gain_vs_paper_pct": 100.0
+    },
+    {
+      "field": "training",
+      "eacr_mean": 431.0805057599995,
+      "eacr_sample_sd": 85.88122918053664,
+      "minimum_eft_mean": null,
+      "minimum_eft_sample_sd": null,
+      "paper_mean": 206.63,
+      "paper_sample_sd": null,
+      "eacr_gain_vs_paper_pct": -108.62435549532958
+    },
+    {
+      "field": "inference",
+      "eacr_mean": 7.810620579996612,
+      "eacr_sample_sd": 1.2947741379917237,
+      "minimum_eft_mean": 0.5666255200048909,
+      "minimum_eft_sample_sd": 0.012577421335382538,
+      "paper_mean": 2.675,
+      "paper_sample_sd": null,
+      "eacr_gain_vs_paper_pct": -191.9858160746397
+    },
+    {
+      "field": "process_total",
+      "eacr_mean": 442.72888841999935,
+      "eacr_sample_sd": 87.4602665509008,
+      "minimum_eft_mean": null,
+      "minimum_eft_sample_sd": null,
+      "paper_mean": null,
+      "paper_sample_sd": null,
+      "eacr_gain_vs_paper_pct": null
+    }
+  ],
+  "budgets": {
+    "42": {
+      "reference_steps": 1000,
+      "bc_steps": 1000,
+      "bc_episodes": 1,
+      "gradient_updates": 2002,
+      "imitation_readout_updates": 189,
+      "fork_calls": 3771,
+      "fork_steps": 18855,
+      "direct_forecast_updates": 1010,
+      "real_training_steps": 20000,
+      "preference_updates": 120,
+      "episodes": 20,
+      "inference_steps": 1000
+    },
+    "1042": {
+      "reference_steps": 1000,
+      "bc_steps": 1000,
+      "bc_episodes": 1,
+      "gradient_updates": 2007,
+      "imitation_readout_updates": 189,
+      "fork_calls": 3776,
+      "fork_steps": 18880,
+      "direct_forecast_updates": 1015,
+      "real_training_steps": 20000,
+      "preference_updates": 120,
+      "episodes": 20,
+      "inference_steps": 1000
+    },
+    "2042": {
+      "reference_steps": 1000,
+      "bc_steps": 1000,
+      "bc_episodes": 1,
+      "gradient_updates": 2009,
+      "imitation_readout_updates": 189,
+      "fork_calls": 3772,
+      "fork_steps": 18860,
+      "direct_forecast_updates": 1017,
+      "real_training_steps": 20000,
+      "preference_updates": 120,
+      "episodes": 20,
+      "inference_steps": 1000
+    },
+    "3042": {
+      "reference_steps": 1000,
+      "bc_steps": 1000,
+      "bc_episodes": 1,
+      "gradient_updates": 2025,
+      "imitation_readout_updates": 189,
+      "fork_calls": 3774,
+      "fork_steps": 18870,
+      "direct_forecast_updates": 1033,
+      "real_training_steps": 20000,
+      "preference_updates": 120,
+      "episodes": 20,
+      "inference_steps": 1000
+    },
+    "4042": {
+      "reference_steps": 1000,
+      "bc_steps": 1000,
+      "bc_episodes": 1,
+      "gradient_updates": 2006,
+      "imitation_readout_updates": 189,
+      "fork_calls": 3776,
+      "fork_steps": 18880,
+      "direct_forecast_updates": 1014,
+      "real_training_steps": 20000,
+      "preference_updates": 120,
+      "episodes": 20,
+      "inference_steps": 1000
+    }
+  },
+  "audited_decisions": 5000,
+  "minimum_eft_exact_metric_matches": [
+    42,
+    1042,
+    2042,
+    3042,
+    4042
+  ],
+  "minimum_eft_byte_identical_seeds": [],
+  "batch_wall_s": 483.87428170000203
+}

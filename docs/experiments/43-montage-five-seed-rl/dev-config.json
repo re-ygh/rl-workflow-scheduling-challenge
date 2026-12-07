@@ -1,0 +1,22 @@
+{
+  "episodes": 20,
+  "threads": 1,
+  "imitation": {
+    "width": 2048,
+    "ridge": 1E-09,
+    "score_margin": 0.3
+  },
+  "batch_size": 24,
+  "learning_rate": 0.001,
+  "residual_width": 32,
+  "residual_scale": 0.35,
+  "explore_start": 0.06,
+  "explore_end": 0.015,
+  "temperature": 1.5,
+  "gamma": 0.97,
+  "future_horizon": 4,
+  "future_score_weight": 0.25,
+  "forecast_loss": 0.35,
+  "actor_loss": 0.75,
+  "policy_clip": 0.2
+}

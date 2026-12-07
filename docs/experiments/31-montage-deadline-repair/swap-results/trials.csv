@@ -1,0 +1,3 @@
+trial,task,promoted_before,machine,steps,schedule,accepted,task_finish_s,anchor_finish_s,task_deadline_s,anchor_deadline_s,makespan_s,energy_j,cost_cents,sla_tardiness_s
+1,ID00196,ID00147,VM_C2,690,,False,,,183.679666658518,203.147993739302,,,,
+2,ID00196,ID00780,VM_C2,1000,proposal-2.csv,True,182.11540124978566,184.39735296897666,183.679666658518,197.430051036585,301.5453291816021,349618.7199791081,3438.1963336429408,0.0

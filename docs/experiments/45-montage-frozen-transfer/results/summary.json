@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "8c9e6b7dba8ee0c218289857348ca728f3501336c67c4a1bcfa53638976caa41",
+  "official_slots": 40,
+  "topologies": 32,
+  "training_episodes_on_target": 0,
+  "better_cells": 12,
+  "comparison_cells": 20,
+  "paper_table_sha256": "f4ad68279014d174147098da566b94bca6ed3094915f01ceaee3485cd26e7ad7"
+}

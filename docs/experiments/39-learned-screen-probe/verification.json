@@ -1,0 +1,15 @@
+{
+  "train_rows": 112,
+  "test_rows": 143,
+  "csv_byte_serialization_verified": true,
+  "independent_probability_recompute": 143,
+  "confusion_counts": {
+    "true_positive": 45,
+    "false_positive": 78,
+    "false_negative": 17,
+    "true_negative": 3
+  },
+  "retained_paths": 219,
+  "retained_steps": 21189,
+  "missed_teacher_choices": 10
+}

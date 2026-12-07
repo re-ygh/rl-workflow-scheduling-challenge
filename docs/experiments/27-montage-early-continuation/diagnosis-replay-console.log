@@ -1,0 +1,24 @@
+{
+  "trial": 387,
+  "accepted": false,
+  "official_replay": {
+    "makespan_s": 301.5453291816021,
+    "energy_j": 349618.7199791081,
+    "cost_cents": 3438.1963336429408,
+    "sla_tardiness_s": 0.7176863104586744,
+    "assignments": 1000
+  },
+  "failed_gate": "zero tardiness",
+  "late_tasks": [
+    {
+      "task": "ID00196",
+      "vm": "VM_C2",
+      "original_vm": "VM_C2",
+      "deadline_s": 183.679666658518,
+      "incumbent_finish_s": 183.10589315566563,
+      "candidate_finish_s": 184.39735296897666,
+      "late_by_s": 0.7176863104586744
+    }
+  ],
+  "cost_headroom_cents": 0.8036663570592282
+}

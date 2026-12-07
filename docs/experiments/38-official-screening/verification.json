@@ -1,0 +1,13 @@
+{
+  "independent_official_replays": 27,
+  "matching_input_hash_pairs": 27,
+  "verified_instances": 9,
+  "screened_schedules_byte_identical_to_exact": 9,
+  "exact_controls_byte_identical_to_experiment_36": 9,
+  "true_positive": 23,
+  "false_positive": 8,
+  "true_negative": 12,
+  "false_negative": 0,
+  "exact_hypothetical_steps": 5773,
+  "screen_hypothetical_steps": 3052
+}

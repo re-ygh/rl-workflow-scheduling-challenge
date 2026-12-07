@@ -1,0 +1,36 @@
+{
+  "role": "behavior cloning only",
+  "rl_episodes": 0,
+  "actor": {
+    "input_dim": 54,
+    "width": 2048,
+    "score_margin": 1.0,
+    "feature_version": 1
+  },
+  "teacher_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "identity": true,
+  "replayed": {
+    "makespan_s": 301.5065286580721,
+    "energy_j": 349586.55246531917,
+    "cost_cents": 3438.188439456489,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "evaluated_pairs": 83986,
+  "min_score_margin": 0.9999999999999999,
+  "median_score_margin": 1.0,
+  "seed": 7301,
+  "teacher_states": 1000,
+  "teacher_pairs": 83986,
+  "teacher_exact": 1000,
+  "minimum_raw_margin": 4.316226816809723e-07,
+  "normalized_target_max_abs_error": 6.482204639723932e-08,
+  "normalized_target_mean_abs_error": 1.856528522631805e-09,
+  "config": {
+    "width": 2048,
+    "ridge": 1e-09,
+    "score_margin": 1.0,
+    "threads": 2
+  },
+  "training_wall_s": 1.4606295000121463
+}

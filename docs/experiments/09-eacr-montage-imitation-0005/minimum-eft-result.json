@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "makespan_s": 296.3872825018278,
+    "energy_j": 344897.2693148413,
+    "cost_cents": 3486.3219225049515,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "workflow_load_wall_s": 0.008441599988145754,
+  "schedule_generation_wall_s": 0.556304600002477,
+  "replay_verified": true,
+  "previous_minimum_eft_metrics_equal": true,
+  "baseline_artifacts_hash_verified": 25
+}

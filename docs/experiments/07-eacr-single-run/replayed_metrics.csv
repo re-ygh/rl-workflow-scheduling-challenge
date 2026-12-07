@@ -1,0 +1,2 @@
+instance,group,seed,makespan_s,energy_j,cost_cents,sla_tardiness_s,assignments
+s1_big_tasks500_vms5_ccr1p0_rep1,S1,42,143972.8788563284,112026774.30003487,1719368.4626596917,0.0,500

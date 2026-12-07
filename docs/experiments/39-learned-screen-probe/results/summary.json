@@ -1,0 +1,427 @@
+{
+  "train_topologies": 12,
+  "test_topologies": 33,
+  "test_topologies_with_proposals": 28,
+  "train_labels": {
+    "positive": 35,
+    "all": 112
+  },
+  "test_labels": {
+    "positive": 62,
+    "all": 143
+  },
+  "threshold": 0.25,
+  "l2": 1.0,
+  "prediction_counts": {
+    "true_positive": 45,
+    "false_positive": 78,
+    "false_negative": 17,
+    "true_negative": 3
+  },
+  "precision": 0.36585365853658536,
+  "recall": 0.7258064516129032,
+  "average_precision": 0.38211701697058875,
+  "no_filter_precision_and_ap": 0.43356643356643354,
+  "no_filter_recall": 1.0,
+  "teacher_decisions_lost": 10,
+  "no_filter_shadow_load": {
+    "alternative_paths": 143,
+    "reference_paths": 107,
+    "total_paths": 250,
+    "steps": 22085
+  },
+  "screened_shadow_load": {
+    "alternative_paths": 123,
+    "reference_paths": 96,
+    "total_paths": 219,
+    "steps": 21189
+  },
+  "cluster_bootstrap_95_pct_interval": {
+    "precision": {
+      "interval": [
+        0.25734113599568265,
+        0.49277655476059445
+      ],
+      "nonempty_samples": 2000
+    },
+    "recall": {
+      "interval": [
+        0.5121878629500581,
+        0.980392156862745
+      ],
+      "nonempty_samples": 2000
+    }
+  },
+  "model": {
+    "features": [
+      "direct_cost_saving",
+      "finish_delay",
+      "start_delay",
+      "own_slack",
+      "ready_fraction",
+      "child_count_scaled"
+    ],
+    "training_mean": [
+      0.1661702073070608,
+      0.8468021797664687,
+      0.34990505666415533,
+      17.31739436510862,
+      0.0879816090390438,
+      0.5080357142857139
+    ],
+    "training_scale": [
+      0.07912190799036918,
+      1.3591201411233413,
+      1.2277040720623478,
+      23.025925565831805,
+      0.22518594537581868,
+      0.276008092233648
+    ],
+    "intercept_first_weights": [
+      -0.8298927730109145,
+      0.25421293080381957,
+      -0.22798599099894667,
+      0.14187435958756486,
+      -0.2112637887859118,
+      0.07538092460780063,
+      -0.29983825233181693
+    ]
+  },
+  "source_lf_sha256": {
+    "docs/experiments/32-lookahead-cost-guard/lookahead.py": "5c477c2e91735765b42707fbedb039f63405637287f8f872ff17234709b388ee",
+    "docs/experiments/29-transferable-cost-guard/pilot.py": "4d03497ae0a6a7151e372d0d46bf66eacafddb1701ede124a971fae8d196201e",
+    "deadline-priority-experiment/benchmark/core.py": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c",
+    "deadline-priority-experiment/rlsched/fastfork.py": "a6870c46ea075cd1ad7ebc3c52ff42dd639f5ffa2f851c934378c3350b6fd1f8",
+    "deadline-priority-experiment/rlsched/baselines/mineft.py": "191ad3dd3504a7e1b95c045779059734350f2013e5c9471fa9365c07dbc15104",
+    "deadline-priority-experiment/multi_rival_trial.py": "457abb3b83e561a67fcce183001d5dd3ef389c6320151cd1543fb842cccd5a7e",
+    "deadline-priority-experiment/run.py": "3b259dc1843691d248273e51093592d27a457efbd7d44186bb807cd6ecca4d5a"
+  },
+  "training_evidence": {
+    "proposal_log_sha256": "72e624f6e65290b90698e15bdc4ef443ab31e692df7e2428eab7196009442d9b",
+    "paired_metrics_sha256": "9819abffc285483972993a39db7ae927c56246cef146f684494879671dab1a13"
+  },
+  "test_evidence": {
+    "proposal_log_sha256": "53db3a90929b4fcd105b9fe28289d4ad6debba9f695593b1a4ab1750258c30d2",
+    "paired_metrics_sha256": "41d9540e2bff2bf97b52b60ac1be8395e5e7122c3b0370aa66a0808711194b71"
+  },
+  "training_inputs": {
+    "dev_120_33001": {
+      "instance_sha256": "493c5fbf610b093b26754157c040b0272876a477d9198e12f45887946ecaac37",
+      "deadline_sha256": "67c52befcb8a63652ebf6db61e3a60a16144602f5aa28442a481c11b70ca6ad4",
+      "schedule_sha256": "4cc21dd2c18e7a1fe044d963a5e9331b85184fdbe6f9c4960b03b32932366c1a",
+      "proposals": 6,
+      "decisions_with_proposals": 5
+    },
+    "dev_120_33002": {
+      "instance_sha256": "c1523e214be934ec1e0a808feb4f4c88f27cede8d23efc370221f66f7e195a72",
+      "deadline_sha256": "def40fc21bdd3f77f291224a585fc573582c3760193b46b0903bc66937845538",
+      "schedule_sha256": "c32eeb9331554cfbceddf6688a0161710c8a417e62528c0719fd8e095d806d07",
+      "proposals": 10,
+      "decisions_with_proposals": 9
+    },
+    "dev_120_33003": {
+      "instance_sha256": "0fabd83c0bdb544653196c031c9d0ebe057ebe6e450c4cea721d1f3c82614dcd",
+      "deadline_sha256": "7fc66fb11a6e9df4d83f646caf3841c05a990235f8fb9ba9348442f97dc20bf2",
+      "schedule_sha256": "b1759a135e472ef84e66f2823d874295ba49aa69c3b7f88a74cab1d11fe4445f",
+      "proposals": 2,
+      "decisions_with_proposals": 2
+    },
+    "dev_120_33004": {
+      "instance_sha256": "8a0952a98d23188563bcaad49a22ef90e0fda5881ff105bf4d671254287dd63c",
+      "deadline_sha256": "e742952c98b4d83d0955b128bad6c3656a188f4d18cb82a3f99e0a9bf08a5d44",
+      "schedule_sha256": "354e6ffb7454049d11036d9754f98122da7286fb8e0107ab9fffedbdb1e6e87b",
+      "proposals": 2,
+      "decisions_with_proposals": 2
+    },
+    "dev_200_33005": {
+      "instance_sha256": "45f825ad78b1712881cdeee9135abe259591aab22f39dab7a65fb0c3b60d9e02",
+      "deadline_sha256": "dfe6c8931e4dd88dbab6284309ef975d6afa26862f06748f33a6b66f68438306",
+      "schedule_sha256": "ecf826bd21f308b2b6ce18f81179b86141c25d26e7b703a0dc3128c21a6b9304",
+      "proposals": 12,
+      "decisions_with_proposals": 10
+    },
+    "dev_200_33006": {
+      "instance_sha256": "d12db45485baa0590bfe3eaf85fa5b8fe17725725101831792c147cc90a6ee74",
+      "deadline_sha256": "a6f84eeee7680e408146bd9e5e5f60bf1cb08b855c4a26cddb3dcf5b0e17d1e6",
+      "schedule_sha256": "a27fc814facde906b660b52684dd7c130a7ece9f06880629119a3879d87d1683",
+      "proposals": 11,
+      "decisions_with_proposals": 10
+    },
+    "dev_200_33007": {
+      "instance_sha256": "109d660f5d31df07c2066c63d1bb9d37c36f7d118befe5b6e166bad400d95a6a",
+      "deadline_sha256": "b626b615cd18634299666b37e9d6392307611bb38793b27eb2b3d677d3e24b8c",
+      "schedule_sha256": "17872468d303c41d89684c3e6bb625a8a49c1297b8eca1312321e3ed48947e59",
+      "proposals": 9,
+      "decisions_with_proposals": 9
+    },
+    "dev_200_33008": {
+      "instance_sha256": "8d2edc85d03d972bbc0228f850df8233aca5d6d5cf17a7ba3b40f291631d8929",
+      "deadline_sha256": "89d90fcce6e206df08e797e4b31f59bd491ab710aa99d04444db6ea27fc3825d",
+      "schedule_sha256": "8ffc5186d4851d5b2186c11d524af99bdf59b1047b59fdcb8c11d68c976cab25",
+      "proposals": 12,
+      "decisions_with_proposals": 9
+    },
+    "dev_280_33009": {
+      "instance_sha256": "c3305a68d190dc3b77fcab507849cd7a52fbd25fd59af29ef46d0fb4d8917bd3",
+      "deadline_sha256": "9e2eeea3694068c9c48c3e2bf64704e070db0e3a1fc50b9ed37a2663719b44a6",
+      "schedule_sha256": "8ff3bf3f3ffc146a9cbca72f4ee439547a460156855cceddf95f29dd43fdfc44",
+      "proposals": 12,
+      "decisions_with_proposals": 10
+    },
+    "dev_280_33010": {
+      "instance_sha256": "50c08b2716c8ea24242afb5a6fc9c1f8bf33e8e1c40460476e77d4df63fe0eab",
+      "deadline_sha256": "8c0ccf21ea0f3ef48c5ea53883086d436cfb55e53a7aea4a4efa2264ddc8345c",
+      "schedule_sha256": "e6802d608228602b51c467e5d1dba4ea212a01885113ba6b1049df36c875b8f4",
+      "proposals": 12,
+      "decisions_with_proposals": 10
+    },
+    "dev_280_33011": {
+      "instance_sha256": "bf5792222a311b1c898f3bfa79003ccbdc670cd280319994ef10ec51eae4a4bb",
+      "deadline_sha256": "75916639444f8d4bcf288fadbd34e7172e2aa6a580cf54b9b5a15ad4d3f19217",
+      "schedule_sha256": "07936778d00ddacda89cfc4913d99a29fa2093cfa61472bd5fd1fda3fdc78c42",
+      "proposals": 12,
+      "decisions_with_proposals": 11
+    },
+    "dev_280_33012": {
+      "instance_sha256": "a55e3acff55211a16cdb1d39f2b8d9a3137167e10a6b13292e20f36fb9e1db99",
+      "deadline_sha256": "d03953db3b7d1fc13356d25fd0b8fbb0cc9cb611b7f1c1bae8f082f51e027718",
+      "schedule_sha256": "7dc3570b96f541a3d48201fcef5043a14da5bbde52e770bbc461e60e8a6b4df9",
+      "proposals": 12,
+      "decisions_with_proposals": 11
+    }
+  },
+  "test_inputs": {
+    "CyberShake_1000": {
+      "instance_sha256": "38d40a9017eb9137bebaa6b647573cef7eff6eb1681bf667ff34eb7a052b9a91",
+      "deadline_sha256": "2872d85acf19f3130f05c41cc153fa2740f665b7b3d3f55b2a6f1f03a4cd9448",
+      "schedule_sha256": "38a3957d9704ddbaa2859bafa410bbd4c9ff66b8e3a026ce11c8212554c24adc",
+      "proposals": 12,
+      "decisions_with_proposals": 7
+    },
+    "Inspiral_1000": {
+      "instance_sha256": "32a1687aca158765cd477e02d8234c67897b7ba4c7a90af353605ab398c5bd54",
+      "deadline_sha256": "421a9eaecdf270bd9b063ee40d31697ed9e124778ed2d7556a62dbfcd29c318b",
+      "schedule_sha256": "44fdede3d43da71bf09d63ce3dfeb9760acca41e160966827a81a38b22449d6a",
+      "proposals": 6,
+      "decisions_with_proposals": 3
+    },
+    "Montage_1000": {
+      "instance_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+      "deadline_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+      "schedule_sha256": "9487e50b82e7a6f71326c826aa590df1dce00e2bc3a54645bafb2f4630a0406a",
+      "proposals": 12,
+      "decisions_with_proposals": 7
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep1": {
+      "instance_sha256": "73f0f33ec96b7f82d453dea5ed31f4fb8d462d21d2e7433e06633c4a40c1de75",
+      "deadline_sha256": "53cece14acd2a10f97b7e9745e892c70c1e73e7a56ce7b9890c70547b2ecb472",
+      "schedule_sha256": "0ee9fee578a719d313d95e8addffcadb7a071cf0d0735d383a9f3891051a203c",
+      "proposals": 2,
+      "decisions_with_proposals": 2
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep10": {
+      "instance_sha256": "b98183e26b54323c8bb8020e422fa2d21872a71825ac683e6e51254654608355",
+      "deadline_sha256": "e6e23e4d9bc22587fe834ae29b7d1a2eb95d847eac392fa7a1ae24b3b79baaca",
+      "schedule_sha256": "3772e106741a64758b059c6f308212dab09f3f7b0b298bee45cd61dbbb0a82c8",
+      "proposals": 2,
+      "decisions_with_proposals": 1
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep2": {
+      "instance_sha256": "b89c3965aa390a7631bc1f8e37df079b749700b34e3f589ee9b3f934ff3b88df",
+      "deadline_sha256": "5273a6cbfd100ba7b0c6802f9959db1272d24e03e4267f4f417ebde2a358e740",
+      "schedule_sha256": "6c446c81c741b80575823b72ae2f009005b32d1e344ca01b6ef6e5abbac33654",
+      "proposals": 0,
+      "decisions_with_proposals": 0
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep3": {
+      "instance_sha256": "2a8e840b27ef6ff70eb8344d64c266fa39ac761ff5283f6f474153d7322bc3aa",
+      "deadline_sha256": "d8f73699faed8dd6953cb12c340f82506dcb55dbfbfe71aef204cf3aa3dab4d9",
+      "schedule_sha256": "4f6bb8d958cbbfef02d5de1f24f0170b438b54366bb0947b2f585bbabbea78da",
+      "proposals": 6,
+      "decisions_with_proposals": 6
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep4": {
+      "instance_sha256": "277dbff7d4d7e6aca11bbafe09c7dc35b1657bc02ca30562c705207256601d1c",
+      "deadline_sha256": "9509e6fd3fcc869c9930d9896d677a645e6942461ded0e7287b9e3785f3a1ab3",
+      "schedule_sha256": "402e358008751e25d81ffe4fc038ca2b14b1efccc2c7269451ecc468a8ceb7a5",
+      "proposals": 1,
+      "decisions_with_proposals": 1
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep5": {
+      "instance_sha256": "b308b8c7ecac70eb260e78bf494cdffb459dbf126c86920259abbf9ec0cb722f",
+      "deadline_sha256": "73d9aab2bc9776ee4fd6b70b2d720451bf6869330f577f22a229cfd8ec8f1a9d",
+      "schedule_sha256": "38b552ed3c811881bd5f1e250ed8ec57f2dfbd536a95c121f9d5bf30fde13911",
+      "proposals": 0,
+      "decisions_with_proposals": 0
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep6": {
+      "instance_sha256": "75fe5bc209a891b63ca4292f8aab1685b1829c82d845d192a17e954e32732a0b",
+      "deadline_sha256": "624f749783f66072c0d27400786dc20e3da6fc2411619e414db3fc9eee645cd0",
+      "schedule_sha256": "2f1eb1f5acade31b67068c1d717291a76662a1c364a17cb34c3f834c19cf8faf",
+      "proposals": 0,
+      "decisions_with_proposals": 0
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep7": {
+      "instance_sha256": "252a318bb3372c8ae76a29583a5d46845e9ba4f73cb22d9458149c8a484d5649",
+      "deadline_sha256": "8a5dc3c9dc406210672f4c859eae9d1f7557e0d6bc37b1bf1e5130748aaff853",
+      "schedule_sha256": "e750c7279560e00423ef5e621c6f18f18189e6a8a3cdfcf3025ef7f7430106c6",
+      "proposals": 0,
+      "decisions_with_proposals": 0
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep8": {
+      "instance_sha256": "491c5f15550ad48e81a4707549a69350c1b3564e51609c44e016df6abefb3c04",
+      "deadline_sha256": "552d6fa79a2289a4f9a5e541e616f8f3eea6f64ab9ae405cd9e88f594b6d06bd",
+      "schedule_sha256": "9c90968b8dbb89a75b14a1363849027221a0014fa8de26a0a7e54c83d5a53b49",
+      "proposals": 0,
+      "decisions_with_proposals": 0
+    },
+    "s1_big_tasks500_vms5_ccr1p0_rep9": {
+      "instance_sha256": "e522f10c593390c04e78ed9e14c9b0ed1ddd25c177bd5e5a98c0d666e5f41eb1",
+      "deadline_sha256": "06178c232da6c4789889753bc5f1658e69aac25b7449d8683a2d4fb011efa3a8",
+      "schedule_sha256": "543214ee8d754b27250a38590dec28b79f8bd6fc8d430c32199c8df73e418474",
+      "proposals": 1,
+      "decisions_with_proposals": 1
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep1": {
+      "instance_sha256": "18f8600344b57a95f0d3b5039930a56b8375406bc592eaa618e167c395ae2a06",
+      "deadline_sha256": "c3397e6993ed74b42a6d45699b165681fad50c7da4d8bfa3221a24ba8bfe74b6",
+      "schedule_sha256": "001a22ef4492104cabedb88299abbb1088716cb0ef4b8946d67ad742d1c33c0c",
+      "proposals": 3,
+      "decisions_with_proposals": 3
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep10": {
+      "instance_sha256": "15ffcd45ada3c6e4980611b7184eeb0a4a171fecace6da34f9fb73e58e73a792",
+      "deadline_sha256": "c81fca8554c056ed6d4c6bbdd99af04758e4e68edb366772fcac55ea023c4228",
+      "schedule_sha256": "53d1ccbcbf891027200e37aeab63279f2aa454df32f3d25cfbdd26fd802410df",
+      "proposals": 1,
+      "decisions_with_proposals": 1
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep2": {
+      "instance_sha256": "470751d6874d661663a26e3c46ad46ae0c520e3d88ee17021d4b8a5df0e78423",
+      "deadline_sha256": "f4fa6163c6a87abdf9de4937cfd7758df261b480fa8357fd3e9029beead66a02",
+      "schedule_sha256": "e3fd57d9de42b378316d660e5bb6ed08bb8679e1de979e49dd21549abd091f01",
+      "proposals": 12,
+      "decisions_with_proposals": 8
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep3": {
+      "instance_sha256": "e10993d3595204af15af53052b8109bc5b5af2a56b7775f9d02ae273eb6e87d6",
+      "deadline_sha256": "5455ff602142d0320f0344430a7103714a643c72ffa5174684dec8c108b5ddd8",
+      "schedule_sha256": "ef043a2c894548f0b4aa5395edc51fc7dd09295dc47eb697481118ff4c6db358",
+      "proposals": 3,
+      "decisions_with_proposals": 3
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep4": {
+      "instance_sha256": "6914d7d8f23b5e6a1f618bd01f9d468a0ff503489f5073c2a82f2e42e4aa7f88",
+      "deadline_sha256": "886a5396bb1387bcf07fc8ef1c56eaea74ebb80b542033b81da01d6da1044338",
+      "schedule_sha256": "519a6cc5d1df1c1dee12149bcc5c4b9e74700f3f1168707ce436f2e73948ae86",
+      "proposals": 5,
+      "decisions_with_proposals": 5
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep5": {
+      "instance_sha256": "6cc1aef60121e9e7f863406fc0a9dee5851c74e11395f921e94bbcd3f953d8bf",
+      "deadline_sha256": "558d03155fe446dcacc5201d25e5e61b733ba228a93d27ec4e44953de566a1eb",
+      "schedule_sha256": "1769fac51874904cec65cd91eafb948b8cdacc33ad2d430aef11b97c7b3de3cc",
+      "proposals": 3,
+      "decisions_with_proposals": 3
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep6": {
+      "instance_sha256": "2994723307735fc4dc4c60c94a4585d1d5b988d2eb4da1823b1c2fb1ca9cb798",
+      "deadline_sha256": "ade6e85d0966c188ae9ae4f15b70e6e9a2f579c42ecc40d14d3e28199d687e4f",
+      "schedule_sha256": "08a2b4f04225f01ebc445f600050b51d1d0669aeb6a3eace7499bd5664d1f57d",
+      "proposals": 12,
+      "decisions_with_proposals": 8
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep7": {
+      "instance_sha256": "6eafe43894f52237bdd31e488683e02a4d7e80c0028511ae0557a58842ac13c0",
+      "deadline_sha256": "06b3680886665653a98d0b09c6dcd113c567fd56593f20134db41fb75f425937",
+      "schedule_sha256": "69eb8ddba2892b38c1a6557935c7ff575b7efc1741a5f94f8d4a612225a58341",
+      "proposals": 8,
+      "decisions_with_proposals": 7
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep8": {
+      "instance_sha256": "e913c490a4a5fc66f380e66c22c28a66bc75f469686cba649ea563424e1febdb",
+      "deadline_sha256": "34f88fc635b50bf5534f996d1b20dfcc970b7a6161d5fe790da10d55c115d99f",
+      "schedule_sha256": "eda974a10375f3ec7187a1d9a813a23c96eb538dccca2b73bfe3a55c1d4f11ef",
+      "proposals": 5,
+      "decisions_with_proposals": 4
+    },
+    "s2_big_tasks750_vms7_ccr1p0_rep9": {
+      "instance_sha256": "af7248bc88783969c94dd90c4d7c2dff76f16dc32d8ed2e3f7a3449ede2a8547",
+      "deadline_sha256": "20153fd317845271ded0b6537e91c6a334d86bf01aee5b65c1348f384aba053d",
+      "schedule_sha256": "12293cc75e9e794a82f4468e9f29dfc7e791622b7c5a1bcfe96a9759c0428b8d",
+      "proposals": 6,
+      "decisions_with_proposals": 4
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep1": {
+      "instance_sha256": "a5efacf97561cb111c254bf8f3e05446294d222e6d526cd497cd93935853b8ff",
+      "deadline_sha256": "f17859eeef9feecc72083a9899f741780d8a6fd69a3d5cd61b6b3e26f6168824",
+      "schedule_sha256": "f3802b6167a8f341ee6675fe0f07b4270c682d4c27846c538b6bc892b8a74e7e",
+      "proposals": 5,
+      "decisions_with_proposals": 4
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep10": {
+      "instance_sha256": "6e8b093c3cac66d9767db1971b95025a8b8a078715af030745d6c8d3a77f1a41",
+      "deadline_sha256": "162fc7a2e9d3047a34e0359018c9451d32553af587d066b500d89ebb364d80a4",
+      "schedule_sha256": "6d7e25bf72f39fceb5e8a8d09d4a9aa74c098ef6f22dd3e5ba6a0eec1ce1ff03",
+      "proposals": 5,
+      "decisions_with_proposals": 3
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep2": {
+      "instance_sha256": "4997816fbf610bd8f1b9945f41ff834b0d61baa046b2fd1000eee1b9b57fe181",
+      "deadline_sha256": "04f8db9de6559e98846d0d4d6bf7e4ec4c35bffaabc7442bfb0eff3d6d291bd0",
+      "schedule_sha256": "aadb48484902dfbf88ece558a017244fdec25659913cddf9fa171fd72daf59ab",
+      "proposals": 2,
+      "decisions_with_proposals": 2
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep3": {
+      "instance_sha256": "21022c9376b190d6133b9f8879421a6744ab82803cbfad17d8dba62c3878241a",
+      "deadline_sha256": "6e0a5b341e3cbc5fe0d3e0db0013e5c6cca42ac3a6ee18acc4a1f6e7ae3b9181",
+      "schedule_sha256": "b695d51397bdc75ab28a20357252a1c53ed4c096bc0d5d754666c41e7e387ea5",
+      "proposals": 4,
+      "decisions_with_proposals": 3
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep4": {
+      "instance_sha256": "490344d52f58f83628815ec20f52d415305e1f0ccf9a825b1434129582ebcc0b",
+      "deadline_sha256": "24c7574d03dd09f7186161d6795a8e2456adac5f9fbbf74c1c80ac6341eb51bc",
+      "schedule_sha256": "38f1108d93c0e959a04dc3f3419aad591b4b3105509f1a8872c5ff3491d590fa",
+      "proposals": 1,
+      "decisions_with_proposals": 1
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep5": {
+      "instance_sha256": "2738990e82fffbfb8490e74825394b8dc089f99ac58b4b367c95dba318eec478",
+      "deadline_sha256": "53e066ec2b6907c8f4bd5a9aaf7844d89255be15c5f5dd27832f9a9e21ff8d8b",
+      "schedule_sha256": "c4b492b1b6283aa7256c51ab5825e007472a366a24f13ed3ee6b62ee464094f3",
+      "proposals": 2,
+      "decisions_with_proposals": 2
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep6": {
+      "instance_sha256": "7ec62c0b60aefab1d8274e0bfd56e4f9deadaf3e76e38b5cafc2287d7300ff51",
+      "deadline_sha256": "6db823ced569c2c508bb929b5bb722aff2f031d9edcf5dba973c9814e906ff13",
+      "schedule_sha256": "949bc672279f065b648a9162f0d564d7157d67079e212881b0cb6e77b73a5e6e",
+      "proposals": 11,
+      "decisions_with_proposals": 9
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep7": {
+      "instance_sha256": "fcf0d2493079f7e1684d6b42b74efba838bf092740738e65b8f07b593d78c505",
+      "deadline_sha256": "65dbef34e85f360a8d9d726ffc861efac9a236adf10aa1652d01fb11d701394e",
+      "schedule_sha256": "c10dd65404f6b4b758d673f201df0e9230782693df9d64d093a458954eec2e0d",
+      "proposals": 7,
+      "decisions_with_proposals": 5
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep8": {
+      "instance_sha256": "befffa78a44ddb8bfac96b414fe25c922e0719cb4c398026a038c7f4c4639ba3",
+      "deadline_sha256": "1db3a7faaebcf414fef4b8cfeb415c7666fc2b41f09939d14ca1ec86558b6657",
+      "schedule_sha256": "8ea48bdd0547e9035f5d3530a70bc04f6daf6c28f024d6ce6e13f0c6d4f0a72d",
+      "proposals": 1,
+      "decisions_with_proposals": 1
+    },
+    "s3_big_tasks1000_vms5_ccr10p0_rep9": {
+      "instance_sha256": "bffb407b9af456cc391730662eb4de5db9a626f877b9db3c01717c69bd91e819",
+      "deadline_sha256": "4babbe2a88d7ef71e1b69678512f8b4f6a48617baf84fb3beb3546e8ad4aed41",
+      "schedule_sha256": "fb555b5cb144b741e2d23f85490809317e09d832cda180130ec90e27e4fb3bf3",
+      "proposals": 5,
+      "decisions_with_proposals": 3
+    }
+  },
+  "wall_s": 6.800940100001753
+}

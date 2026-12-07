@@ -1,0 +1,31 @@
+{
+  "independent_replay_matches": true,
+  "every_acceptance_rechecked": true,
+  "below_paper_cost": 0,
+  "accepted": [
+    {
+      "solve": 18,
+      "actual_machine_changes": 155,
+      "nominal_match_of_1000": 999
+    },
+    {
+      "solve": 32,
+      "actual_machine_changes": 122,
+      "nominal_match_of_1000": 993
+    }
+  ],
+  "rejections_by_constraint_can_overlap": {
+    "late": 17,
+    "time_over_cap": 0,
+    "energy_over_cap": 2,
+    "cost_not_reduced": 24
+  },
+  "lowest_cost_full_proposal": {
+    "solve": "3",
+    "cost_cents": "3446.194729853173",
+    "sla_tardiness_s": "595.8806844651281",
+    "makespan_s": "304.4992057176665",
+    "energy_j": "351807.9612859336",
+    "status": "rejected"
+  }
+}

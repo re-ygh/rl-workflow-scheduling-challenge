@@ -1,0 +1,29 @@
+{
+  "original_and_final_official_replay": true,
+  "all_acceptance_decisions_match_logged_evidence": true,
+  "accepted_sequence_reconstructs_final_schedule": true,
+  "releases_realized": 0,
+  "realized_releases_meeting_quality": 0,
+  "realized_releases_cutting_cost_vs_incumbent": 0,
+  "all_proposals_below_cost_target": 0,
+  "realized_releases_below_cost_target": 0,
+  "cheapest_proposal": {
+    "trial": "78",
+    "target": "ID00508",
+    "blocker": "ID00008",
+    "cheap_vm": "VM_F5",
+    "actual_blocker_vm": "VM_F1",
+    "original_target_event_s": "69.90597081936107",
+    "original_blocker_finish_s": "73.19824025213447",
+    "new_cheap_vm_release_s": "69.23936708198113",
+    "new_target_event_s": "69.23936708198113",
+    "release_realized": "False",
+    "accepted": "False",
+    "makespan_s": "299.45883785179916",
+    "energy_j": "347758.1257451624",
+    "cost_cents": "3455.5924482895916",
+    "sla_tardiness_s": "5.43258597415425"
+  },
+  "cheapest_realized_release": null,
+  "target_only_controls_for_accepted_proposals": []
+}

@@ -1,0 +1,56 @@
+{
+  "median_accepted_savings_cents": 0.004640626180389518,
+  "total_accepted_savings_cents": 3.518840234524305,
+  "top_three_accepted_savings_cents": 2.9796832765482577,
+  "cheaper_realized_proposals": 111,
+  "cheaper_realized_but_late": 2,
+  "cheaper_realized_over_time": 0,
+  "cheaper_realized_over_energy": 0,
+  "cheaper_free_vm_pairs_at_baseline_dispatch": 56,
+  "pairs_fitting_deadline_and_baseline_child_starts": 22,
+  "distinct_tasks_with_fitting_pairs": 10,
+  "vm": {
+    "VM_C1": {
+      "cost_cents_per_1000_mi": 0.3974328061700258,
+      "reserved_s": 271.8003923102031,
+      "free_s_until_time_cap": 36.59050768979688,
+      "free_s_after_200_until_time_cap": 36.59050768979685
+    },
+    "VM_C2": {
+      "cost_cents_per_1000_mi": 0.2944836292828284,
+      "reserved_s": 282.86065882880473,
+      "free_s_until_time_cap": 25.530241171195257,
+      "free_s_after_200_until_time_cap": 25.530241171195257
+    },
+    "VM_F1": {
+      "cost_cents_per_1000_mi": 0.16540149714591795,
+      "reserved_s": 267.33072218669054,
+      "free_s_until_time_cap": 41.06017781330945,
+      "free_s_after_200_until_time_cap": 41.06017781330948
+    },
+    "VM_F2": {
+      "cost_cents_per_1000_mi": 0.25114823035637607,
+      "reserved_s": 263.40185806541865,
+      "free_s_until_time_cap": 44.98904193458134,
+      "free_s_after_200_until_time_cap": 44.989041934581365
+    },
+    "VM_F3": {
+      "cost_cents_per_1000_mi": 0.28263718985254943,
+      "reserved_s": 265.2989706164323,
+      "free_s_until_time_cap": 43.091929383567674,
+      "free_s_after_200_until_time_cap": 43.091929383567674
+    },
+    "VM_F4": {
+      "cost_cents_per_1000_mi": 0.26998203638462825,
+      "reserved_s": 264.9539276784958,
+      "free_s_until_time_cap": 43.436972321504186,
+      "free_s_after_200_until_time_cap": 43.436972321504186
+    },
+    "VM_F5": {
+      "cost_cents_per_1000_mi": 0.3164522781541133,
+      "reserved_s": 267.5967141933453,
+      "free_s_until_time_cap": 40.794185806654696,
+      "free_s_after_200_until_time_cap": 40.79418580665467
+    }
+  }
+}

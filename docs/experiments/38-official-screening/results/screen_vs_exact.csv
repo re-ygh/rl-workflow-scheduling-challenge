@@ -1,0 +1,10 @@
+instance,cost_gain_exact_pct,cost_gain_screened_pct,screen_minus_exact_makespan_s,screen_minus_exact_energy_j,screen_minus_exact_cost_cents,screen_minus_exact_sla_tardiness_s,steps_exact,steps_screened,same_schedule_bytes,pass_quality_and_no_cost_or_late_regression
+CyberShake_1000,0.03827541190341926,0.03827541190341926,0.0,0.0,0.0,0.0,90,90,True,True
+Inspiral_1000,0.004935108507075891,0.004935108507075891,0.0,0.0,0.0,0.0,504,504,True,True
+Montage_1000,0.0,0.0,0.0,0.0,0.0,0.0,3307,764,True,True
+s1_big_tasks500_vms5_ccr1p0_rep5,0.0,0.0,0.0,0.0,0.0,0.0,0,0,True,True
+s1_big_tasks500_vms5_ccr1p0_rep10,0.2617595208647504,0.2617595208647504,0.0,0.0,0.0,0.0,3,3,True,True
+s2_big_tasks750_vms7_ccr1p0_rep5,0.6581448115135864,0.6581448115135864,0.0,0.0,0.0,0.0,702,524,True,True
+s2_big_tasks750_vms7_ccr1p0_rep10,0.0,0.0,0.0,0.0,0.0,0.0,1116,1116,True,True
+s3_big_tasks1000_vms5_ccr10p0_rep5,0.03589945665920408,0.03589945665920408,0.0,0.0,0.0,0.0,12,12,True,True
+s3_big_tasks1000_vms5_ccr10p0_rep10,0.0,0.0,0.0,0.0,0.0,0.0,39,39,True,True
