@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workflow scheduling · Research defense</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#172944;font:17px/1.45 Calibri,Arial,sans-serif}
+main{max-width:1120px;margin:auto;padding:28px 4vw}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #b1c2cb;padding-bottom:15px;color:#11685e;font-weight:bold;font-size:14px;letter-spacing:1px}
+button{font:inherit;color:#183149;background:white;border-radius:6px;border:1px solid #b3c2c7;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:#145e57;color:white;border-color:#145e57}
+h1{font: bold clamp(25px,3vw,39px) Georgia;margin:26px 0 12px}h2{font-size:21px;margin:0}
+p{margin:7px 0 17px;color:#415a6b}section{margin:18px 0 34px}table{width:100%;border-spacing:4px;table-layout:fixed;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:10px;font-weight:600;background:white}th{font-size:15px;background:#dfe7ea}td:first-child,th:first-child{text-align:left}
+.good{background:#d9ede7;color:#085b54}.high{background:#136a60;color:#fff}.loss{background:#f8dfd5;color:#8e341f}
+#note{min-height:44px;font-size:15px}#summary{font-size:18px;font-weight:bold;color:#17675e}
+#track{width:100%;accent-color:#105c57}#gate{display:flex;gap:5px;margin:15px 0}
+#gate div{padding:9px 0;text-align:center;color:white;font-size:15px;font-weight:bold}small{color:#516579}
+#status{padding:12px;background:#e1ecec;border-left:4px solid #0b675c}
+@media(max-width:680px){main{padding:15px}td,th{font-size:12px;padding:5px 2px;word-break:break-word}#gate div{font-size:11px}button{padding:5px 8px}body{font-size:15px}}
+</style>
+<main><header><span>DISTRIBUTED SYSTEMS &nbsp; / &nbsp; EXPERIMENT 48</span><nav><button id="resultsBtn" aria-pressed="true">Results</button> <button id="liveBtn" aria-pressed="false">Decision trace</button></nav></header>
+<section id="results"><h1>How often does the scheduler improve?</h1>
+<p>Mean reductions against published DAQ-TORL values. Each synthetic group contains ten DAGs. Each scientific group contains five seeds of one topology.</p>
+<div class="row"><div id="tabs"></div><div id="summary"></div></div>
+<table><thead><tr><th>Workflow</th><th>Makespan</th><th>Energy</th><th>Cost</th><th>Tardiness</th></tr></thead><tbody id="grid"></tbody></table>
+<p id="note">Select a cell for the reference, mean and sample standard deviation.</p>
+<div id="status"></div><p><small>Dark green indicates a reduction above 5%. Orange indicates a regression. The paper gives aggregate results, so these comparisons are descriptive.</small></p></section>
+<section id="live" hidden><h1>Which task gets the next free machine?</h1><p>CyberShake · seed 42 · fixed protocol · recorded inference. Move the slider or jump to the next decision affected by the forecasts.</p>
+<div class="row"><h2 id="step"></h2><button id="next">Next changed decision →</button></div>
+<input id="track" type="range" min="0" max="999" value="34" aria-label="Decision number">
+<p id="clock"></p><h2>Objective preferences</h2><div id="gate"></div>
+<table><thead><tr><th>Choice</th><th>Task</th><th>Machine</th><th>Full score</th><th>Release (s)</th><th>Spill</th></tr></thead><tbody id="choices"></tbody></table>
+<p id="effect"></p><small>Release is the next machine availability bound. Spill estimates the normalized cost change for the largest remaining ready task. The alternate action is a same-state diagnostic. Only the full policy dispatches a task.</small></section></main>
+<script>
+const data=/*DATA*/, trace=/*TRACE*/, el=id=>document.getElementById(id);
+function show(live){el("results").hidden=live;el("live").hidden=!live;el("resultsBtn").setAttribute("aria-pressed",!live);el("liveBtn").setAttribute("aria-pressed",live)}
+el("resultsBtn").onclick=()=>show(false);el("liveBtn").onclick=()=>show(true);
+for(const label of Object.keys(data)){let b=document.createElement("button");b.textContent=label;b.onclick=()=>loadResults(label);el("tabs").append(b," ")}
+function loadResults(k){
+ for(const b of el("tabs").children)b.setAttribute("aria-pressed",b.textContent===k);
+ let rows=data[k],grid=el("grid");grid.innerHTML="";
+ el("summary").textContent=rows.filter(x=>+x.gain_pct>0).length+" / 24 lower · "+rows.filter(x=>+x.gain_pct>5).length+" above 5%";
+ el("note").textContent="Select a cell to inspect the raw mean, reference and sample standard deviation.";
+ el("status").textContent=({"Exploratory":"The price-sensitive selector was developed after inspecting results. It changes the selected checkpoint from the same 20 training episodes. Cost remains above the reference for CyberShake and Montage.","Fixed protocol":"All 45 schedules passed replay. On the recorded states, removing forecast terms changes 321 of 37,500 decisions. Use the Decision trace tab to inspect a case.","Experiment 47":"Archived policy search. The initial weights of experiment 48 come from the same development prior."})[k];
+ rows.forEach((v,i)=>{if(i%4===0)grid.insertRow().insertCell().textContent=v.group;
+ let t=grid.rows[grid.rows.length-1].insertCell(),n=+v.gain_pct;
+ t.textContent=(n>0?"+":"")+n.toFixed(3)+"%";t.className=n>5?"high":n>0?"good":"loss";t.style.cursor="pointer";t.tabIndex=0;
+ t.onclick=t.onfocus=()=>el("note").textContent=v.group+" · "+v.metric+" · mean "+(+v.mean).toFixed(3)+" ± "+(+v.sd).toFixed(3)+" · reference "+v.paper+" · n = "+v.n;
+ })}
+function draw(){
+ let n=+el("track").value,[t,count,w,a,b,changed]=trace[n];
+ el("step").textContent="Decision "+n+" / 999";el("clock").textContent=t.toFixed(3)+" s elapsed · "+count+" feasible pairs · "+count+" scores";
+ el("gate").innerHTML=w.map((p,i)=>'<div style="width:'+100*p+'%;background:'+["#153953","#1d6d66","#865929","#664a79"][i]+'">'+["M","E","C","L"][i]+" "+(100*p).toFixed(1)+"%</div>").join("");
+ el("choices").innerHTML=[a,b].map((p,i)=>"<tr><td>"+(i?"Without forecast":"Executed")+"</td>"+p.map(v=>"<td>"+(typeof v==="number"?v.toFixed(4):v)+"</td>").join("")+"</tr>").join("");
+ el("effect").textContent=changed?"The two forecasts change the winning action at this decision. Both displayed scores include the forecasts.":"The same action wins with and without forecasts."}
+el("track").oninput=draw;el("next").onclick=()=>{let n=+el("track").value;do{n=(n+1)%trace.length}while(!trace[n][5]);el("track").value=n;draw()};
+loadResults("Exploratory");draw()
+</script></html>
