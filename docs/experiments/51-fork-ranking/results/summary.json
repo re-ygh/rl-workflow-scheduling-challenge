@@ -1,0 +1,111 @@
+{
+  "states": 225,
+  "grid_states": 219,
+  "fork_count": 668,
+  "fork_steps": 71373,
+  "fork_runtime_s_sum": 24.730182600047556,
+  "ranked_graphs": 9,
+  "ranked_states": 219,
+  "comparisons": 635,
+  "ranking": {
+    "full": 0.6252576489533012,
+    "zero": 0.6283440687063875,
+    "simple": 0.6252576489533012,
+    "release_only": 0.6283440687063875
+  },
+  "grid_errors": {
+    "delay_n": 650,
+    "delay_mae_s": 0.004374342341220042,
+    "rival_n": 647,
+    "full": {
+      "mae_normalized": 0.8852313431147506,
+      "mae_cents": 426.1019150665724
+    },
+    "simple": {
+      "mae_normalized": 0.8852313431147506,
+      "mae_cents": 426.1019150665724
+    },
+    "zero": {
+      "mae_normalized": 0.8626933332874671,
+      "mae_cents": 383.1718324028679
+    }
+  },
+  "same_rival_post_hoc": {
+    "correct": 1,
+    "incorrect": 11,
+    "abstained": 285,
+    "actual_ties": 256
+  },
+  "simple_spill_matches": 668,
+  "changed_decisions": {
+    "zero": {
+      "n": 7,
+      "makespan_s": {
+        "wins": 5,
+        "ties": 2,
+        "losses": 0
+      },
+      "energy_j": {
+        "wins": 6,
+        "ties": 1,
+        "losses": 0
+      },
+      "cost_cents": {
+        "wins": 1,
+        "ties": 1,
+        "losses": 5
+      },
+      "sla_tardiness_s": {
+        "wins": 5,
+        "ties": 1,
+        "losses": 1
+      }
+    },
+    "simple": {
+      "n": 0,
+      "makespan_s": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "energy_j": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "cost_cents": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "sla_tardiness_s": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      }
+    },
+    "release_only": {
+      "n": 1,
+      "makespan_s": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 0
+      },
+      "energy_j": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 0
+      },
+      "cost_cents": {
+        "wins": 0,
+        "ties": 0,
+        "losses": 1
+      },
+      "sla_tardiness_s": {
+        "wins": 1,
+        "ties": 0,
+        "losses": 0
+      }
+    }
+  }
+}

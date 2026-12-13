@@ -1,0 +1,9 @@
+{
+  "original_actor": "Workflow-48.zip, policy.py with repository ROOT redirected",
+  "checks": {
+    "original_actor_matches": 9,
+    "rival_cost_checks": 665,
+    "fork_replays": 668,
+    "ranking_checks": 4
+  }
+}

@@ -48,6 +48,24 @@ class TestOpportunity(unittest.TestCase):
         self.assertEqual(a.step(p["task_id"],p["vm_id"]),b.step(p["task_id"],p["vm_id"]))
         self.assertEqual(env.observe(),state)
 
+    def test_resume_preserves_actor_feedback_and_suffix(self):
+        policy = Policy(self.w)
+        log = io.StringIO()
+        original, _, _ = policy.run(START, "full", log)
+        prefix = EventDrivenEnv(self.w)
+        split = 73
+        for action in original.decisions[:split]:
+            prefix.step(action["task_id"], action["vm_id"])
+        resumed_log = io.StringIO()
+        resumed, _, _ = policy.continue_from(prefix.fork(), START, "full", resumed_log)
+        self.assertEqual(len(prefix.decisions), split)
+        self.assertEqual(resumed.decisions, original.decisions)
+        expected = log.getvalue().splitlines()[split:]
+        for left, right in zip(expected, resumed_log.getvalue().splitlines(), strict=True):
+            before, after = json.loads(left), json.loads(right)
+            self.assertEqual(before["weights"], after["weights"])
+            self.assertEqual(before["scores"], after["scores"])
+
     def test_reproducibility(self):
         p=Policy(self.w)
         scale=np.array([1e5,1e8,1e6,1e5])

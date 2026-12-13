@@ -15,3 +15,6 @@ docs/experiments/[0-9][0-9]-*/**/*.patch whitespace=cr-at-eol,-blank-at-eol,-bla
 *.pdf binary
 # Preserve the bytes of the frozen actor and runner in the published protocol.
 deadline-priority-experiment/opportunity48/** -text whitespace=cr-at-eol
+# The archived experiment 51/52 manifests were generated with CRLF checkouts.
+deadline-priority-experiment/rlsched/fastfork.py text eol=crlf
+deadline-priority-experiment/rlsched/baselines/mineft.py text eol=crlf

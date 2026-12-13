@@ -15,12 +15,12 @@ def write(path,rows):
         writer.writeheader()
         writer.writerows(rows)
 
-def check(job):
+def check(job, *, deadline_file=None):
     folder,plan,*reselect=job
     path,group,seed,filename=plan
     stem=Path(filename).stem
     record=json.loads((folder/"records"/(stem+".json")).read_text())
-    w=Workflow(path,Path("deadlines")/(path.stem+".csv"))
+    w=Workflow(path, deadline_file or Path("deadlines")/(path.stem+".csv"))
     sim=EventDrivenEnv(w)
     state=sim.observe()
     trace=folder/"traces"/(stem+".jsonl.gz")

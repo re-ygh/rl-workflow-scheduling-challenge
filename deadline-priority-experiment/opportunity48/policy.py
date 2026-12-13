@@ -42,17 +42,30 @@ class Policy:
         self.index=np.arange(len(self.speed))
 
     def run(self,theta,arm,log=None):
+        return self.continue_from(EventDrivenEnv(self.w), theta, arm, log)
+
+    def continue_from(self, env, theta, arm, log=None, *, rescore=None,
+                      max_steps=None, stop_task=None):
+        """Resume a simulator fork using only feedback from assignments in its prefix."""
+        if log is not None and rescore is not None:
+            raise ValueError("Interventions must use their own prediction trace")
         w=self.w
-        env=EventDrivenEnv(w)
         state=env.observe()
         coeff=np.exp(theta[:13])
         gate=theta[13:].reshape(4,4)
         lag=drift=0.
+        for decision in env.decisions:
+            task = w.tindex[decision["task_id"]]
+            vm = w.vindex[decision["vm_id"]]
+            drift = .9 * drift + .1 * self.cost[task, vm]
+            lag = .85 * lag + .15 * max(0., (decision["finish_s"] - self.due[task]) / self.scale)
         pairs=0
         arrivals=np.zeros_like(self.dur)
         seen=set()
         timing=[]
-        for step in range(self.n):
+        begin_step = len(env.decisions)
+        end = self.n if max_steps is None else min(self.n, begin_step + max_steps)
+        for step in range(begin_step, end):
             begin=perf_counter()
             ready,free=state["ready_tasks"],state["free_vms"]
             r,f=len(ready),len(free)
@@ -111,6 +124,11 @@ class Policy:
             scores=base-pref[0]*a[11]*release/self.scale-pref[2]*a[12]*spill
             if scores.size!=len(state["candidates"]) or scores.size!=r*f:
                 raise ValueError("coverage")
+            if rescore is not None:
+                scores = rescore(env, state, base.ravel(), scores.ravel(), pref,
+                                 release.ravel(), spill.ravel())
+                if scores.shape != (r*f,) or not np.isfinite(scores).all():
+                    raise ValueError("incomplete or invalid counterfactual scores")
             pick=int(scores.argmax())
             u,v=divmod(pick,f)
             action=(ready[u],free[v])
@@ -139,6 +157,8 @@ class Policy:
             drift=.9*drift+.1*cost[u,v]
             lag=.85*lag+.15*late[u,v]
             state=env.step(*action)
+            if stop_task is not None and action[0] == stop_task:
+                break
         return env,pairs,timing
 
 def train(policy,seed,arm,scale,episodes):
