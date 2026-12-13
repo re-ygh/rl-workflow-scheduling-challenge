@@ -1,0 +1,148 @@
+{
+  "audited_revision": "22da3ab5569ea7df0a97b3d649da34d001598a50",
+  "python": "3.13.17",
+  "os": "Windows",
+  "replay_entrypoint": "python -B -m benchmark.batch_validate --schedules <directory> --output <csv>",
+  "matching_git_blobs": {
+    "dataset_json": 33,
+    "deadline_csv": 33,
+    "benchmark_python": 4
+  },
+  "comparison_tolerance": {
+    "rel_tol": 1e-10,
+    "abs_tol": 1e-07
+  },
+  "replays": {
+    "combined": {
+      "schedules": 45,
+      "metric_values": 180,
+      "max_absolute_difference": 0.0,
+      "schedules_sha256": "9ec35c8ecfe4e551543d754e66a6b5d96e938bd6dfeacc82f87b8dd81b0b1598"
+    },
+    "floor": {
+      "schedules": 45,
+      "metric_values": 180,
+      "max_absolute_difference": 0.0,
+      "schedules_sha256": "f71936d137e2064c6c1cc624261779df8f3980c1949dff31f87bace402ef52c0"
+    },
+    "assignment": {
+      "schedules": 45,
+      "metric_values": 180,
+      "max_absolute_difference": 0.0,
+      "schedules_sha256": "e0862e021225ce3ddb9075b16d8b387f741aba1c7530a5785d31e42d31110f68"
+    },
+    "interval": {
+      "schedules": 45,
+      "metric_values": 180,
+      "max_absolute_difference": 0.0,
+      "schedules_sha256": "b8cea7f14722e88b5a81f76c94b837a281cffc5ce8f4b91195f902c4b64abea9"
+    }
+  },
+  "combined_scorecard": {
+    "cells_recomputed": 24,
+    "lower_than_printed": 24,
+    "greater_than_five_percent": 6,
+    "scientific_seeds_better_on_all_four": {
+      "CyberShake": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042
+      ],
+      "Inspiral": [
+        42,
+        4042
+      ],
+      "Montage": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042
+      ]
+    }
+  },
+  "local_tests": {
+    "versions": {
+      "python": "3.13.17",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3",
+      "torch": "2.9.1+cpu"
+    },
+    "checks": {
+      "core": {
+        "command": [
+          "python",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "test_count": 14
+      },
+      "eacr": {
+        "command": [
+          "python",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "research_tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "test_count": 4
+      },
+      "honest_rl": {
+        "command": [
+          "python",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "honest_tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "test_count": 3
+      },
+      "opportunity_and_timing": {
+        "command": [
+          "python",
+          "-B",
+          "-m",
+          "unittest",
+          "opportunity48.test_policy",
+          "timing50.test_timing",
+          "-v"
+        ],
+        "exit_code": 0,
+        "test_count": 4
+      },
+      "official_smoke": {
+        "command": [
+          "python",
+          "-B",
+          "smoke_test.py"
+        ],
+        "exit_code": 0
+      }
+    }
+  },
+  "experiment_48_delivery": {
+    "archive_sha256": "7415d62753176790d444b26e4469f2d4d4dbe5f95cc45b803ccbe6cfb2d6fb4c",
+    "archive_entries": 455,
+    "schedules": 45,
+    "metric_values": 180,
+    "max_absolute_difference": 2.9802322387695312e-08,
+    "manuscript_pages": 9,
+    "replayed_from_extracted_package": true
+  }
+}

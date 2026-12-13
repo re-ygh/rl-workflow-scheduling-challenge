@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "revision": "242a28c965a007d837dea1a22f325be16ea2cd87",
+  "scope": "main primary submission schedules only",
+  "method": "benchmark.core.replay_schedule on every entry of benchmark.batch_validate.evaluation_plan; compare all four metrics to submission/validated_metrics.csv and full group means to submission/group_metrics.csv",
+  "relative_tolerance": 1E-10,
+  "absolute_tolerance": 1E-07,
+  "replayed_primary_schedules": 45,
+  "verified_per_run_metric_cells": 180,
+  "verified_group_mean_cells": 24,
+  "mismatches": [],
+  "limitations": [
+    "No retraining or checkpoint provenance verification",
+    "No verification of published DAQ-TORL aggregate transcription",
+    "Does not cover EACR or experiments 44 and 45"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "revision": "640c8b3b6675b61f163d1ca83b7cd46540258127",
+  "cohorts": {
+    "reward/assignment": 45,
+    "reward/interval": 45,
+    "reward/untrained": 45,
+    "reservation/full": 45,
+    "reservation/no_reservation": 45,
+    "exposure/full": 45,
+    "exposure/fixed_weights": 45,
+    "exposure/flat_gap": 45,
+    "exposure/no_displacement": 45,
+    "exposure/no_forecast": 45,
+    "exposure/untrained": 45,
+    "exposure/chance": 45
+  },
+  "total_replayed": 540,
+  "missing_eacr_links": [
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/combined-dev/validated_metrics.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/combined-dev/results/group_comparisons.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/cpu-s1/results/per_run_metrics.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/contrast-dev/results/forecasts.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/combined-dev/results/joint_bounds.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/official/full/validated_metrics.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/official/results/group_comparisons.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/official/results/stats_synthetic.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/official/results/joint_bounds.csv"
+    },
+    {
+      "source": "docs/experiments/06-counterfactual-regret.md",
+      "target": "../../deadline-priority-experiment/local-runs/eacr/official/results/ablation_comparison.csv"
+    }
+  ],
+  "eacr_raw_directory_exists": false,
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "archived_group_mean_cells_verified": 312
+}

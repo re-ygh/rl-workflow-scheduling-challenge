@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "revision": "640c8b3b6675b61f163d1ca83b7cd46540258127",
+  "main": "242a28c965a007d837dea1a22f325be16ea2cd87",
+  "checks": [
+    {
+      "command": "python -B -m unittest discover -s tests -v",
+      "passed": 14,
+      "failed": 0
+    },
+    {
+      "command": "python -B -m unittest discover -s research_tests -v",
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "command": "python -B -m analysis.integrity",
+      "protected_files_verified": 71
+    },
+    {
+      "command": "python -B smoke_test.py",
+      "status": "passed"
+    }
+  ],
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "limitation": "Existing installed environment; numpy/scipy differ from pinned requirements. No training rerun or EACR checkpoint reload.",
+  "eacr_missing_artifacts": "local-runs/eacr is absent from fetched checkout; experiment 06 has 10 missing evidence links; PR 2 has no body or attachment link; repository has no releases.",
+  "github_checks": {
+    "CodeRabbit": "skipped",
+    "GitGuardian Security Checks": "neutral"
+  },
+  "branch_ancestry": "main -> reward timing -> ready queue displacement -> multi rival reservations -> counterfactual regret"
+}
