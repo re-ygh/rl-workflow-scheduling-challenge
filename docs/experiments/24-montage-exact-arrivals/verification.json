@@ -1,0 +1,93 @@
+{
+  "experiment_23_baseline_replay": {
+    "makespan_s": 301.10892389397003,
+    "energy_j": 349258.8745609651,
+    "cost_cents": 3440.154570651737,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "pair_count": 9,
+  "replay_count": 6,
+  "exact_target_solver_status_counts": {
+    "2": 4,
+    "1": 2
+  },
+  "conservative_target_solver_status_counts": {
+    "2": 6
+  },
+  "best_observed_cost_is_baseline": true,
+  "candidate_replays": [
+    {
+      "schedule": "improvement-982-VM_C2-conservative.csv",
+      "replay_passed": true,
+      "makespan_s": 301.10892389397003,
+      "energy_j": 349258.6548482789,
+      "cost_cents": 3440.155709615549,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.7883193170772,
+      "conservative_join_lower_bound_s": 281.7883193170772,
+      "conservative_overestimate_s": 0.0
+    },
+    {
+      "schedule": "improvement-982-VM_C2-exact.csv",
+      "replay_passed": true,
+      "makespan_s": 301.1160109421268,
+      "energy_j": 349264.8831434589,
+      "cost_cents": 3440.1565388663093,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.795406365234,
+      "conservative_join_lower_bound_s": 281.795406365234,
+      "conservative_overestimate_s": 0.0
+    },
+    {
+      "schedule": "improvement-968-VM_C2-conservative.csv",
+      "replay_passed": true,
+      "makespan_s": 301.0751576521499,
+      "energy_j": 349231.4067345902,
+      "cost_cents": 3440.1546741394322,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.7545530752571,
+      "conservative_join_lower_bound_s": 281.7545530752571,
+      "conservative_overestimate_s": 0.0
+    },
+    {
+      "schedule": "improvement-968-VM_C2-exact.csv",
+      "replay_passed": true,
+      "makespan_s": 301.028317997897,
+      "energy_j": 349191.4339513663,
+      "cost_cents": 3440.168160505658,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.70771342100414,
+      "conservative_join_lower_bound_s": 281.70771342100414,
+      "conservative_overestimate_s": 0.0
+    },
+    {
+      "schedule": "improvement-900-VM_C2-conservative.csv",
+      "replay_passed": true,
+      "makespan_s": 301.05021564229867,
+      "energy_j": 349209.89148830925,
+      "cost_cents": 3440.1964923010078,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.72961106540583,
+      "conservative_join_lower_bound_s": 281.72961106540583,
+      "conservative_overestimate_s": 0.0
+    },
+    {
+      "schedule": "improvement-900-VM_C2-exact.csv",
+      "replay_passed": true,
+      "makespan_s": 301.0348111987109,
+      "energy_j": 349196.3808919293,
+      "cost_cents": 3440.4412581248944,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000,
+      "exact_latest_parent_arrival_s": 281.71420662181805,
+      "conservative_join_lower_bound_s": 281.71420662181805,
+      "conservative_overestimate_s": 0.0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+task_id,before_last_four,experiment_22_vm,joint_vm
+ID00895,True,VM_F1,VM_C1
+ID00874,True,VM_C1,VM_F5
+ID00884,True,VM_F2,VM_C1
+ID00885,True,VM_F4,VM_F2
+ID00947,True,VM_C1,VM_C2
+ID00846,True,VM_F3,VM_F4
+ID00894,True,VM_C2,VM_F1
+ID00927,True,VM_F5,VM_F3

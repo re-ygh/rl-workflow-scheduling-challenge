@@ -1,0 +1,9 @@
+test_contrast_uses_physical_alternatives_and_handles_singletons (test_eacr.EACRTests.test_contrast_uses_physical_alternatives_and_handles_singletons) ... ok
+test_forks (test_eacr.EACRTests.test_forks) ... ok
+test_full_coverage_at_scale (test_eacr.EACRTests.test_full_coverage_at_scale) ... ok
+test_release (test_eacr.EACRTests.test_release) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 14.668s
+
+OK

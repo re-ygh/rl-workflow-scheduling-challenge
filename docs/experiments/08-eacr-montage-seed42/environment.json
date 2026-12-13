@@ -1,0 +1,22 @@
+{
+  "source_commit": "640c8b3b6675b61f163d1ca83b7cd46540258127",
+  "branch": "experiment/eacr-single-run-20261207",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "logical_cpus": 16,
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "protected_release_files_verified": 71,
+  "inputs": {
+    "config/eacr-frozen.json": "33a61d8c89c74df8f2ad8fcecb58b9a588356292c75cf101126ee5410a8eabb8",
+    "data/Montage_1000.json": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines/Montage_1000.csv": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "rlsched/baselines/paper_aggregates.csv": "32cb3f0ee8f3a28d93805ef31f6784bc3ef9436c252932049febb5abfe0e1476"
+  },
+  "scope": "Montage_1000 seed42 full frozen policy, 20 episodes; installed environment differs from pinned requirements."
+}

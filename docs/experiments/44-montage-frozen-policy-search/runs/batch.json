@@ -1,0 +1,61 @@
+{
+  "state": "incomplete",
+  "sources_unchanged": false,
+  "config_unchanged": true,
+  "batch_wall_s": 24.742128400001093,
+  "statuses": [
+    {
+      "seed": 42,
+      "started_at": "2026-12-07T17:44:46.250637+03:30",
+      "result": "completed",
+      "process_exit_code": 0,
+      "directory": "seed-42",
+      "console": "console/seed-42.log",
+      "finished_at": "2026-12-07T17:45:10.966812+03:30",
+      "process_wall_s": 24.716095900002983
+    },
+    {
+      "seed": 1042,
+      "started_at": "2026-12-07T17:44:46.250991+03:30",
+      "result": "completed",
+      "process_exit_code": 0,
+      "directory": "seed-1042",
+      "console": "console/seed-1042.log",
+      "finished_at": "2026-12-07T17:45:10.630397+03:30",
+      "process_wall_s": 24.379338500002632
+    },
+    {
+      "seed": 2042,
+      "started_at": "2026-12-07T17:45:10.631065+03:30",
+      "result": "failed",
+      "process_exit_code": null,
+      "directory": "staging/seed-2042",
+      "console": "console/seed-2042.log",
+      "error": "Frozen source changed or disappeared: ['docs/experiments/43-montage-five-seed-rl/verify_eval.py']",
+      "finished_at": "2026-12-07T17:45:10.673560+03:30",
+      "process_wall_s": 0.042404799998621456
+    },
+    {
+      "seed": 3042,
+      "started_at": "2026-12-07T17:45:10.675129+03:30",
+      "result": "failed",
+      "process_exit_code": null,
+      "directory": "staging/seed-3042",
+      "console": "console/seed-3042.log",
+      "error": "Frozen source changed or disappeared: ['docs/experiments/43-montage-five-seed-rl/verify_eval.py']",
+      "finished_at": "2026-12-07T17:45:10.700974+03:30",
+      "process_wall_s": 0.025766200007637963
+    },
+    {
+      "seed": 4042,
+      "started_at": "2026-12-07T17:45:10.702470+03:30",
+      "result": "failed",
+      "process_exit_code": null,
+      "directory": "staging/seed-4042",
+      "console": "console/seed-4042.log",
+      "error": "Frozen source changed or disappeared: ['docs/experiments/43-montage-five-seed-rl/verify_eval.py']",
+      "finished_at": "2026-12-07T17:45:10.734999+03:30",
+      "process_wall_s": 0.0324378999939654
+    }
+  ]
+}

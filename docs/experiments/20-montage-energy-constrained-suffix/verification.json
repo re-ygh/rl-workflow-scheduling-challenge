@@ -1,0 +1,55 @@
+{
+  "experiment_19_replay": {
+    "makespan_s": 301.0182680661125,
+    "energy_j": 349206.0613279415,
+    "cost_cents": 3440.453287295361,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "runs": {
+    "results": {
+      "official_replay_matches_experiment_19": true,
+      "schedule_bytes_match_experiment_19": true,
+      "totals": {
+        "considered": 66377,
+        "energy_pruned": 6183,
+        "time_or_deadline_pruned": 0,
+        "beam_discarded": 43776,
+        "simulated_steps": 16418,
+        "feasible_completions": 412
+      }
+    },
+    "extended": {
+      "official_replay_matches_experiment_19": true,
+      "schedule_bytes_match_experiment_19": true,
+      "totals": {
+        "considered": 341604,
+        "energy_pruned": 6144,
+        "time_or_deadline_pruned": 3330,
+        "beam_discarded": 254909,
+        "simulated_steps": 76100,
+        "feasible_completions": 384
+      }
+    }
+  },
+  "last_four_exhaustive_without_energy_pruning": {
+    "complete_schedules": 2401,
+    "meeting_all_quality_constraints": 28,
+    "below_cost_target": 1266,
+    "meeting_all_quality_constraints_and_cost_target": 0,
+    "best_feasible": {
+      "makespan_s": 301.0182680661125,
+      "energy_j": 349206.0613279415,
+      "cost_cents": 3440.453287295361,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    }
+  },
+  "best_distinct_candidate_replayed": {
+    "makespan_s": 301.0447453340416,
+    "energy_j": 349228.35125842004,
+    "cost_cents": 3440.470587699644,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  }
+}

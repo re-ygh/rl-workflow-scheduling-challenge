@@ -1,0 +1,5 @@
+metric,eacr,minimum_eft,paper_mean,improvement_vs_paper_pct,greater_than_5pct_vs_paper,eacr_minus_minimum_eft
+makespan_s,296.3872825018278,296.3872825018278,324.622,8.697721503216721,True,0.0
+energy_j,344897.2693148413,344897.2693148413,369000,6.531905334731352,True,0.0
+cost_cents,3486.3219225049515,3486.3219225049515,3439,-1.3760372929616616,False,0.0
+sla_tardiness_s,0.0,0.0,214,100.0,True,0.0

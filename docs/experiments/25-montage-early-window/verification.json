@@ -1,0 +1,23 @@
+{
+  "official_replay": {
+    "makespan_s": 301.5508721135349,
+    "energy_j": 349628.1017506043,
+    "cost_cents": 3439.6150943333896,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "source_baseline_replay": {
+    "makespan_s": 301.10892389397003,
+    "energy_j": 349258.8745609651,
+    "cost_cents": 3440.154570651737,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "all_trials_unique_and_before_200_s": true,
+  "all_selected_steps_descend_and_pass_quality_gates": true,
+  "below_paper_cost_trials": 0,
+  "below_paper_cost_failure_counts_can_overlap": {},
+  "quality_passing_trials": 162,
+  "changed_vm_assignments": 35,
+  "quality_passing_lowest_cost": 3439.6150943333896
+}

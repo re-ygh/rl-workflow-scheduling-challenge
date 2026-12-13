@@ -91,6 +91,11 @@ class Features:
         self.extra_energy += self.extra_power[vm] * run
         return np.array([added_time, added_energy, added_cost, added_tardy])
 
+    def interval_tardiness(self, start, end):
+        """Total time tasks spent unfinished and past due in this interval."""
+        stop = np.where(self.assigned_vm < 0, end, np.minimum(self.assigned_finish, end))
+        return float(np.maximum(0.0, stop - np.maximum(start, self.due)).sum())
+
     def forecast(self, task, vms, finish, now, variant, cache):
         """Return child completion delay and lateness risk in seconds per pair."""
         out = np.zeros((len(vms), 3))

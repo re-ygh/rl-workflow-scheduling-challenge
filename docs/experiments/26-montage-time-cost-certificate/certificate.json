@@ -1,0 +1,64 @@
+{
+  "instance": "deadline-priority-experiment/data/Montage_1000.json",
+  "instance_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "assignments": 1000,
+  "machines": 7,
+  "total_work_mi": 11378690,
+  "time_cap_s": 308.3909,
+  "cost_cap_cents": 3267.05,
+  "lower_bound_cents": 3298.289654175429,
+  "lower_bound_cents_exact": "548899600684424180299553184689728724167/166419465309710300000000000000000000",
+  "gap_cents": 31.23965417542895,
+  "optimistic_cost_improvement_pct": 4.09160645026377,
+  "time_floor_at_cost_cap_s": 316.2619960010566,
+  "time_floor_at_cost_cap_s_exact": "16247167903817880342450000000000000/51372495302165862943881638068651",
+  "marginal_price_cent_per_mi_exact": "9259677713909479/23298725143359442000",
+  "dual_intercept_cents_exact": "10536300220648464960251/2329872514335944200",
+  "dual_slope_cents_per_second_exact": "462352457719492766494934742617859/116493625716797210000000000000000",
+  "simultaneous_five_percent_time_cost_possible_in_relaxation": false,
+  "operational_paper_cost_target_excluded_by_bound": false,
+  "allocation_in_price_order": [
+    {
+      "vm_id": "VM_F1",
+      "cap_mi": 1306745.2838969487,
+      "assigned_mi": 1306745.2838969487,
+      "cost_cent_per_mi": 0.00016540149714591794
+    },
+    {
+      "vm_id": "VM_F2",
+      "cap_mi": 1359266.7140904902,
+      "assigned_mi": 1359266.7140904902,
+      "cost_cent_per_mi": 0.0002511482303563761
+    },
+    {
+      "vm_id": "VM_F4",
+      "cap_mi": 1112735.6559147777,
+      "assigned_mi": 1112735.6559147777,
+      "cost_cent_per_mi": 0.00026998203638462827
+    },
+    {
+      "vm_id": "VM_F3",
+      "cap_mi": 1335202.0211130802,
+      "assigned_mi": 1335202.0211130802,
+      "cost_cent_per_mi": 0.00028263718985254945
+    },
+    {
+      "vm_id": "VM_C2",
+      "cap_mi": 3309663.8625104157,
+      "assigned_mi": 3309663.8625104157,
+      "cost_cent_per_mi": 0.0002944836292828283
+    },
+    {
+      "vm_id": "VM_F5",
+      "cap_mi": 1063316.6570569756,
+      "assigned_mi": 1063316.6570569756,
+      "cost_cent_per_mi": 0.00031645227815411324
+    },
+    {
+      "vm_id": "VM_C1",
+      "cap_mi": 3592557.4079066236,
+      "assigned_mi": 1891759.805417312,
+      "cost_cent_per_mi": 0.0003974328061700258
+    }
+  ]
+}

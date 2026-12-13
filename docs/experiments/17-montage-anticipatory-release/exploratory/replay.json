@@ -1,0 +1,69 @@
+{
+  "post_hoc": true,
+  "only_dropped_condition": "blocker must dispatch before the target in the new schedule",
+  "candidates_passing_relaxed_quality_and_improving_cost": 92,
+  "trial": 47,
+  "independent_replay_passed": true,
+  "result": {
+    "makespan_s": 299.2642793551073,
+    "energy_j": 347580.6134468224,
+    "cost_cents": 3456.5092782912084,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "delta_vs_experiment_16": {
+    "makespan_s": 0.0,
+    "energy_j": 13.028036145376973,
+    "cost_cents": -1.0876516215812444,
+    "sla_tardiness_s": 0.0
+  },
+  "improvement_vs_paper_pct": {
+    "makespan_s": 7.811460912967299,
+    "energy_j": 5.8047118030291625,
+    "cost_cents": -0.5091386534227501,
+    "sla_tardiness_s": 100.0
+  },
+  "target_alone": {
+    "target_dispatch": {
+      "decision_order": 332,
+      "event_s": 89.21383105076958,
+      "task_id": "ID00339",
+      "vm_id": "VM_F5",
+      "start_s": 89.21383105076958,
+      "finish_s": 92.27361947165733
+    },
+    "blocker_vm": "VM_F5",
+    "metrics": {
+      "makespan_s": 297.6076177038234,
+      "energy_j": 346197.0522929902,
+      "cost_cents": 3458.6277352942566,
+      "sla_tardiness_s": 2.299033319826748,
+      "assignments": 1000
+    }
+  },
+  "trial_trace": {
+    "target": "ID00339",
+    "blocker": "ID00483",
+    "cheap_vm": "VM_F5",
+    "requested_blocker_vm": "VM_C2",
+    "actual_blocker_vm": "VM_C2",
+    "original_target_vm": "VM_C1",
+    "actual_target_vm": "VM_F5",
+    "estimated_savings_cents": 1.0876516215809224,
+    "estimated_pressure_s": 0.9895601166928714,
+    "original_target_event_s": 85.84763029376873,
+    "original_blocker_finish_s": 89.21383105076958,
+    "new_target_event_s": 85.55920541784403,
+    "new_cheap_vm_release_s": 85.55920541784403,
+    "new_blocker_order": 322,
+    "new_target_order": 320,
+    "release_realized": false,
+    "before_cost_cents": 3457.5969299127896,
+    "accepted": false,
+    "makespan_s": 299.2642793551073,
+    "energy_j": 347580.6134468224,
+    "cost_cents": 3456.5092782912084,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  }
+}

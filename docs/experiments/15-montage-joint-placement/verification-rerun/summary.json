@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "scipy": "1.16.3",
+  "target_reached": false,
+  "result": {
+    "makespan_s": 299.2642793551073,
+    "energy_j": 347567.585410677,
+    "cost_cents": 3457.5969299127896,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "experiment_14": {
+    "makespan_s": 300.1656869390974,
+    "energy_j": 348350.549436837,
+    "cost_cents": 3458.4281209322776,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "matching_solves": 40,
+  "simulated_proposals": 40,
+  "accepted": 2,
+  "trial_simulator_steps": 40000,
+  "final_machine_changes": 275,
+  "search_wall_s": 13.694308999998611,
+  "independent_replay_passed": true,
+  "input_sha256": {
+    "experiment_14": "784b515a5f8a40ca94f65b64a8467eec738a469b3b638493cb3bae7f12ce125a",
+    "instance": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00"
+  }
+}

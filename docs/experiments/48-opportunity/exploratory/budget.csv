@@ -1,0 +1,2 @@
+arm,decisions,pairs,forecast_changes,nonzero_spill,n_probe,n_rivals,training_s,inference_with_logging_s,training_steps,reference_steps,training_pairs,eval_forks,eval_fork_steps,updates,model_bytes,score_ms,release_mae,spill_mae,zero_mae,range_M,range_E,range_C,range_L
+full,37500.0,2344215.0,408.0,863050.0,1586.0,791.0,0.6396391999951447,109.76193750000402,0.0,0.0,0.0,1586.0,1586.0,0.0,42423.0,0.4490926719998485,0.14598776803889313,0.4302541603539068,0.40483916964682104,0.13174069634091976,0.11851141066093016,0.1965354516697666,0.1503391854305859

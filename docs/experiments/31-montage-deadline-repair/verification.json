@@ -1,0 +1,54 @@
+{
+  "official_replay": {
+    "makespan_s": 301.5453291816021,
+    "energy_j": 349618.7199791081,
+    "cost_cents": 3438.1963336429408,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "rejected_official_replay": {
+    "makespan_s": 301.5453291816021,
+    "energy_j": 349618.7199791081,
+    "cost_cents": 3438.1963336429408,
+    "sla_tardiness_s": 0.7176863104586744,
+    "assignments": 1000
+  },
+  "all_1000_vm_assignments_retained": true,
+  "all_1000_deadlines_met": true,
+  "four_target_gates_passed": true,
+  "changed_dispatch_positions": [
+    {
+      "decision_order": 678,
+      "from": "ID00780",
+      "to": "ID00196"
+    },
+    {
+      "decision_order": 688,
+      "from": "ID00196",
+      "to": "ID00780"
+    }
+  ],
+  "changed_finish_times": [
+    {
+      "task": "ID00780",
+      "vm": "VM_C2",
+      "deadline_s": 197.430051036585,
+      "finish_before_s": 182.1116740930373,
+      "finish_after_s": 184.39735296897666
+    },
+    {
+      "task": "ID00147",
+      "vm": "VM_C2",
+      "deadline_s": 203.147993739302,
+      "finish_before_s": 183.40313390634833,
+      "finish_after_s": 183.4068610630967
+    },
+    {
+      "task": "ID00196",
+      "vm": "VM_C2",
+      "deadline_s": 183.679666658518,
+      "finish_before_s": 184.39735296897666,
+      "finish_after_s": 182.11540124978566
+    }
+  ]
+}

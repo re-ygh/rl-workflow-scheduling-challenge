@@ -1,0 +1,137 @@
+{
+  "comparisons": [
+    {
+      "metric": "makespan_s",
+      "new_0005": 296.3872825018278,
+      "previous_0025": 296.3872825018278,
+      "minimum_eft": 296.3872825018278,
+      "paper_mean": 324.622,
+      "delta_vs_previous": 0.0,
+      "improvement_vs_previous_pct": 0.0,
+      "delta_vs_minimum_eft": 0.0,
+      "improvement_vs_minimum_eft_pct": 0.0,
+      "delta_vs_paper": -28.234717498172188,
+      "improvement_vs_paper_pct": 8.697721503216721
+    },
+    {
+      "metric": "energy_j",
+      "new_0005": 344897.2693148413,
+      "previous_0025": 344897.2693148413,
+      "minimum_eft": 344897.2693148413,
+      "paper_mean": 369000,
+      "delta_vs_previous": 0.0,
+      "improvement_vs_previous_pct": 0.0,
+      "delta_vs_minimum_eft": 0.0,
+      "improvement_vs_minimum_eft_pct": 0.0,
+      "delta_vs_paper": -24102.73068515869,
+      "improvement_vs_paper_pct": 6.531905334731352
+    },
+    {
+      "metric": "cost_cents",
+      "new_0005": 3486.3219225049515,
+      "previous_0025": 3486.3219225049515,
+      "minimum_eft": 3486.3219225049515,
+      "paper_mean": 3439,
+      "delta_vs_previous": 0.0,
+      "improvement_vs_previous_pct": 0.0,
+      "delta_vs_minimum_eft": 0.0,
+      "improvement_vs_minimum_eft_pct": 0.0,
+      "delta_vs_paper": 47.321922504951544,
+      "improvement_vs_paper_pct": -1.3760372929616616
+    },
+    {
+      "metric": "sla_tardiness_s",
+      "new_0005": 0.0,
+      "previous_0025": 0.0,
+      "minimum_eft": 0.0,
+      "paper_mean": 214,
+      "delta_vs_previous": 0.0,
+      "improvement_vs_previous_pct": null,
+      "delta_vs_minimum_eft": 0.0,
+      "improvement_vs_minimum_eft_pct": null,
+      "delta_vs_paper": -214.0,
+      "improvement_vs_paper_pct": 100.0
+    }
+  ],
+  "timing_comparison": [
+    {
+      "phase": "training_wall_s",
+      "previous_s": 277.5403277000005,
+      "new_s": 289.0627075000084,
+      "delta_s": 11.522379800007911,
+      "change_pct": 4.151605604668273
+    },
+    {
+      "phase": "inference_wall_s",
+      "previous_s": 5.537638699999661,
+      "new_s": 11.100023399994825,
+      "delta_s": 5.562384699995164,
+      "change_pct": 100.44686916818
+    },
+    {
+      "phase": "process_wall_s",
+      "previous_s": 286.3503061,
+      "new_s": 304.1806945,
+      "delta_s": 17.830388400000004,
+      "change_pct": 6.226774695248005
+    }
+  ],
+  "new_budget": {
+    "reference_steps": 1000,
+    "bc_steps": 1000,
+    "bc_episodes": 1,
+    "gradient_updates": 1983,
+    "imitation_readout_updates": 189,
+    "fork_calls": 3774,
+    "fork_steps": 18870,
+    "direct_forecast_updates": 991,
+    "real_training_steps": 20000,
+    "preference_updates": 120,
+    "episodes": 20,
+    "inference_steps": 1000
+  },
+  "previous_budget": {
+    "reference_steps": 1000,
+    "bc_steps": 1000,
+    "bc_episodes": 1,
+    "gradient_updates": 2002,
+    "imitation_readout_updates": 189,
+    "fork_calls": 3771,
+    "fork_steps": 18855,
+    "direct_forecast_updates": 1010,
+    "real_training_steps": 20000,
+    "preference_updates": 120,
+    "episodes": 20,
+    "inference_steps": 1000
+  },
+  "config_delta": {
+    "imitation_scale": [
+      0.025,
+      0.005
+    ]
+  },
+  "independent_replay_passed": true,
+  "audit_decisions": 1000,
+  "checkpoint_reload_byte_identical": true,
+  "same_four_metrics_as_previous": true,
+  "same_four_metrics_as_minimum_eft": true,
+  "schedule_byte_identical_to_previous": true,
+  "tasks_with_changed_fields_vs_previous": 0,
+  "tasks_with_changed_fields_vs_minimum_eft": 70,
+  "trace_sizes": {
+    "previous": {
+      "decisions": 1000,
+      "total_pairs_scored": 77557,
+      "max_pairs": 1162
+    },
+    "new": {
+      "decisions": 1000,
+      "total_pairs_scored": 77557,
+      "max_pairs": 1162
+    }
+  },
+  "minimum_eft_schedule_generation_wall_s": 0.556304600002477,
+  "baseline_artifacts_hash_verified": 25,
+  "validation_assessment": "Share with caveats: single paired seed, descriptive paper comparison, installed environment differs from pinned versions, compute budgets differ despite equal episodes, single wall timings do not establish causal runtime change.",
+  "different_model_tensor_count": 81
+}

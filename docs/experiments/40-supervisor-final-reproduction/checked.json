@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "reproduced_sha256": "d18f5a203d9d14790aa161ffd1385dc5b18feaea22caafa0b86e4837c01d6cdd",
+  "byte_identical": true,
+  "replayed": {
+    "makespan_s": 301.5065286580721,
+    "energy_j": 349586.55246531917,
+    "cost_cents": 3438.188439456489,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "compiled_python_files": 107,
+  "protected_files": 71,
+  "project_tests": 14,
+  "research_tests": 4,
+  "input_sha256": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+  "deadline_sha256": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00"
+}

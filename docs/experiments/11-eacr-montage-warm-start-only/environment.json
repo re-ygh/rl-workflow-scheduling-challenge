@@ -1,0 +1,21 @@
+{
+  "base_commit": "640c8b3b6675b61f163d1ca83b7cd46540258127",
+  "branch": "experiment/eacr-single-run-20261207",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+  "packages": {
+    "torch": "2.9.1+cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7"
+  },
+  "inputs": {
+    "data/Montage_1000.json": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines/Montage_1000.csv": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "rlsched/baselines/paper_aggregates.csv": "32cb3f0ee8f3a28d93805ef31f6784bc3ef9436c252932049febb5abfe0e1476"
+  },
+  "protected_release_files_verified": 71,
+  "source_patch_sha256": "37455a3c240d341a48751e9565bcf125c9c5ad57530f34ccd1dfe365490006c0",
+  "config_sha256": "2bb9b58b911e3d76e8b0b5794ab827028f8c867299425829d8530f2d8d250c32"
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "wall_s": 80.91232499999751,
+  "scipy": "1.16.3",
+  "solve_budget_s": 8,
+  "trials": 18,
+  "replayed_candidates": 6,
+  "goal_reached": false,
+  "best_by_model": {
+    "conservative": {
+      "phase": "improvement",
+      "exact_arrivals": false,
+      "fixed_prefix": 968,
+      "first_tail_vm": "VM_C2",
+      "wave_tasks": 28,
+      "candidate_routes": 65,
+      "solver_status": 1,
+      "solver_gap": 0.004708253524136265,
+      "solve_wall_s": 8.01519580000604,
+      "decode_error": null,
+      "schedule": "improvement-968-VM_C2-conservative.csv",
+      "official_quality_pass": true,
+      "official_target_pass": false,
+      "makespan_s": 301.0751576521499,
+      "energy_j": 349231.4067345902,
+      "cost_cents": 3440.1546741394322,
+      "sla_tardiness_s": 0.0,
+      "improves_baseline": false
+    },
+    "exact": {
+      "phase": "improvement",
+      "exact_arrivals": true,
+      "fixed_prefix": 982,
+      "first_tail_vm": "VM_C2",
+      "wave_tasks": 14,
+      "candidate_routes": 65,
+      "solver_status": 1,
+      "solver_gap": 0.004835843413672655,
+      "solve_wall_s": 8.010633099998813,
+      "decode_error": null,
+      "schedule": "improvement-982-VM_C2-exact.csv",
+      "official_quality_pass": true,
+      "official_target_pass": false,
+      "makespan_s": 301.1160109421268,
+      "energy_j": 349264.8831434589,
+      "cost_cents": 3440.1565388663093,
+      "sla_tardiness_s": 0.0,
+      "improves_baseline": false
+    }
+  },
+  "result": {
+    "makespan_s": 301.10892389397003,
+    "energy_j": 349258.8745609651,
+    "cost_cents": 3440.154570651737,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "experiment_23": {
+    "makespan_s": 301.10892389397003,
+    "energy_j": 349258.8745609651,
+    "cost_cents": 3440.154570651737,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "input_sha256": {
+    "experiment_23": "e24430a69fc149e42e6d3083e87cd31757a4d94fe6c85e9c3c691f6f461b2d39",
+    "instance": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c"
+  }
+}

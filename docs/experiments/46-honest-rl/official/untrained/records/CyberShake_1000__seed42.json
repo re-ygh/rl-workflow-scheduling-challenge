@@ -1,0 +1,39 @@
+{
+  "instance": "CyberShake_1000",
+  "makespan_s": 583.4682987193686,
+  "energy_j": 680980.5546811925,
+  "cost_cents": 6848.639991784497,
+  "sla_tardiness_s": 221235.70757397643,
+  "assignments": 1000,
+  "instance_sha256": "38d40a9017eb9137bebaa6b647573cef7eff6eb1681bf667ff34eb7a052b9a91",
+  "deadlines_sha256": "2872d85acf19f3130f05c41cc153fa2740f665b7b3d3f55b2a6f1f03a4cd9448",
+  "seed": 42,
+  "variant": "untrained",
+  "config": {
+    "episodes": 20,
+    "width": 32,
+    "batch": 64,
+    "lr": 0.002,
+    "gamma": 0.98,
+    "probe_every": 32,
+    "probe_horizon": 3,
+    "deadline_penalty": 0.1,
+    "imitation_loss": 0.25
+  },
+  "budget": {
+    "reference_episodes": 1,
+    "reference_steps": 1000,
+    "fork_episodes": 64,
+    "fork_steps": 256
+  },
+  "train_fork_episodes": 0,
+  "train_fork_steps": 0,
+  "eval_probe_episodes": 64,
+  "eval_probe_steps": 256,
+  "training_s": 4.4299816000002465,
+  "evaluation_with_diagnostics_s": 10.448483399999532,
+  "score_ms_mean": 1.8424724999804312,
+  "score_ms_p95": 3.2672999987880758,
+  "model_parameters": 3963,
+  "schedule_sha256": "a53b394fb0bc646be4a63912c4203074f8f369a31ea09e0c38f4ca247714292a"
+}

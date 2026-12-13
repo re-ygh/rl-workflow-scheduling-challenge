@@ -1,0 +1,49 @@
+{
+  "rechecks": {
+    "0025": {
+      "scored_pairs": 77557,
+      "median_absolute_margin_fraction_imitation": 0.991769067382374,
+      "median_margin": 0.10152637958526611,
+      "median_swapped_margin_against_original_runner_up": 0.02068781852722168,
+      "closed_loop_imitation_only_byte_identical": true,
+      "closed_loop_no_future_byte_identical": true
+    },
+    "0005": {
+      "scored_pairs": 77557,
+      "median_absolute_margin_fraction_imitation": 0.9553834382308096,
+      "median_margin": 0.02118360996246338,
+      "median_swapped_margin_against_original_runner_up": 0.10206842422485352,
+      "closed_loop_imitation_only_byte_identical": true,
+      "closed_loop_no_future_byte_identical": true
+    }
+  },
+  "readout_weights": {
+    "0025": {
+      "imitation.weight": [
+        [
+          -5.517085552215576,
+          8.118833541870117,
+          3.596933364868164,
+          -1.2379872798919678
+        ]
+      ],
+      "imitation.bias": [
+        0.7056258320808411
+      ]
+    },
+    "0005": {
+      "imitation.weight": [
+        [
+          -5.517085552215576,
+          8.118833541870117,
+          3.596933364868164,
+          -1.2379872798919678
+        ]
+      ],
+      "imitation.bias": [
+        0.7056258320808411
+      ]
+    }
+  },
+  "readout_weights_exactly_equal": true
+}

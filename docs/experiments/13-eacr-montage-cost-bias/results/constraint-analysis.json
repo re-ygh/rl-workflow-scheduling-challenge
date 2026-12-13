@@ -1,0 +1,25 @@
+{
+  "accepted_trials": 10,
+  "rejected_trials": 246,
+  "below_paper_cost_trials": 0,
+  "rejected_constraint_counts_can_overlap": {
+    "requested_vm_mismatch": 204,
+    "late": 3,
+    "time_over_cap": 0,
+    "energy_over_cap": 0,
+    "cost_not_reduced": 243
+  },
+  "below_paper_cost_violation_counts_can_overlap": {
+    "requested_vm_mismatch": 0,
+    "late": 0,
+    "time_over_cap": 0,
+    "energy_over_cap": 0,
+    "cost_not_reduced": 0
+  },
+  "accepted_requested_vm_moves": {
+    "VM_C1->VM_F1": 1,
+    "VM_C1->VM_C2": 8,
+    "VM_F5->VM_C2": 1
+  },
+  "all_acceptance_decisions_verified": true
+}

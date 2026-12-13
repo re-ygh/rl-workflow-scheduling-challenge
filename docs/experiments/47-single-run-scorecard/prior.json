@@ -1,0 +1,73 @@
+{
+  "weights": [
+    1.0603942961944253,
+    0.018035024199806834,
+    0.1316994804092084,
+    0.0031213901308459733,
+    0.2868423770275147,
+    0.04854687548240565,
+    0.0005570151229942257,
+    0.05382458478298478,
+    0.2328284333260204,
+    0.00821666843710724,
+    0.02348447034166239
+  ],
+  "selection": [
+    1.0,
+    1.0,
+    4.0,
+    0.3
+  ],
+  "development_objective": 5.976897589667024,
+  "development_episodes": 1536,
+  "cases": [
+    {
+      "tasks": 300,
+      "seed": 47001,
+      "communication": 1.0,
+      "profile": "uniform"
+    },
+    {
+      "tasks": 500,
+      "seed": 47002,
+      "communication": 1.0,
+      "profile": "uniform"
+    },
+    {
+      "tasks": 400,
+      "seed": 47003,
+      "communication": 10.0,
+      "profile": "uniform"
+    },
+    {
+      "tasks": 600,
+      "seed": 47004,
+      "communication": 0.5,
+      "profile": "uniform"
+    },
+    {
+      "tasks": 400,
+      "seed": 47005,
+      "communication": 1.0,
+      "profile": "heavy_tail"
+    },
+    {
+      "tasks": 500,
+      "seed": 47006,
+      "communication": 3.0,
+      "profile": "heavy_tail"
+    },
+    {
+      "tasks": 400,
+      "seed": 47007,
+      "communication": 1.0,
+      "profile": "narrow"
+    },
+    {
+      "tasks": 300,
+      "seed": 47008,
+      "communication": 5.0,
+      "profile": "narrow"
+    }
+  ]
+}

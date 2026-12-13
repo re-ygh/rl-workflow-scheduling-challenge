@@ -1,0 +1,87 @@
+{
+  "results": {
+    "official_replays_match": true,
+    "all_logged_quality_checks_match": true,
+    "prefix_identical": true,
+    "final_target_checks": {
+      "cost_below_target": false,
+      "zero_tardiness": true,
+      "time_improvement_over_five_percent": true,
+      "energy_improvement_over_five_percent": true
+    },
+    "cheapest_target_checks": {
+      "cost_below_target": true,
+      "zero_tardiness": true,
+      "time_improvement_over_five_percent": true,
+      "energy_improvement_over_five_percent": false
+    },
+    "below_cost_target_failures_can_overlap": {
+      "zero_tardiness": 54,
+      "time_improvement_over_five_percent": 54,
+      "energy_improvement_over_five_percent": 90
+    },
+    "assignments_changed_from_experiment_18": [
+      {
+        "task_id": "ID00997",
+        "mi": 99530.0,
+        "from_vm": "VM_C1",
+        "to_vm": "VM_C2",
+        "cost_savings_cents": 10.246531575582758,
+        "old_start_s": 287.8398811326193,
+        "new_start_s": 287.83908602135034
+      },
+      {
+        "task_id": "ID00998",
+        "mi": 22250.0,
+        "from_vm": "VM_C1",
+        "to_vm": "VM_C2",
+        "cost_savings_cents": 2.2906191857401423,
+        "old_start_s": 296.3836962458997,
+        "new_start_s": 297.113183800488
+      }
+    ]
+  },
+  "refinement": {
+    "official_replays_match": true,
+    "all_logged_quality_checks_match": true,
+    "prefix_identical": true,
+    "final_target_checks": {
+      "cost_below_target": false,
+      "zero_tardiness": true,
+      "time_improvement_over_five_percent": true,
+      "energy_improvement_over_five_percent": true
+    },
+    "cheapest_target_checks": {
+      "cost_below_target": false,
+      "zero_tardiness": true,
+      "time_improvement_over_five_percent": true,
+      "energy_improvement_over_five_percent": true
+    },
+    "below_cost_target_failures_can_overlap": {
+      "zero_tardiness": 0,
+      "time_improvement_over_five_percent": 0,
+      "energy_improvement_over_five_percent": 0
+    },
+    "assignments_changed_from_experiment_18": [
+      {
+        "task_id": "ID00997",
+        "mi": 99530.0,
+        "from_vm": "VM_C1",
+        "to_vm": "VM_C2",
+        "cost_savings_cents": 10.246531575582758,
+        "old_start_s": 287.8398811326193,
+        "new_start_s": 287.83908602135034
+      },
+      {
+        "task_id": "ID00998",
+        "mi": 22250.0,
+        "from_vm": "VM_C1",
+        "to_vm": "VM_C2",
+        "cost_savings_cents": 2.2906191857401423,
+        "old_start_s": 296.3836962458997,
+        "new_start_s": 297.113183800488
+      }
+    ]
+  },
+  "refinement_final_schedule_matches_main_bytes": true
+}

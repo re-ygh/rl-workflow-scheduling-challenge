@@ -1,0 +1,587 @@
+{
+  "replays": 72,
+  "baseline_pairs": 24,
+  "distinct_topologies": 12,
+  "tight_byte_identical_cases": 12,
+  "loose_cost_wins": 12,
+  "pinned_evaluator_matches": true,
+  "frozen_sources_hash_match": true,
+  "replay_metrics": [
+    {
+      "schedule": "tight/schedules/dev_120_33001__minimum_eft.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241945.35394545848,
+      "cost_cents": 4340.934971051872,
+      "sla_tardiness_s": 3340.623758285889,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33001__guard_0.10.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241945.35394545848,
+      "cost_cents": 4340.934971051872,
+      "sla_tardiness_s": 3340.623758285889,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33001__lookahead_0.10.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241945.35394545848,
+      "cost_cents": 4340.934971051872,
+      "sla_tardiness_s": 3340.623758285889,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33001__minimum_eft.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241945.35394545848,
+      "cost_cents": 4340.934971051872,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33001__guard_0.10.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241855.38513946562,
+      "cost_cents": 4337.231509152461,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33001__lookahead_0.10.csv",
+      "makespan_s": 1172.3600578227758,
+      "energy_j": 241860.1130688124,
+      "cost_cents": 4333.066582438386,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33002__minimum_eft.csv",
+      "makespan_s": 1087.498511515262,
+      "energy_j": 230830.537301814,
+      "cost_cents": 4219.009548814237,
+      "sla_tardiness_s": 3295.1295698848644,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33002__guard_0.10.csv",
+      "makespan_s": 1087.498511515262,
+      "energy_j": 230830.537301814,
+      "cost_cents": 4219.009548814237,
+      "sla_tardiness_s": 3295.1295698848644,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33002__lookahead_0.10.csv",
+      "makespan_s": 1087.498511515262,
+      "energy_j": 230830.537301814,
+      "cost_cents": 4219.009548814237,
+      "sla_tardiness_s": 3295.1295698848644,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33002__minimum_eft.csv",
+      "makespan_s": 1087.498511515262,
+      "energy_j": 230830.537301814,
+      "cost_cents": 4219.009548814237,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33002__guard_0.10.csv",
+      "makespan_s": 1089.0565021293357,
+      "energy_j": 230918.40363425226,
+      "cost_cents": 4224.768853747513,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33002__lookahead_0.10.csv",
+      "makespan_s": 1091.9328163749058,
+      "energy_j": 231129.2029035535,
+      "cost_cents": 4216.448121702923,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33003__minimum_eft.csv",
+      "makespan_s": 2860.085013516685,
+      "energy_j": 370657.9924146931,
+      "cost_cents": 4583.988984297156,
+      "sla_tardiness_s": 7569.331286921805,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33003__guard_0.10.csv",
+      "makespan_s": 2860.085013516685,
+      "energy_j": 370657.9924146931,
+      "cost_cents": 4583.988984297156,
+      "sla_tardiness_s": 7569.331286921805,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33003__lookahead_0.10.csv",
+      "makespan_s": 2860.085013516685,
+      "energy_j": 370657.9924146931,
+      "cost_cents": 4583.988984297156,
+      "sla_tardiness_s": 7569.331286921805,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33003__minimum_eft.csv",
+      "makespan_s": 2860.085013516685,
+      "energy_j": 370657.9924146931,
+      "cost_cents": 4583.988984297156,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33003__guard_0.10.csv",
+      "makespan_s": 2762.7924972218816,
+      "energy_j": 363858.4649197017,
+      "cost_cents": 4585.075097403067,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33003__lookahead_0.10.csv",
+      "makespan_s": 2844.232648506454,
+      "energy_j": 369609.4391960095,
+      "cost_cents": 4583.466753908437,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33004__minimum_eft.csv",
+      "makespan_s": 3001.47618222447,
+      "energy_j": 386152.0162431345,
+      "cost_cents": 4587.585725916924,
+      "sla_tardiness_s": 8938.018483988264,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33004__guard_0.10.csv",
+      "makespan_s": 3001.47618222447,
+      "energy_j": 386152.0162431345,
+      "cost_cents": 4587.585725916924,
+      "sla_tardiness_s": 8938.018483988264,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_120_33004__lookahead_0.10.csv",
+      "makespan_s": 3001.47618222447,
+      "energy_j": 386152.0162431345,
+      "cost_cents": 4587.585725916924,
+      "sla_tardiness_s": 8938.018483988264,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33004__minimum_eft.csv",
+      "makespan_s": 3001.47618222447,
+      "energy_j": 386152.0162431345,
+      "cost_cents": 4587.585725916924,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33004__guard_0.10.csv",
+      "makespan_s": 2989.7245700923568,
+      "energy_j": 385316.3431686949,
+      "cost_cents": 4585.295402471647,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "loose/schedules/dev_120_33004__lookahead_0.10.csv",
+      "makespan_s": 3001.47618222447,
+      "energy_j": 386039.89310164226,
+      "cost_cents": 4577.235897471486,
+      "sla_tardiness_s": 0.0,
+      "assignments": 120
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33005__minimum_eft.csv",
+      "makespan_s": 1962.3238986578094,
+      "energy_j": 406606.5871011888,
+      "cost_cents": 7285.639515783993,
+      "sla_tardiness_s": 10078.160338329602,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33005__guard_0.10.csv",
+      "makespan_s": 1962.3238986578094,
+      "energy_j": 406606.5871011888,
+      "cost_cents": 7285.639515783993,
+      "sla_tardiness_s": 10078.160338329602,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33005__lookahead_0.10.csv",
+      "makespan_s": 1962.3238986578094,
+      "energy_j": 406606.5871011888,
+      "cost_cents": 7285.639515783993,
+      "sla_tardiness_s": 10078.160338329602,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33005__minimum_eft.csv",
+      "makespan_s": 1962.3238986578094,
+      "energy_j": 406606.5871011888,
+      "cost_cents": 7285.639515783993,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33005__guard_0.10.csv",
+      "makespan_s": 1944.9404422759008,
+      "energy_j": 405341.97124393116,
+      "cost_cents": 7306.656779447163,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33005__lookahead_0.10.csv",
+      "makespan_s": 1976.1436389192972,
+      "energy_j": 407777.1904986076,
+      "cost_cents": 7277.674986941402,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33006__minimum_eft.csv",
+      "makespan_s": 1778.2091021950346,
+      "energy_j": 390788.31089136965,
+      "cost_cents": 7239.0597303035465,
+      "sla_tardiness_s": 8985.536519066593,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33006__guard_0.10.csv",
+      "makespan_s": 1778.2091021950346,
+      "energy_j": 390788.31089136965,
+      "cost_cents": 7239.0597303035465,
+      "sla_tardiness_s": 8985.536519066593,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33006__lookahead_0.10.csv",
+      "makespan_s": 1778.2091021950346,
+      "energy_j": 390788.31089136965,
+      "cost_cents": 7239.0597303035465,
+      "sla_tardiness_s": 8985.536519066593,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33006__minimum_eft.csv",
+      "makespan_s": 1778.2091021950346,
+      "energy_j": 390788.31089136965,
+      "cost_cents": 7239.0597303035465,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33006__guard_0.10.csv",
+      "makespan_s": 1881.6302723965546,
+      "energy_j": 397961.9991093362,
+      "cost_cents": 7233.760660755297,
+      "sla_tardiness_s": 3.183986295735167,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33006__lookahead_0.10.csv",
+      "makespan_s": 1770.8244330861255,
+      "energy_j": 390410.2608336645,
+      "cost_cents": 7217.580884398511,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33007__minimum_eft.csv",
+      "makespan_s": 5082.743705652363,
+      "energy_j": 626397.1461179722,
+      "cost_cents": 7269.1122970648075,
+      "sla_tardiness_s": 24972.1986129109,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33007__guard_0.10.csv",
+      "makespan_s": 5082.743705652363,
+      "energy_j": 626397.1461179722,
+      "cost_cents": 7269.1122970648075,
+      "sla_tardiness_s": 24972.1986129109,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33007__lookahead_0.10.csv",
+      "makespan_s": 5082.743705652363,
+      "energy_j": 626397.1461179722,
+      "cost_cents": 7269.1122970648075,
+      "sla_tardiness_s": 24972.1986129109,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33007__minimum_eft.csv",
+      "makespan_s": 5082.743705652363,
+      "energy_j": 626397.1461179722,
+      "cost_cents": 7269.1122970648075,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33007__guard_0.10.csv",
+      "makespan_s": 5967.580770260459,
+      "energy_j": 686479.6698954022,
+      "cost_cents": 7281.087264221123,
+      "sla_tardiness_s": 4897.345940677354,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33007__lookahead_0.10.csv",
+      "makespan_s": 4916.058130481323,
+      "energy_j": 615194.7715235675,
+      "cost_cents": 7172.199718515265,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33008__minimum_eft.csv",
+      "makespan_s": 5047.387002387415,
+      "energy_j": 628711.237977753,
+      "cost_cents": 7451.0494440491375,
+      "sla_tardiness_s": 24304.695478875336,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33008__guard_0.10.csv",
+      "makespan_s": 5047.387002387415,
+      "energy_j": 628711.237977753,
+      "cost_cents": 7451.0494440491375,
+      "sla_tardiness_s": 24304.695478875336,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_200_33008__lookahead_0.10.csv",
+      "makespan_s": 5047.387002387415,
+      "energy_j": 628711.237977753,
+      "cost_cents": 7451.0494440491375,
+      "sla_tardiness_s": 24304.695478875336,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33008__minimum_eft.csv",
+      "makespan_s": 5047.387002387415,
+      "energy_j": 628711.237977753,
+      "cost_cents": 7451.0494440491375,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33008__guard_0.10.csv",
+      "makespan_s": 5095.4962985124885,
+      "energy_j": 633515.3919984668,
+      "cost_cents": 7470.875024598411,
+      "sla_tardiness_s": 1133.5743199152903,
+      "assignments": 200
+    },
+    {
+      "schedule": "loose/schedules/dev_200_33008__lookahead_0.10.csv",
+      "makespan_s": 4664.815887722854,
+      "energy_j": 601491.95236971,
+      "cost_cents": 7382.702669233598,
+      "sla_tardiness_s": 0.0,
+      "assignments": 200
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33009__minimum_eft.csv",
+      "makespan_s": 2648.867781531728,
+      "energy_j": 561364.3036692312,
+      "cost_cents": 10258.877332110242,
+      "sla_tardiness_s": 18607.565399940664,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33009__guard_0.10.csv",
+      "makespan_s": 2648.867781531728,
+      "energy_j": 561364.3036692312,
+      "cost_cents": 10258.877332110242,
+      "sla_tardiness_s": 18607.565399940664,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33009__lookahead_0.10.csv",
+      "makespan_s": 2648.867781531728,
+      "energy_j": 561364.3036692312,
+      "cost_cents": 10258.877332110242,
+      "sla_tardiness_s": 18607.565399940664,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33009__minimum_eft.csv",
+      "makespan_s": 2648.867781531728,
+      "energy_j": 561364.3036692312,
+      "cost_cents": 10258.877332110242,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33009__guard_0.10.csv",
+      "makespan_s": 2584.758961780423,
+      "energy_j": 557096.4806209973,
+      "cost_cents": 10207.61820533375,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33009__lookahead_0.10.csv",
+      "makespan_s": 2673.8836496688714,
+      "energy_j": 562794.7455130069,
+      "cost_cents": 10180.78635258355,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33010__minimum_eft.csv",
+      "makespan_s": 2692.14481139202,
+      "energy_j": 559775.2040502275,
+      "cost_cents": 10102.799443054791,
+      "sla_tardiness_s": 18212.893575549828,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33010__guard_0.10.csv",
+      "makespan_s": 2692.14481139202,
+      "energy_j": 559775.2040502275,
+      "cost_cents": 10102.799443054791,
+      "sla_tardiness_s": 18212.893575549828,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33010__lookahead_0.10.csv",
+      "makespan_s": 2692.14481139202,
+      "energy_j": 559775.2040502275,
+      "cost_cents": 10102.799443054791,
+      "sla_tardiness_s": 18212.893575549828,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33010__minimum_eft.csv",
+      "makespan_s": 2692.14481139202,
+      "energy_j": 559775.2040502275,
+      "cost_cents": 10102.799443054791,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33010__guard_0.10.csv",
+      "makespan_s": 2696.5240037451485,
+      "energy_j": 559884.1096538542,
+      "cost_cents": 10064.013414360446,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33010__lookahead_0.10.csv",
+      "makespan_s": 2696.5669228933443,
+      "energy_j": 559983.9122018756,
+      "cost_cents": 10077.53229371727,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33011__minimum_eft.csv",
+      "makespan_s": 7634.800123777985,
+      "energy_j": 936003.8540711299,
+      "cost_cents": 10569.422761038813,
+      "sla_tardiness_s": 49665.84023088409,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33011__guard_0.10.csv",
+      "makespan_s": 7634.800123777985,
+      "energy_j": 936003.8540711299,
+      "cost_cents": 10569.422761038813,
+      "sla_tardiness_s": 49665.84023088409,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33011__lookahead_0.10.csv",
+      "makespan_s": 7634.800123777985,
+      "energy_j": 936003.8540711299,
+      "cost_cents": 10569.422761038813,
+      "sla_tardiness_s": 49665.84023088409,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33011__minimum_eft.csv",
+      "makespan_s": 7634.800123777985,
+      "energy_j": 936003.8540711299,
+      "cost_cents": 10569.422761038813,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33011__guard_0.10.csv",
+      "makespan_s": 6499.830117748405,
+      "energy_j": 854411.4487126098,
+      "cost_cents": 10712.06583059497,
+      "sla_tardiness_s": 179.62661851901066,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33011__lookahead_0.10.csv",
+      "makespan_s": 7634.800123777985,
+      "energy_j": 935861.7260130676,
+      "cost_cents": 10556.303247986905,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33012__minimum_eft.csv",
+      "makespan_s": 7986.063975607024,
+      "energy_j": 955370.7169639218,
+      "cost_cents": 10608.015953981147,
+      "sla_tardiness_s": 52944.97616063317,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33012__guard_0.10.csv",
+      "makespan_s": 7986.063975607024,
+      "energy_j": 955370.7169639218,
+      "cost_cents": 10608.015953981147,
+      "sla_tardiness_s": 52944.97616063317,
+      "assignments": 280
+    },
+    {
+      "schedule": "tight/schedules/dev_280_33012__lookahead_0.10.csv",
+      "makespan_s": 7986.063975607024,
+      "energy_j": 955370.7169639218,
+      "cost_cents": 10608.015953981147,
+      "sla_tardiness_s": 52944.97616063317,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33012__minimum_eft.csv",
+      "makespan_s": 7986.063975607024,
+      "energy_j": 955370.7169639218,
+      "cost_cents": 10608.015953981147,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33012__guard_0.10.csv",
+      "makespan_s": 7178.701728375299,
+      "energy_j": 899785.1470409805,
+      "cost_cents": 10600.924438947364,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    },
+    {
+      "schedule": "loose/schedules/dev_280_33012__lookahead_0.10.csv",
+      "makespan_s": 7071.205493373662,
+      "energy_j": 894083.9403189644,
+      "cost_cents": 10515.277531653754,
+      "sla_tardiness_s": 0.0,
+      "assignments": 280
+    }
+  ]
+}

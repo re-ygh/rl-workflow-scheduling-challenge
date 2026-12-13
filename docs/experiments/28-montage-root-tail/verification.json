@@ -1,0 +1,57 @@
+{
+  "prefixes": 38,
+  "unique_routes_per_prefix": 2401,
+  "quality_passes": 896,
+  "below_exp25_cost_with_quality": 0,
+  "under_3439_with_quality": 0,
+  "byte_identical_controls": true,
+  "candidate_replays": [
+    {
+      "name": "control_exp23_rerun",
+      "schedule": "control_exp23_rerun.csv",
+      "makespan_s": 301.0594697619737,
+      "energy_j": 349217.81423387874,
+      "cost_cents": 3440.148850867098,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    },
+    {
+      "name": "control_exp25",
+      "schedule": "control_exp25.csv",
+      "makespan_s": 301.5508721135349,
+      "energy_j": 349628.1017506043,
+      "cost_cents": 3439.6150943333896,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    },
+    {
+      "name": "best_root_cost",
+      "schedule": "best_root_cost.csv",
+      "makespan_s": 300.6580459162531,
+      "energy_j": 348896.64528355654,
+      "cost_cents": 3439.874843566672,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    },
+    {
+      "name": "best_root_energy",
+      "schedule": "best_root_energy.csv",
+      "makespan_s": 297.12298672888176,
+      "energy_j": 345720.1311909954,
+      "cost_cents": 3462.8958107832314,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    },
+    {
+      "name": "best_root_time",
+      "schedule": "best_root_time.csv",
+      "makespan_s": 297.120086455497,
+      "energy_j": 345729.5921151297,
+      "cost_cents": 3460.996092704118,
+      "sla_tardiness_s": 0.0,
+      "assignments": 1000
+    }
+  ],
+  "groups_with_identical_pre_tail_metrics_across_fallbacks": 12,
+  "fallback_setting_groups": 12
+}

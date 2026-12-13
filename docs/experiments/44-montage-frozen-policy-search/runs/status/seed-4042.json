@@ -1,0 +1,11 @@
+{
+  "seed": 4042,
+  "started_at": "2026-12-07T17:45:10.702470+03:30",
+  "result": "failed",
+  "process_exit_code": null,
+  "directory": "staging/seed-4042",
+  "console": "console/seed-4042.log",
+  "error": "Frozen source changed or disappeared: ['docs/experiments/43-montage-five-seed-rl/verify_eval.py']",
+  "finished_at": "2026-12-07T17:45:10.734999+03:30",
+  "process_wall_s": 0.0324378999939654
+}

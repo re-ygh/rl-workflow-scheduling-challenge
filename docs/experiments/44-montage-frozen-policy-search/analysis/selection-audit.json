@@ -1,0 +1,68 @@
+{
+  "seeds": [
+    {
+      "seed": 42,
+      "selected_episode": 1,
+      "selected_origin": "development_incumbent",
+      "episodes": 20,
+      "eligible_episodes": 10,
+      "fresh_proposals": 19,
+      "fresh_passing_all_targets": 1,
+      "best_fresh_passing_cost_cents": 3433.5363103301884,
+      "first_attempt_schedule_identical": true,
+      "archive_schedule_sha256": "98ef3b16585f84e6541e2928667b55d0d81a062e2cf66010452068d32f16b85a"
+    },
+    {
+      "seed": 1042,
+      "selected_episode": 1,
+      "selected_origin": "development_incumbent",
+      "episodes": 20,
+      "eligible_episodes": 13,
+      "fresh_proposals": 19,
+      "fresh_passing_all_targets": 3,
+      "best_fresh_passing_cost_cents": 3434.158433840456,
+      "first_attempt_schedule_identical": true,
+      "archive_schedule_sha256": "98ef3b16585f84e6541e2928667b55d0d81a062e2cf66010452068d32f16b85a"
+    },
+    {
+      "seed": 2042,
+      "selected_episode": 7,
+      "selected_origin": "seeded_proposal",
+      "episodes": 20,
+      "eligible_episodes": 12,
+      "fresh_proposals": 19,
+      "fresh_passing_all_targets": 4,
+      "best_fresh_passing_cost_cents": 3427.3306663891185,
+      "first_attempt_schedule_identical": null,
+      "archive_schedule_sha256": "e96c2cb00895340cd98ecd5f0d84c5a56819238a6f1870cc9bfecb794f1e5d3c"
+    },
+    {
+      "seed": 3042,
+      "selected_episode": 12,
+      "selected_origin": "seeded_proposal",
+      "episodes": 20,
+      "eligible_episodes": 12,
+      "fresh_proposals": 19,
+      "fresh_passing_all_targets": 4,
+      "best_fresh_passing_cost_cents": 3427.6669480761198,
+      "first_attempt_schedule_identical": null,
+      "archive_schedule_sha256": "7839ca38b07bdc3b77c8d94bfa423a6c1775dce6aaaea6b559665eea1f230450"
+    },
+    {
+      "seed": 4042,
+      "selected_episode": 1,
+      "selected_origin": "development_incumbent",
+      "episodes": 20,
+      "eligible_episodes": 11,
+      "fresh_proposals": 19,
+      "fresh_passing_all_targets": 3,
+      "best_fresh_passing_cost_cents": 3433.5313256551344,
+      "first_attempt_schedule_identical": null,
+      "archive_schedule_sha256": "98ef3b16585f84e6541e2928667b55d0d81a062e2cf66010452068d32f16b85a"
+    }
+  ],
+  "fresh_passing_all_four": 15,
+  "all_five_have_a_fresh_passing_policy": true,
+  "new_winners": 2,
+  "start_policy_selected": 3
+}

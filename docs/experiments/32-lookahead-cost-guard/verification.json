@@ -1,0 +1,37 @@
+{
+  "independent_official_replays": 33,
+  "matching_input_hash_pairs": 33,
+  "development_controls_byte_identical_to_round29": 9,
+  "independently_recomputed_hypothetical_paths": 95,
+  "independently_recomputed_hypothetical_steps": 10625,
+  "accepted_proposals": 15,
+  "proposals_rejected_by_gate_counts": {
+    "lower_cost": 29,
+    "time_pass": 4,
+    "energy_pass": 4,
+    "tardiness_pass": 7
+  },
+  "cost_improving_proposals_with_added_tardiness": 4,
+  "inference_wall_s_by_arm": {
+    "guard_0.05": 0.8601019000197994,
+    "guard_0.10": 0.8839142999786418,
+    "lookahead_0.05": 1.7738176999846473,
+    "lookahead_0.10": 2.401369800019893,
+    "minimum_eft": 0.929195599979721
+  },
+  "hypothetical_wall_s": 2.577320900032646,
+  "fresh_cost_gain_pct_median": 0.20403000265882298,
+  "fresh_cost_gain_pct_range": [
+    0.0,
+    0.3715850904334354
+  ],
+  "fresh_quality_pass": 6,
+  "fresh_inference_wall_s_range": [
+    0.00780950000626035,
+    0.10796230001142249
+  ],
+  "fresh_choice_ms_p95_range": [
+    0.00449999060947448,
+    0.3723999980138615
+  ]
+}

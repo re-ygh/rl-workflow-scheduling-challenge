@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "historical_trials": 256,
+  "max_additional_trials": 256,
+  "evaluated": 256,
+  "realized": 225,
+  "eligible": 22,
+  "accepted": 15,
+  "search_wall_s": 78.4105486000044,
+  "official_replays_passed": 17,
+  "goal_reached": false,
+  "changed_vm_assignments": 35,
+  "result": {
+    "makespan_s": 300.62482021790305,
+    "energy_j": 348839.6934361863,
+    "cost_cents": 3439.368592079823,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "experiment_25": {
+    "makespan_s": 301.5508721135349,
+    "energy_j": 349628.1017506043,
+    "cost_cents": 3439.6150943333896,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "input_sha256": {
+    "baseline": "2f6ea0aa7a3db0650d6866c6dc0c462c93cabf9dad7ea49b22d0f43cdc7c1687",
+    "prior_trials": "718f1d7a06bbaf41d414d23c173709a3590de0604a69341f0ed15724482cd5c5",
+    "prior_summary": "603658528bb9275e6fc0e200f9a1565e68c9d6325a604322ff94694f9d09c741",
+    "workflow": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c",
+    "prior_search": "406fca256307bbc2e95daf640a5cf371e71e7d09e2c6a32b4ca3459e6fdb0dd9"
+  }
+}

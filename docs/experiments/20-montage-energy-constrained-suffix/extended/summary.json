@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "search_wall_s": 66.49338679999346,
+  "beam_width": 128,
+  "ready_shortlist": 4,
+  "energy_cap_j": 350550.0,
+  "time_cap_s": 308.3909,
+  "winning_prefix": null,
+  "changed_assignments": 0,
+  "goal_reached": false,
+  "independent_replay_passed": true,
+  "result": {
+    "makespan_s": 301.0182680661125,
+    "energy_j": 349206.0613279415,
+    "cost_cents": 3440.453287295361,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "experiment_19": {
+    "makespan_s": 301.0182680661125,
+    "energy_j": 349206.0613279415,
+    "cost_cents": 3440.453287295361,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "windows": [
+    {
+      "fixed_prefix": 830,
+      "considered": 92604,
+      "energy_pruned": 2048,
+      "time_or_deadline_pruned": 0,
+      "beam_discarded": 67813,
+      "simulated_steps": 21660,
+      "feasible_completions": 128,
+      "makespan_s": 301.0576329289678,
+      "energy_j": 349242.10002971167,
+      "cost_cents": 3440.7382308110264,
+      "sla_tardiness_s": 0.0
+    },
+    {
+      "fixed_prefix": 810,
+      "considered": 116564,
+      "energy_pruned": 2048,
+      "time_or_deadline_pruned": 2562,
+      "beam_discarded": 87932,
+      "simulated_steps": 24020,
+      "feasible_completions": 128,
+      "makespan_s": 301.953796382992,
+      "energy_j": 349984.80285454023,
+      "cost_cents": 3441.269532687697,
+      "sla_tardiness_s": 0.0
+    },
+    {
+      "fixed_prefix": 760,
+      "considered": 132436,
+      "energy_pruned": 2048,
+      "time_or_deadline_pruned": 768,
+      "beam_discarded": 99164,
+      "simulated_steps": 30420,
+      "feasible_completions": 128,
+      "makespan_s": 299.44145482410926,
+      "energy_j": 347909.8173327736,
+      "cost_cents": 3443.4826572501947,
+      "sla_tardiness_s": 0.0
+    }
+  ],
+  "input_sha256": {
+    "experiment_19": "601a40f5ed38f4e9805abcaab4b4bb899d24a970e76e72322cdebb4c4bf7a65d",
+    "instance": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c"
+  }
+}

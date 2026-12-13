@@ -1,0 +1,16 @@
+{
+  "independent_replay_matches": true,
+  "every_acceptance_rechecked": true,
+  "ranking_alternates": true,
+  "attempts_by_ranking": {
+    "low_pressure": 384,
+    "saving_weighted": 384
+  },
+  "completed_exact_by_ranking": {
+    "low_pressure": 354
+  },
+  "accepted_by_ranking": {
+    "low_pressure": 354
+  },
+  "distinct_pairs_tested": 184
+}

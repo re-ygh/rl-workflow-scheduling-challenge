@@ -23,10 +23,12 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT = ROOT / "submission"
 
 
-def episode(env, features, actor, training, trace=None, diagnostics=None):
+def episode(env, features, actor, training, trace=None, diagnostics=None, *, tardiness_reward="assignment"):
     state = env.reset()
     features.reset()
     rewards, contexts, head_gradients, gate_gradients = [], [], [], []
+    interval_reward = training and tardiness_reward == "interval"
+    interval_tardiness = 0.0
     scores_ns = []
     max_pairs = 0
     all_pairs = 0
@@ -68,17 +70,25 @@ def episode(env, features, actor, training, trace=None, diagnostics=None):
                 "pairs": compact_pairs,
             }, separators=(",", ":")) + "\n")
         delta = features.update(tasks[choice], vms[choice], finishes[choice])
+        decision_time = state["time_s"]
+        state = env.step(pair["task_id"], pair["vm_id"])
+        if interval_reward:
+            # The final transition includes the time after the last assignment.
+            end = features.max_finish if env.done else state["time_s"]
+            delta[3] = features.interval_tardiness(decision_time, end)
+            interval_tardiness += delta[3]
         if training:
             rewards.append(-float(np.mean(delta / features.scales)))
-        state = env.step(pair["task_id"], pair["vm_id"])
-    if training:
-        actor.learn(rewards, np.stack(contexts), (np.stack(head_gradients), np.stack(gate_gradients)))
     observed = env.result()
     incremental = [
         features.max_finish, features.idle * features.max_finish + features.extra_energy,
         features.spent, features.tardy,
     ]
     np.testing.assert_allclose(incremental, [observed[m] for m in METRICS], rtol=1e-10)
+    if interval_reward:
+        np.testing.assert_allclose(interval_tardiness, observed["sla_tardiness_s"], rtol=1e-10, atol=1e-7)
+    if training:
+        actor.learn(rewards, np.stack(contexts), (np.stack(head_gradients), np.stack(gate_gradients)))
     return observed, {
         "steps": len(scores_ns),
         "pairs": all_pairs,
@@ -94,16 +104,16 @@ def save_json(path, payload):
     temporary.replace(path)
 
 
-def execute(job):
+def execute(job, tardiness_reward="assignment"):
     instance, deadline, group, seed, name, variant, episodes, out = job
     stem = Path(name).stem
     result_dir = out / "runs" / variant
     summary_path = result_dir / (stem + ".json")
     if summary_path.exists():
         record = json.loads(summary_path.read_text(encoding="utf-8"))
-        if record["episodes"] == episodes:
+        if record["episodes"] == episodes and record.get("tardiness_reward", "assignment") == tardiness_reward:
             return record
-        raise ValueError(f"Existing result has a different budget: {summary_path}")
+        raise ValueError(f"Existing result has a different training budget or tardiness reward: {summary_path}")
     schedule_dir = out / "schedules" if variant == "full" else out / "ablations" / variant
     model_dir = out / "models" / variant
     trace_dir = out / "traces"
@@ -115,7 +125,7 @@ def execute(job):
     learning_curve = []
     training_pairs = 0
     for _ in range(episodes):
-        metrics, work = episode(env, features, actor, training=True)
+        metrics, work = episode(env, features, actor, training=True, tardiness_reward=tardiness_reward)
         learning_curve.append(metrics)
         training_pairs += work["pairs"]
     training_s = time.perf_counter() - training_start
@@ -139,6 +149,7 @@ def execute(job):
         "seed": seed,
         "variant": variant,
         "episodes": episodes,
+        "tardiness_reward": tardiness_reward,
         "train_steps": len(workflow.tasks) * episodes,
         "train_pairs": training_pairs,
         "gradient_updates": actor.updates,
@@ -202,9 +213,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     run = commands.add_parser("run")
-    run.add_argument("--output", type=Path, default=DEFAULT)
+    run.add_argument("--output", type=Path)
     run.add_argument("--workers", type=int, default=1)
     run.add_argument("--episodes", type=int, default=20)
+    run.add_argument("--tardiness-reward", choices=("assignment", "interval"), default="assignment",
+                     help="Charge tardiness at assignment or as it accrues between decisions")
     run.add_argument("--variants", nargs="+", choices=VARIANTS, default=VARIANTS)
     run.add_argument("--groups", nargs="+")
     run.add_argument("--pilot", action="store_true")
@@ -215,13 +228,22 @@ def main():
     if args.command == "infer":
         infer(args)
         return
-    out = args.output.resolve()
+    default_output = DEFAULT
+    if args.tardiness_reward == "interval":
+        default_output = DEFAULT.with_name(DEFAULT.name + "-interval")
+    out = (args.output or default_output).resolve()
     out.mkdir(parents=True, exist_ok=True)
-    save_json(out / "hardware.json", {
+    hardware_path = out / "hardware.json"
+    if hardware_path.exists():
+        previous = json.loads(hardware_path.read_text(encoding="utf-8"))
+        if previous.get("tardiness_reward", "assignment") != args.tardiness_reward:
+            parser.error(f"Output directory contains a different tardiness reward: {out}")
+    save_json(hardware_path, {
         "platform": platform.platform(),
         "processor": os.environ.get("PROCESSOR_IDENTIFIER", platform.processor()),
         "logical_cpus": os.cpu_count(), "workers": args.workers,
         "python": platform.python_version(), "numpy": np.__version__, "accelerator": "none",
+        "tardiness_reward": args.tardiness_reward,
     })
     if args.pilot:
         plan = []
@@ -245,7 +267,7 @@ def main():
         parser.error("No matching jobs")
     print(f"Running {len(jobs)} jobs with {args.workers} workers", flush=True)
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        futures = [pool.submit(execute, job) for job in jobs]
+        futures = [pool.submit(execute, job, args.tardiness_reward) for job in jobs]
         for i, future in enumerate(as_completed(futures), 1):
             record = future.result()
             print(f"{i}/{len(jobs)} {record['variant']} {record['instance']} "

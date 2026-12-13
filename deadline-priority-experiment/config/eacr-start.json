@@ -1,0 +1,22 @@
+{
+  "episodes": 20,
+  "threads": 1,
+  "width": 96,
+  "inducing": 16,
+  "learning_rate": 0.001,
+  "gamma": 0.97,
+  "target_tau": 0.01,
+  "batch": 128,
+  "bc_batch": 32,
+  "replay": 50000,
+  "priority_alpha": 0.6,
+  "updates": 2,
+  "update_interval": 1,
+  "horizon": 8,
+  "probe_interval": 4,
+  "probe_pairs": 6,
+  "future_loss": 0.5,
+  "future_consistency": 0.05,
+  "chebyshev": 0.5,
+  "preference_noise": 0.25
+}

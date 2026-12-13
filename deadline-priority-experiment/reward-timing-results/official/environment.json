@@ -1,0 +1,23 @@
+{
+  "training_commit": "469a31561b029923452bf541084c8f59474169fa",
+  "assignment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 32,
+    "workers": 12,
+    "python": "3.12.2",
+    "numpy": "2.0.2",
+    "accelerator": "none",
+    "tardiness_reward": "assignment"
+  },
+  "interval": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 32,
+    "workers": 12,
+    "python": "3.12.2",
+    "numpy": "2.0.2",
+    "accelerator": "none",
+    "tardiness_reward": "interval"
+  }
+}

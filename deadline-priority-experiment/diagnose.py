@@ -88,7 +88,8 @@ def check_traces(out):
         time_scale = max(1.0, float(np.median([task.mi / max_mips for task in workflow.tasks])))
         model_path = out / "models" / "full" / (Path(name).stem + ".npz")
         with np.load(model_path, allow_pickle=False) as saved:
-            forecast_heads = saved["heads"][7:].copy()
+            # The deadline-priority actor appends its urgency feature after these three forecasts.
+            forecast_heads = saved["heads"][7:10].copy()
         weights, max_pairs, total_pairs, count = [], 0, 0, 0
         occupancy_pairs, occupancy_events, forecast_flips = 0, 0, 0
         with gzip.open(trace, "rt", encoding="utf-8") as stream:

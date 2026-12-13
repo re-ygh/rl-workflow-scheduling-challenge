@@ -1,0 +1,7 @@
+seed=7303 imitation correct=1000/1000
+seed=7303 episode=1/20 steps=1000
+seed=7303 episode=5/20 steps=5000
+seed=7303 episode=10/20 steps=10000
+seed=7303 episode=15/20 steps=15000
+seed=7303 episode=20/20 steps=20000
+{"seed": 7303, "makespan_s": 301.5065286580721, "energy_j": 349586.55246531917, "cost_cents": 3438.188439456489, "sla_tardiness_s": 0.0, "training_wall_s": 52.855796799995005, "inference_wall_s": 4.079873499998939, "budget": {"episodes": 20, "real_training_steps": 20000, "gradient_updates": 840, "future_horizon": 4}}

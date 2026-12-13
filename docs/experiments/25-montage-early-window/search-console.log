@@ -1,0 +1,58 @@
+Accepted trial 15: 3440.151482 cents
+Accepted trial 31: 3440.149749 cents
+Accepted trial 37: 3440.141513 cents
+Accepted trial 49: 3440.131273 cents
+Accepted trial 57: 3440.118919 cents
+Accepted trial 73: 3440.114801 cents
+Accepted trial 81: 3440.113821 cents
+Accepted trial 97: 3440.112358 cents
+Accepted trial 105: 3440.110818 cents
+Accepted trial 125: 3440.108759 cents
+Accepted trial 136: 3439.992347 cents
+Accepted trial 149: 3439.974532 cents
+Accepted trial 205: 3439.970414 cents
+Accepted trial 213: 3439.954971 cents
+Accepted trial 219: 3439.944676 cents
+Accepted trial 227: 3439.620387 cents
+Accepted trial 233: 3439.615528 cents
+Accepted trial 253: 3439.615094 cents
+{
+  "seed": 42,
+  "training_episodes": 0,
+  "max_trials": 256,
+  "batch_size": 8,
+  "target_before_s": 200,
+  "evaluated": 256,
+  "realized": 247,
+  "eligible": 26,
+  "accepted": 18,
+  "search_wall_s": 80.22728999999526,
+  "goal_reached": false,
+  "official_replays_passed": 20,
+  "result": {
+    "makespan_s": 301.5508721135349,
+    "energy_j": 349628.1017506043,
+    "cost_cents": 3439.6150943333896,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "baseline": {
+    "makespan_s": 301.10892389397003,
+    "energy_j": 349258.8745609651,
+    "cost_cents": 3440.154570651737,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  },
+  "paper_mean": {
+    "makespan_s": 324.622,
+    "energy_j": 369000,
+    "cost_cents": 3439,
+    "sla_tardiness_s": 214
+  },
+  "input_sha256": {
+    "baseline": "e24430a69fc149e42e6d3083e87cd31757a4d94fe6c85e9c3c691f6f461b2d39",
+    "workflow": "6fee9152bf988a52918cb67f3366eb95b340f559a37aa058fd2ffb2e0ec77bbd",
+    "deadlines": "2b37bf0c8fd78d3f012fd2392e1d698e12ade2b2103b25d26481bb5abc5b7d00",
+    "paper": "07ab52611bc1a5c0fc96ffb722c4aaa4c73dddabddbe1c1e3845b178aab0032c"
+  }
+}

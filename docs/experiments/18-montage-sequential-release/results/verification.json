@@ -1,0 +1,18 @@
+{
+  "official_replay_of_baseline_and_final": true,
+  "batch_selection_and_constraints_verified": true,
+  "matching_accepted_step_replays": 65,
+  "target_checks": {
+    "cost_below_3439": false,
+    "zero_tardiness": true,
+    "makespan_improvement_over_5_percent": true,
+    "energy_improvement_over_5_percent": true
+  },
+  "cheapest_simulated_proposal": {
+    "trial": 756,
+    "cost_cents": 3452.990438056684,
+    "tardiness_s": 0.0,
+    "eligible": true
+  },
+  "below_cost_target_in_search": 0
+}

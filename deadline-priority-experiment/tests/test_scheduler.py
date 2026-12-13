@@ -1,7 +1,9 @@
 """Regression tests for the forecast, learning rule, and end-to-end scheduling."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from run import Actor, EventDrivenEnv, Features, Workflow, develop, episode, np, replay_schedule, softmax
 
@@ -62,6 +64,39 @@ class SchedulerTests(unittest.TestCase):
                 lower = np.log(softmax(actor.score(features, context)[0])[chosen])
                 parameter[index] = value
                 self.assertAlmostEqual((upper - lower) / (2 * h), gradient[index], places=7)
+
+    def test_interval_reward_charges_blocked_tasks_and_final_interval(self):
+        with tempfile.TemporaryDirectory() as workspace:
+            directory = Path(workspace)
+            instance = directory / "two_tasks.json"
+            instance.write_text(json.dumps({
+                "scenario": "test",
+                "tasks": [{"task_id": "A", "mi": 3}, {"task_id": "B", "mi": 4}],
+                "edges": [{"src": "A", "dst": "B", "data_kb": 0}],
+                "vms": [{"vm_id": "vm", "layer": "local", "mips": 1,
+                         "p_active_w": 2, "p_idle_w": 1, "price_cent_per_s": 1}],
+                "net_profile": {"bw_mbps": {"local->local": 1}},
+            }), encoding="utf-8")
+            deadlines = directory / "two_tasks.csv"
+            deadlines.write_text("task_id,deadline_s\nA,2\nB,1\n", encoding="utf-8")
+            workflow = Workflow(instance, deadlines)
+            env, features = EventDrivenEnv(workflow), Features(workflow)
+            results = []
+            for mode in ("assignment", "interval"):
+                actor = Actor(42, "full")
+                with patch.object(actor, "learn") as learn:
+                    metrics, _ = episode(env, features, actor, training=True, tardiness_reward=mode)
+                results.append((metrics, env.decisions, np.array(learn.call_args.args[0])))
+
+            baseline, interval = results
+            self.assertEqual(baseline[:2], interval[:2])
+            schedule = directory / "schedule.csv"
+            env.write_schedule(schedule)
+            self.assertEqual(replay_schedule(instance, deadlines, schedule)["sla_tardiness_s"], 7)
+            # [0, 3] charges A for 1 s and blocked B for 2 s. [3, 7] charges B for 4 s.
+            # For the same schedule the assignment-based charges are [1, 6].
+            np.testing.assert_allclose((interval[2] - baseline[2]) * (-4 * features.scales[3]), [2, -2])
+            self.assertEqual(features.interval_tardiness(3, 3), 0)
 
     def test_learn_then_replay_deterministically(self):
         with tempfile.TemporaryDirectory() as workspace:

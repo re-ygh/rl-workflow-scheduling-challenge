@@ -1,0 +1,32 @@
+{
+ "instance": "CyberShake_1000",
+ "seed": 4042,
+ "makespan_s": 554.1573432768267,
+ "energy_j": 657742.0634627027,
+ "cost_cents": 6912.246124935855,
+ "sla_tardiness_s": 48.536349471660316,
+ "assignments": 1000,
+ "weights": [
+  0.4992225252078361,
+  0.009825079731102804,
+  0.07013212913074857,
+  0.00882688772260963,
+  0.23622595091970156,
+  0.028579775454004322,
+  0.0005036010481056366,
+  0.09722283459037068,
+  0.4540191622527606,
+  0.007868792373247117,
+  0.0031685194149075765
+ ],
+ "training_episodes": 20,
+ "training_steps": 20000,
+ "training_scored_pairs": 4646950,
+ "evaluated_pairs": 231960,
+ "selected_episode": 18,
+ "training_s": 36.10056276599971,
+ "inference_s": 2.6450834080001187,
+ "gradient_updates": 0,
+ "forks": 0,
+ "reference_minimum_eft_runs": 1
+}

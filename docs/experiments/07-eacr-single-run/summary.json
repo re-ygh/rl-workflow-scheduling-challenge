@@ -1,0 +1,70 @@
+{
+  "comparison": [
+    {
+      "metric": "makespan_s",
+      "ours": 143972.8788563284,
+      "paper_mean": 131300,
+      "improvement_pct": -9.65184985249688,
+      "greater_than_5pct": false,
+      "minimum_eft": 143972.8788563284,
+      "optimistic_lower_bound": 139227.56925995884
+    },
+    {
+      "metric": "energy_j",
+      "ours": 112026774.30003487,
+      "paper_mean": 136300000,
+      "improvement_pct": 17.808676228881243,
+      "greater_than_5pct": true,
+      "minimum_eft": 112026774.30003487,
+      "optimistic_lower_bound": 95159254.92949635
+    },
+    {
+      "metric": "cost_cents",
+      "ours": 1719368.4626596917,
+      "paper_mean": 1447000,
+      "improvement_pct": -18.822975995832184,
+      "greater_than_5pct": false,
+      "minimum_eft": 1719368.4626596917,
+      "optimistic_lower_bound": 765612.6887987897
+    },
+    {
+      "metric": "sla_tardiness_s",
+      "ours": 0.0,
+      "paper_mean": 228000,
+      "improvement_pct": 100.0,
+      "greater_than_5pct": true,
+      "minimum_eft": 0.0,
+      "optimistic_lower_bound": 0.0
+    }
+  ],
+  "training_wall_s": 61.321183799998835,
+  "inference_wall_s": 1.2729177000001073,
+  "process": {
+    "exit_code": 0,
+    "process_wall_s": 65.1015035,
+    "started_at": "2026-12-07T09:17:18.1537206+03:30",
+    "finished_at": "2026-12-07T09:18:23.2623525+03:30"
+  },
+  "budget": {
+    "reference_steps": 500,
+    "bc_steps": 500,
+    "bc_episodes": 1,
+    "gradient_updates": 1047,
+    "imitation_readout_updates": 96,
+    "fork_calls": 1847,
+    "fork_steps": 9186,
+    "direct_forecast_updates": 499,
+    "real_training_steps": 10000,
+    "preference_updates": 120,
+    "episodes": 20,
+    "inference_steps": 500
+  },
+  "episodes_logged": 20,
+  "independent_replay_passed": true,
+  "full_set_audit_decisions": 500,
+  "checkpoint_reload_byte_identical": true,
+  "minimum_eft_metrics_equal": true,
+  "minimum_eft_schedule_byte_identical": true,
+  "lower_bound_note": "Optimistic input-specific floors ignore transfer and congestion. They are necessary limits, not achieved multi-objective schedules.",
+  "paper_scope": "Table 9 S1 mean over ten distinct DAGs, compared descriptively with repeat1 only."
+}

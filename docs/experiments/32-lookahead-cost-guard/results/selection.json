@@ -1,0 +1,25 @@
+{
+  "development": [
+    {
+      "arm": "lookahead_0.05",
+      "slack_fraction": 0.05,
+      "median_cost_gain_pct": 0.015402798516120399,
+      "planning_value_observed": true,
+      "qualifies": true
+    },
+    {
+      "arm": "lookahead_0.10",
+      "slack_fraction": 0.1,
+      "median_cost_gain_pct": 0.026815659329256756,
+      "planning_value_observed": true,
+      "qualifies": true
+    }
+  ],
+  "frozen": {
+    "arm": "lookahead_0.10",
+    "slack_fraction": 0.1,
+    "median_cost_gain_pct": 0.026815659329256756,
+    "planning_value_observed": true,
+    "qualifies": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source": "experiment 19 cheapest proposal",
+  "first_different_decision": 997,
+  "task": "ID00996",
+  "vm": "VM_F1",
+  "decision_s": 280.8543420887115,
+  "optimistic_final_makespan_s": 307.44522043153603,
+  "energy_lower_bound_j": 353986.2794472149,
+  "energy_cap_j": 350550.0,
+  "excluded_before_simulation": true,
+  "official_replay": {
+    "makespan_s": 308.3640886608,
+    "energy_j": 355264.48169038614,
+    "cost_cents": 3432.270770939202,
+    "sla_tardiness_s": 0.0,
+    "assignments": 1000
+  }
+}

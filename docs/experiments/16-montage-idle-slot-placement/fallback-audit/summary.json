@@ -1,0 +1,8 @@
+{
+  "decisions_audited": 215,
+  "exactly_one_available_machine": 215,
+  "with_cheaper_available_machine": 0,
+  "with_cheaper_vm_within_own_deadline": 0,
+  "changed_decisions": 0,
+  "solve32_generated_schedule_byte_identical_and_replay_passed": true
+}

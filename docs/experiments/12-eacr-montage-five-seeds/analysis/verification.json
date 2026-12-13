@@ -1,0 +1,13 @@
+{
+  "seed42_checkpoint_reloads_byte_identically_on_worktree": true,
+  "all_five_eacr_schedule_hashes_equal": true,
+  "all_five_checked_training_logs_have_20_episodes": true,
+  "eacr_short_head_tensor_sha256_by_seed": {
+    "42": "cbea255c98e46b699f72a49aa50f4c471465371f01d109cc1313deda3164f790",
+    "1042": "caaf4beae448d6fa291ff7c133620a2f7a67583bd7b3174171dd3e2d863dc189",
+    "2042": "adbd0c11d1bff3807a95b42c4d6e944d18d26aa9db5e1d719b3f526a849200a3",
+    "3042": "798315335937145c32f6e79b8c860f42c01e873b773b99e8a53ff06af7890bfd",
+    "4042": "c54ba103d75c8404bd2771208c6f40564a893c17bf9562b507f1d41747c6ec26"
+  },
+  "all_five_short_head_tensors_distinct": true
+}

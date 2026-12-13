@@ -1,0 +1,18 @@
+{
+  "scope": "Relaxation fixes the number of tasks per cloud VM and all other task assignments. It ignores timing, precedence, transfers, and energy. Assign the largest MI values to the cheaper cloud VM.",
+  "experiment13_schedule_sha256": "655aa3412c8c524147fd984c7618c01ecc9051edf5df0cde28db15861fe17bd4",
+  "task_counts": {
+    "VM_C1": 271,
+    "VM_C2": 256
+  },
+  "rate_cents_per_mi": {
+    "VM_C1": 0.0003974328061700258,
+    "VM_C2": 0.0002944836292828284
+  },
+  "experiment13_cost_cents": 3458.8728613764306,
+  "paper_mean_cost_cents": 3439,
+  "optimistic_cost_lower_bound_cents": 3434.4296383081028,
+  "optimistic_max_possible_saving_cents": 24.443223068327825,
+  "fraction_of_optimistic_max_required_to_beat_paper": 0.8130213155964995,
+  "minimum_number_of_swaps_even_without_timing_constraints": 31
+}

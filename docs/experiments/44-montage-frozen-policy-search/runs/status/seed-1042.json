@@ -1,0 +1,10 @@
+{
+  "seed": 1042,
+  "started_at": "2026-12-07T17:44:46.250991+03:30",
+  "result": "completed",
+  "process_exit_code": 0,
+  "directory": "seed-1042",
+  "console": "console/seed-1042.log",
+  "finished_at": "2026-12-07T17:45:10.630397+03:30",
+  "process_wall_s": 24.379338500002632
+}

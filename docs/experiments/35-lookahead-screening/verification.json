@@ -1,0 +1,32 @@
+{
+  "independent_official_replays": 30,
+  "matching_input_hash_pairs": 30,
+  "paired_workflows_per_arm": 6,
+  "screen_schedules_byte_identical_to_exact": {
+    "screen_8": 6,
+    "screen_24": 6,
+    "screen_64": 6
+  },
+  "all_four_physical_metrics_identical_to_exact": {
+    "screen_8": 6,
+    "screen_24": 6,
+    "screen_64": 6
+  },
+  "independently_recomputed_shadow_proposals": {
+    "8": 33,
+    "24": 33,
+    "64": 33
+  },
+  "independently_recomputed_screened_hypothetical_steps": {
+    "screen_8": 6062,
+    "screen_24": 4482,
+    "screen_64": 5696
+  },
+  "full_inference_wall_s_by_arm": {
+    "minimum_eft": 0.1891242000128841,
+    "exact": 1.350114400003804,
+    "screen_8": 0.8499980999768013,
+    "screen_24": 0.6434098000027006,
+    "screen_64": 0.8202488999959314
+  }
+}
