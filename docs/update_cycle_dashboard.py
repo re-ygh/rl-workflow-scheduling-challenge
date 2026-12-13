@@ -83,6 +83,13 @@ def render(path, meta, latest):
     confidence = "بازهٔ ۹۵٪ برای هزینه در دسترس نیست."
     if cost["low"] is not None:
         confidence = (f'بازهٔ ۹۵٪ کاهش هزینه از {number(cost["low"])} تا {number(cost["high"])} درصد است.')
+    if idx == 59:
+        effect = load(path.parent / "strata.json")["vs_full"][primary]["cost_cents"]
+        confidence = (f'بازهٔ طبقه‌بندی‌شدهٔ ۹۵٪ از {number(effect["low"])} تا {number(effect["high"])} درصد است. '
+                      'پس از اصلاح هولم، کاهش زمان، انرژی و هزینه معنادار بود. برای دیرکرد شواهد کافی نبود.')
+        links += f'<a href="{base}/results/strata.json">آزمون آماری</a>'
+    if (path.parent / "terminal_audit.json").exists():
+        links += f'<a href="{base}/results/terminal_audit.json">صحت پیش‌بینی‌ها</a>'
     omitted = [f'{METRICS[m]} در {fa(focus[m]["zero_baselines"])} گراف' for m in METRICS
                if focus[m]["zero_baselines"]]
     note = " درصدهای با مبنای صفر حذف شدند. " + "، ".join(omitted) if omitted else ""
