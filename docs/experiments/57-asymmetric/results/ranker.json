@@ -1,0 +1,101 @@
+{
+  "beta": [
+    -1.2062188981532773,
+    -0.062250383585321346,
+    -0.03970715807541763,
+    -0.0704492028348669,
+    -0.14731285206344677,
+    -0.061338059295044524,
+    -0.03271372217619862,
+    -0.07168015308455983,
+    -0.15816991078462508,
+    -0.04558611573244335,
+    0.3208522549858151,
+    0.7992319320654357,
+    -0.21197388925705068,
+    -0.047022616279235416,
+    1.952061157664905,
+    2.0149223055224463,
+    -0.21197388925705948,
+    -0.44023300651815017,
+    -0.4347450958587118,
+    -0.38634883058648545,
+    -0.44236435225915594,
+    -0.4640136637615366,
+    -0.45624428903037406,
+    -0.4065887596563163,
+    -0.4635179553708352,
+    -0.7516976005009832,
+    -1.3568085372203291,
+    -1.4949813962475107,
+    -0.6920073318366251,
+    -0.751761119878382,
+    -1.9408726753275407,
+    -2.0033460700324532,
+    -0.7090555094804855
+  ],
+  "alpha": 0.3,
+  "tuning": [
+    {
+      "alpha": 0.0,
+      "good": 0,
+      "bad": 0,
+      "objective": 0
+    },
+    {
+      "alpha": 0.1,
+      "good": 21,
+      "bad": 2,
+      "objective": 15
+    },
+    {
+      "alpha": 0.3,
+      "good": 26,
+      "bad": 3,
+      "objective": 17
+    },
+    {
+      "alpha": 1.0,
+      "good": 26,
+      "bad": 4,
+      "objective": 14
+    },
+    {
+      "alpha": 3.0,
+      "good": 27,
+      "bad": 5,
+      "objective": 12
+    },
+    {
+      "alpha": 10.0,
+      "good": 27,
+      "bad": 5,
+      "objective": 12
+    }
+  ],
+  "train_n": 467,
+  "train_positive": 31,
+  "sources": {
+    "docs/experiments/54-tail/results/paths/54001-safe.jsonl.gz": "5abb747ceac64560789b34ccea80c658b841d7614dbda65e495b932af1a2d4d7",
+    "docs/experiments/54-tail/results/paths/54002-safe.jsonl.gz": "80ee3bc3e2a7c4334e833ba50b6f9df8c8fbd37bf3a3f02ee8959089c0ef86d7",
+    "docs/experiments/54-tail/results/paths/54003-safe.jsonl.gz": "476491b4fce70451e207eadb19f7641d30d7123531a6df2d4e50e9c8f61693aa",
+    "docs/experiments/54-tail/results/paths/54004-safe.jsonl.gz": "763a99e8bbd742e83e87e3b7775f2abd1fbfd9b5c0db2f2e246dd57fac8e664c",
+    "docs/experiments/54-tail/results/paths/54005-safe.jsonl.gz": "1df82dabed61ec679e33679594406d55dd5853b57a0c417c5b24c33a04648921",
+    "docs/experiments/54-tail/results/paths/54006-safe.jsonl.gz": "0d063aaedb301d6fcbb612b9e8e1f5e1249747805da1649ac1b8e756f4f494b8",
+    "docs/experiments/54-tail/results/paths/54007-safe.jsonl.gz": "bb450ef4a5dfc65120ce9f8704592e02caf672f5f5741fab33c311452067594d",
+    "docs/experiments/54-tail/results/paths/54008-safe.jsonl.gz": "084e751ab309d75e18109b5c3622262099acc12b04f1cb2c723faa784d9e2c99",
+    "docs/experiments/54-tail/results/paths/54009-safe.jsonl.gz": "892b2aa91c5e023528f2241d7b5e357d5e3d839095a33d67a78158e8e3d5a3a7",
+    "docs/experiments/55-soft-tail/results/paths/55001-safe.jsonl.gz": "f03daccb0c6a3cc479a0f1a65b2510527304fe1792543d46f626e646bd654f45",
+    "docs/experiments/55-soft-tail/results/paths/55002-safe.jsonl.gz": "6389da985a2bb4d9ceec0bf37fe03f80ff2c62d246fcd80b7e01242c54488243",
+    "docs/experiments/55-soft-tail/results/paths/55003-safe.jsonl.gz": "56958881351b424a601d431faf233d8017d28f4b46b44bbf85bd3e7c0da56307",
+    "docs/experiments/55-soft-tail/results/paths/55004-safe.jsonl.gz": "f340d29a7b9014bcb29785b6bebd2869bb51a2a7f64bf2d5ac9abdb483690820",
+    "docs/experiments/55-soft-tail/results/paths/55005-safe.jsonl.gz": "4b1852b6fe1e8a3cd7b0bebfbb63ec531c3d2522b3b1a15b3209384c4ebbdc81",
+    "docs/experiments/55-soft-tail/results/paths/55006-safe.jsonl.gz": "39058f3dca3e79e3764f0e373e8b9f35dd756d1931dfb27cbba133690c6535ca",
+    "docs/experiments/55-soft-tail/results/paths/55007-safe.jsonl.gz": "bb4581821a5e555ed3564e8d9c733193cd241531969ec758cff3015107457e9e",
+    "docs/experiments/55-soft-tail/results/paths/55008-safe.jsonl.gz": "d11915ede3cea0a397e0c5864c6682936f04728cecc12f7430a7eea33b5e6a6c",
+    "docs/experiments/55-soft-tail/results/paths/55009-safe.jsonl.gz": "0cdab18940f03ea3fc31118fe510833e6168d50ef433904cf365d818dc4d30a9"
+  },
+  "previous": "ffaf8d4414eb2f45ae9ec2041cb4d4d47e05455a624448229d4b3c6be45d763a",
+  "updates": 1200,
+  "wall_s": 0.2708293999894522
+}

@@ -3,10 +3,28 @@ import json
 import numpy as np
 
 from .learn56 import fit, features, probability
+from .asym57 import separate, fit as fit_asymmetric
 from .policy import ROOT
 
 
 class TestRanker(unittest.TestCase):
+    def test_split_preserves_sign_and_zero(self):
+        outcomes = np.array([[1., 1., 1., 0.], [1.000001, .999999, 1., 0.]])
+        x = separate(features(outcomes, 0))
+        np.testing.assert_array_equal(x[0, 1:], np.zeros(32))
+        self.assertTrue((x >= 0.).all() and (x <= 1.).all())
+        self.assertGreater(x[1, 29], .7)
+        self.assertGreater(x[1, 14], .7)
+        self.assertEqual(x[1, 13], 0.)
+
+    def test_frozen_asymmetric(self):
+        model = fit_asymmetric()
+        stored = json.loads((ROOT / "docs/experiments/57-asymmetric/results/ranker.json").read_text())
+        np.testing.assert_allclose(model["beta"], stored["beta"], atol=1e-12)
+        self.assertEqual(model["tuning"], stored["tuning"])
+        self.assertEqual(model["tuning"][0]["alpha"], 0.)
+        self.assertEqual(model["tuning"][0]["objective"], 0)
+
     def test_refit_has_no_evaluation_input(self):
         model = fit()
         for source in model["sources"]:

@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "instance": "dev_200_57006",
+    "seed": 57006,
+    "arm": "full",
+    "data": "cf5f76c6a12e96e72339204032d6b29b3a14f3d514d256c2ad4fc5b72981afe0",
+    "due": "50e14b474b602120df4b2b5a269e1e14741c43754c421eb36847fec80b2f341b",
+    "policy": "7b71982a8a753788b03e6ee4b0d1b1930861df3e588fea36d57ddd692d32cf99",
+    "episodes": 20
+  },
+  "makespan_s": 353.9873533552529,
+  "energy_j": 337192.4301447047,
+  "cost_cents": 2289.2415415000983,
+  "sla_tardiness_s": 1077.9326799097882,
+  "assignments": 200,
+  "training_s": 2.00553100000252,
+  "inference_with_logging_s": 0.128234000003431,
+  "score_ms_mean": 0.2758580003865063,
+  "score_ms_p95": 0.40353000149480067,
+  "reference_steps": 200,
+  "training_steps": 4000,
+  "updates": 19,
+  "trained_episodes": 20,
+  "training_pairs": 18609,
+  "eval_pairs": 1042,
+  "eval_forks": 9,
+  "eval_fork_steps": 9,
+  "model_bytes": 705,
+  "hashes": {
+    "csvschedules": "d7cdebc2c15ac93df0320bf4d334b1302a41221a5a68e6b1ff7bb0897bea8894",
+    "gztraces": "03159a3fe06e178151ca1024a1e1f28e7969d8d767544b3b74af2e8a410dfe9d",
+    "jsonmodels": "1b3af7bb68dde48bef85903cd473fd7ddb3497c959465b1b10a61822382fa228",
+    "jsontraining": "bb373af91311e86133b9793bb22bd2c7a3d22658de657ec84102ac809cc1378b"
+  }
+}
