@@ -1,0 +1,939 @@
+{
+  "checks": {
+    "unique_forks": 2631,
+    "simulated_steps": 45703,
+    "cache_hits": 409,
+    "candidates": 4518,
+    "wall_s": 9.622535100003006,
+    "workers": 4
+  },
+  "arms": {
+    "full": {
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    "flag17": {
+      "states": 153,
+      "candidates": 653,
+      "forecast_steps": 6640,
+      "opportunities": 20,
+      "taken": 20,
+      "chosen_different": 76,
+      "mae": {
+        "makespan_s": 28.94017587070899,
+        "energy_j": 21871.78867533871,
+        "cost_cents": 95.57824284259446,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    "learned17": {
+      "states": 153,
+      "candidates": 653,
+      "forecast_steps": 6640,
+      "opportunities": 20,
+      "taken": 20,
+      "chosen_different": 76,
+      "mae": {
+        "makespan_s": 28.94017587070899,
+        "energy_j": 21871.78867533871,
+        "cost_cents": 95.57824284259446,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    "flag33": {
+      "states": 297,
+      "candidates": 1602,
+      "forecast_steps": 31389,
+      "opportunities": 28,
+      "taken": 28,
+      "chosen_different": 206,
+      "mae": {
+        "makespan_s": 49.06467737696479,
+        "energy_j": 43059.84777810897,
+        "cost_cents": 100.18382614149284,
+        "sla_tardiness_s": 3.464828544615168
+      }
+    },
+    "learned33": {
+      "states": 297,
+      "candidates": 1610,
+      "forecast_steps": 31501,
+      "opportunities": 23,
+      "taken": 22,
+      "chosen_different": 177,
+      "mae": {
+        "makespan_s": 26.887366702073596,
+        "energy_j": 22529.493558198395,
+        "cost_cents": 127.48195141075001,
+        "sla_tardiness_s": 3.464828544615168
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 61001,
+      "arm": "full",
+      "model": "full/models/dev_200_61001__seed61001.json",
+      "model_sha256": "2e581c5eff14be878e4f1924468d10aa13edb25b30728414034a82b0f729dd7c",
+      "wall_s": 0.06997070000215899,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61001,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61001__seed61001.json",
+      "model_sha256": "2e581c5eff14be878e4f1924468d10aa13edb25b30728414034a82b0f729dd7c",
+      "wall_s": 0.45744749999721535,
+      "states": 17,
+      "candidates": 71,
+      "forecast_steps": 735,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 161.181139795684,
+        "energy_j": 105665.62451080277,
+        "cost_cents": 173.9474543958067,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61001,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61001__seed61001.json",
+      "model_sha256": "2e581c5eff14be878e4f1924468d10aa13edb25b30728414034a82b0f729dd7c",
+      "wall_s": 0.07354389999818522,
+      "states": 17,
+      "candidates": 71,
+      "forecast_steps": 735,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 161.181139795684,
+        "energy_j": 105665.62451080277,
+        "cost_cents": 173.9474543958067,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61001,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61001__seed61001.json",
+      "model_sha256": "2e581c5eff14be878e4f1924468d10aa13edb25b30728414034a82b0f729dd7c",
+      "wall_s": 1.6453159999946365,
+      "states": 33,
+      "candidates": 149,
+      "forecast_steps": 2708,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 28,
+      "mae": {
+        "makespan_s": 136.2242056286504,
+        "energy_j": 94250.98793935911,
+        "cost_cents": 639.2426819762526,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61001,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61001__seed61001.json",
+      "model_sha256": "2e581c5eff14be878e4f1924468d10aa13edb25b30728414034a82b0f729dd7c",
+      "wall_s": 0.10184609999123495,
+      "states": 33,
+      "candidates": 149,
+      "forecast_steps": 2708,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 28,
+      "mae": {
+        "makespan_s": 136.2242056286504,
+        "energy_j": 94250.98793935911,
+        "cost_cents": 639.2426819762526,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61002,
+      "arm": "full",
+      "model": "full/models/dev_200_61002__seed61002.json",
+      "model_sha256": "53829eb199e765dd4f9fe7dbc7a38344537e41e7f74de16b1022f51460b197ef",
+      "wall_s": 0.07472129999950994,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61002,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61002__seed61002.json",
+      "model_sha256": "53829eb199e765dd4f9fe7dbc7a38344537e41e7f74de16b1022f51460b197ef",
+      "wall_s": 0.4190884999989066,
+      "states": 17,
+      "candidates": 74,
+      "forecast_steps": 645,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 12,
+      "mae": {
+        "makespan_s": 99.09578953979636,
+        "energy_j": 82738.18688028262,
+        "cost_cents": 262.3569762328544,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61002,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61002__seed61002.json",
+      "model_sha256": "53829eb199e765dd4f9fe7dbc7a38344537e41e7f74de16b1022f51460b197ef",
+      "wall_s": 0.0683569999964675,
+      "states": 17,
+      "candidates": 74,
+      "forecast_steps": 645,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 12,
+      "mae": {
+        "makespan_s": 99.09578953979636,
+        "energy_j": 82738.18688028262,
+        "cost_cents": 262.3569762328544,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61002,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61002__seed61002.json",
+      "model_sha256": "53829eb199e765dd4f9fe7dbc7a38344537e41e7f74de16b1022f51460b197ef",
+      "wall_s": 0.9089179000002332,
+      "states": 33,
+      "candidates": 102,
+      "forecast_steps": 1561,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 30,
+      "mae": {
+        "makespan_s": 3.5314906015903973,
+        "energy_j": 14753.307433582166,
+        "cost_cents": 145.28089726710635,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61002,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61002__seed61002.json",
+      "model_sha256": "53829eb199e765dd4f9fe7dbc7a38344537e41e7f74de16b1022f51460b197ef",
+      "wall_s": 0.07850549998693168,
+      "states": 33,
+      "candidates": 102,
+      "forecast_steps": 1561,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 30,
+      "mae": {
+        "makespan_s": 3.5314906015903973,
+        "energy_j": 14753.307433582166,
+        "cost_cents": 145.28089726710635,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61003,
+      "arm": "full",
+      "model": "full/models/dev_200_61003__seed61003.json",
+      "model_sha256": "d4c454a451c8adc6556284ea4140c4c89077324fb58987335fe86dd854e82bf0",
+      "wall_s": 0.09128469999996014,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61003,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61003__seed61003.json",
+      "model_sha256": "d4c454a451c8adc6556284ea4140c4c89077324fb58987335fe86dd854e82bf0",
+      "wall_s": 0.5363668000063626,
+      "states": 17,
+      "candidates": 78,
+      "forecast_steps": 811,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 9,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 7763.86460373726,
+        "cost_cents": 413.7198543116135,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61003,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61003__seed61003.json",
+      "model_sha256": "d4c454a451c8adc6556284ea4140c4c89077324fb58987335fe86dd854e82bf0",
+      "wall_s": 0.08001859999785665,
+      "states": 17,
+      "candidates": 78,
+      "forecast_steps": 811,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 9,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 7763.86460373726,
+        "cost_cents": 413.7198543116135,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61003,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61003__seed61003.json",
+      "model_sha256": "d4c454a451c8adc6556284ea4140c4c89077324fb58987335fe86dd854e82bf0",
+      "wall_s": 3.057235900007072,
+      "states": 33,
+      "candidates": 254,
+      "forecast_steps": 5256,
+      "opportunities": 4,
+      "taken": 4,
+      "chosen_different": 25,
+      "mae": {
+        "makespan_s": 301.59369767922465,
+        "energy_j": 277719.07892556174,
+        "cost_cents": 110.3931490240555,
+        "sla_tardiness_s": 31.183456901536513
+      }
+    },
+    {
+      "seed": 61003,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61003__seed61003.json",
+      "model_sha256": "d4c454a451c8adc6556284ea4140c4c89077324fb58987335fe86dd854e82bf0",
+      "wall_s": 1.5827229999995325,
+      "states": 33,
+      "candidates": 238,
+      "forecast_steps": 4942,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 18,
+      "mae": {
+        "makespan_s": 102.07129794395631,
+        "energy_j": 92992.2453152526,
+        "cost_cents": 354.92916438927887,
+        "sla_tardiness_s": 31.183456901536513
+      }
+    },
+    {
+      "seed": 61004,
+      "arm": "full",
+      "model": "full/models/dev_200_61004__seed61004.json",
+      "model_sha256": "1853ea795de3ac759b0fb8819f43b0308e3351941b8336ed00355d44f2828320",
+      "wall_s": 0.10405399999581277,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61004,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61004__seed61004.json",
+      "model_sha256": "1853ea795de3ac759b0fb8819f43b0308e3351941b8336ed00355d44f2828320",
+      "wall_s": 0.4482884000026388,
+      "states": 17,
+      "candidates": 59,
+      "forecast_steps": 610,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 9.561863278504461,
+        "cost_cents": 0.09250465812302162,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61004,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61004__seed61004.json",
+      "model_sha256": "1853ea795de3ac759b0fb8819f43b0308e3351941b8336ed00355d44f2828320",
+      "wall_s": 0.0981142000091495,
+      "states": 17,
+      "candidates": 59,
+      "forecast_steps": 610,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 9.561863278504461,
+        "cost_cents": 0.09250465812302162,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61004,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61004__seed61004.json",
+      "model_sha256": "1853ea795de3ac759b0fb8819f43b0308e3351941b8336ed00355d44f2828320",
+      "wall_s": 1.776688900004956,
+      "states": 33,
+      "candidates": 174,
+      "forecast_steps": 3513,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 31,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 10.180003934892628,
+        "cost_cents": 0.09848475723400484,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61004,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61004__seed61004.json",
+      "model_sha256": "1853ea795de3ac759b0fb8819f43b0308e3351941b8336ed00355d44f2828320",
+      "wall_s": 0.12561960000311956,
+      "states": 33,
+      "candidates": 174,
+      "forecast_steps": 3513,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 31,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 10.180003934892628,
+        "cost_cents": 0.09848475723400484,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61005,
+      "arm": "full",
+      "model": "full/models/dev_200_61005__seed61005.json",
+      "model_sha256": "eac6bac634b3996e4f4086c51b91396d52343b33b86c704d5593c6648454dca2",
+      "wall_s": 0.10117370000807568,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61005,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61005__seed61005.json",
+      "model_sha256": "eac6bac634b3996e4f4086c51b91396d52343b33b86c704d5593c6648454dca2",
+      "wall_s": 0.3884452000056626,
+      "states": 17,
+      "candidates": 67,
+      "forecast_steps": 518,
+      "opportunities": 5,
+      "taken": 5,
+      "chosen_different": 16,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 547.0485536380644,
+        "cost_cents": 9.953871048298371,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61005,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61005__seed61005.json",
+      "model_sha256": "eac6bac634b3996e4f4086c51b91396d52343b33b86c704d5593c6648454dca2",
+      "wall_s": 0.09707150000031106,
+      "states": 17,
+      "candidates": 67,
+      "forecast_steps": 518,
+      "opportunities": 5,
+      "taken": 5,
+      "chosen_different": 16,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 547.0485536380644,
+        "cost_cents": 9.953871048298371,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61005,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61005__seed61005.json",
+      "model_sha256": "eac6bac634b3996e4f4086c51b91396d52343b33b86c704d5593c6648454dca2",
+      "wall_s": 1.1346200999978464,
+      "states": 33,
+      "candidates": 116,
+      "forecast_steps": 1796,
+      "opportunities": 7,
+      "taken": 7,
+      "chosen_different": 32,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 617.8881325644606,
+        "cost_cents": 5.899569769559851,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61005,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61005__seed61005.json",
+      "model_sha256": "eac6bac634b3996e4f4086c51b91396d52343b33b86c704d5593c6648454dca2",
+      "wall_s": 0.2887287000048673,
+      "states": 33,
+      "candidates": 114,
+      "forecast_steps": 1773,
+      "opportunities": 6,
+      "taken": 5,
+      "chosen_different": 32,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 623.2024805942748,
+        "cost_cents": 7.117168846490145,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61006,
+      "arm": "full",
+      "model": "full/models/dev_200_61006__seed61006.json",
+      "model_sha256": "eb87045b5a0e48453f9c424ecd7812aeb6cec34a41c56a8912fcd9834b321ed1",
+      "wall_s": 0.12194270000327379,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61006,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61006__seed61006.json",
+      "model_sha256": "eb87045b5a0e48453f9c424ecd7812aeb6cec34a41c56a8912fcd9834b321ed1",
+      "wall_s": 0.48078979999991134,
+      "states": 17,
+      "candidates": 66,
+      "forecast_steps": 658,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61006,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61006__seed61006.json",
+      "model_sha256": "eb87045b5a0e48453f9c424ecd7812aeb6cec34a41c56a8912fcd9834b321ed1",
+      "wall_s": 0.09719960000074934,
+      "states": 17,
+      "candidates": 66,
+      "forecast_steps": 658,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61006,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61006__seed61006.json",
+      "model_sha256": "eb87045b5a0e48453f9c424ecd7812aeb6cec34a41c56a8912fcd9834b321ed1",
+      "wall_s": 1.2504798000009032,
+      "states": 33,
+      "candidates": 167,
+      "forecast_steps": 3254,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61006,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61006__seed61006.json",
+      "model_sha256": "eb87045b5a0e48453f9c424ecd7812aeb6cec34a41c56a8912fcd9834b321ed1",
+      "wall_s": 0.09145800000987947,
+      "states": 33,
+      "candidates": 167,
+      "forecast_steps": 3254,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61007,
+      "arm": "full",
+      "model": "full/models/dev_200_61007__seed61007.json",
+      "model_sha256": "f7a2797c521980d8fdc9790d7d3ec9d2caf521117943f61d393595d15098f7a9",
+      "wall_s": 0.12369049999688286,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61007,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61007__seed61007.json",
+      "model_sha256": "f7a2797c521980d8fdc9790d7d3ec9d2caf521117943f61d393595d15098f7a9",
+      "wall_s": 0.6514543000084814,
+      "states": 17,
+      "candidates": 88,
+      "forecast_steps": 995,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 7,
+      "mae": {
+        "makespan_s": 0.16767174016296216,
+        "energy_j": 108.08133569826083,
+        "cost_cents": 0.10749974525588989,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61007,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61007__seed61007.json",
+      "model_sha256": "f7a2797c521980d8fdc9790d7d3ec9d2caf521117943f61d393595d15098f7a9",
+      "wall_s": 0.08635859999048989,
+      "states": 17,
+      "candidates": 88,
+      "forecast_steps": 995,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 7,
+      "mae": {
+        "makespan_s": 0.16767174016296216,
+        "energy_j": 108.08133569826083,
+        "cost_cents": 0.10749974525588989,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61007,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61007__seed61007.json",
+      "model_sha256": "f7a2797c521980d8fdc9790d7d3ec9d2caf521117943f61d393595d15098f7a9",
+      "wall_s": 2.663355500000762,
+      "states": 33,
+      "candidates": 245,
+      "forecast_steps": 5230,
+      "opportunities": 5,
+      "taken": 5,
+      "chosen_different": 28,
+      "mae": {
+        "makespan_s": 0.09758862893480716,
+        "energy_j": 66.82579693734178,
+        "cost_cents": 0.08393654792763011,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61007,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61007__seed61007.json",
+      "model_sha256": "f7a2797c521980d8fdc9790d7d3ec9d2caf521117943f61d393595d15098f7a9",
+      "wall_s": 2.924016799996025,
+      "states": 33,
+      "candidates": 271,
+      "forecast_steps": 5679,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 6,
+      "mae": {
+        "makespan_s": 0.02419229018242287,
+        "energy_j": 15.157080021493709,
+        "cost_cents": 0.013449529088409856,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61008,
+      "arm": "full",
+      "model": "full/models/dev_200_61008__seed61008.json",
+      "model_sha256": "0f7674ffef1fac171e2acdc4ec94fbec0d861ab6e9d9f66db7e75aaa068d077a",
+      "wall_s": 0.08688240000628866,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61008,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61008__seed61008.json",
+      "model_sha256": "0f7674ffef1fac171e2acdc4ec94fbec0d861ab6e9d9f66db7e75aaa068d077a",
+      "wall_s": 0.4416051000007428,
+      "states": 17,
+      "candidates": 76,
+      "forecast_steps": 817,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 2,
+      "mae": {
+        "makespan_s": 0.016981760737585755,
+        "energy_j": 13.730330610920005,
+        "cost_cents": 0.026025191398282327,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61008,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61008__seed61008.json",
+      "model_sha256": "0f7674ffef1fac171e2acdc4ec94fbec0d861ab6e9d9f66db7e75aaa068d077a",
+      "wall_s": 0.08627240000350866,
+      "states": 17,
+      "candidates": 76,
+      "forecast_steps": 817,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 2,
+      "mae": {
+        "makespan_s": 0.016981760737585755,
+        "energy_j": 13.730330610920005,
+        "cost_cents": 0.026025191398282327,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61008,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61008__seed61008.json",
+      "model_sha256": "0f7674ffef1fac171e2acdc4ec94fbec0d861ab6e9d9f66db7e75aaa068d077a",
+      "wall_s": 2.720279400004074,
+      "states": 33,
+      "candidates": 234,
+      "forecast_steps": 4893,
+      "opportunities": 4,
+      "taken": 4,
+      "chosen_different": 17,
+      "mae": {
+        "makespan_s": 0.11234334448980617,
+        "energy_j": 101.27031738709334,
+        "cost_cents": 0.359724399933391,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61008,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61008__seed61008.json",
+      "model_sha256": "0f7674ffef1fac171e2acdc4ec94fbec0d861ab6e9d9f66db7e75aaa068d077a",
+      "wall_s": 0.11415130000386853,
+      "states": 33,
+      "candidates": 234,
+      "forecast_steps": 4893,
+      "opportunities": 4,
+      "taken": 4,
+      "chosen_different": 17,
+      "mae": {
+        "makespan_s": 0.11234334448980617,
+        "energy_j": 101.27031738709334,
+        "cost_cents": 0.359724399933391,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61009,
+      "arm": "full",
+      "model": "full/models/dev_200_61009__seed61009.json",
+      "model_sha256": "ebbf258117d96211ab806451051209d89ca2eca49f695e09d21022db257abbe1",
+      "wall_s": 0.10640710000006948,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 61009,
+      "arm": "flag17",
+      "model": "full/models/dev_200_61009__seed61009.json",
+      "model_sha256": "ebbf258117d96211ab806451051209d89ca2eca49f695e09d21022db257abbe1",
+      "wall_s": 0.5192620000016177,
+      "states": 17,
+      "candidates": 74,
+      "forecast_steps": 851,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61009,
+      "arm": "learned17",
+      "model": "full/models/dev_200_61009__seed61009.json",
+      "model_sha256": "ebbf258117d96211ab806451051209d89ca2eca49f695e09d21022db257abbe1",
+      "wall_s": 0.12304030000814237,
+      "states": 17,
+      "candidates": 74,
+      "forecast_steps": 851,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61009,
+      "arm": "flag33",
+      "model": "full/models/dev_200_61009__seed61009.json",
+      "model_sha256": "ebbf258117d96211ab806451051209d89ca2eca49f695e09d21022db257abbe1",
+      "wall_s": 1.9194292000029236,
+      "states": 33,
+      "candidates": 161,
+      "forecast_steps": 3178,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.022770509793006835,
+        "energy_j": 19.091453653924955,
+        "cost_cents": 0.29599153136632594,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 61009,
+      "arm": "learned33",
+      "model": "full/models/dev_200_61009__seed61009.json",
+      "model_sha256": "ebbf258117d96211ab806451051209d89ca2eca49f695e09d21022db257abbe1",
+      "wall_s": 0.1297335999988718,
+      "states": 33,
+      "candidates": 161,
+      "forecast_steps": 3178,
+      "opportunities": 2,
+      "taken": 2,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.022770509793006835,
+        "energy_j": 19.091453653924955,
+        "cost_cents": 0.29599153136632594,
+        "sla_tardiness_s": 0.0
+      }
+    }
+  ]
+}
