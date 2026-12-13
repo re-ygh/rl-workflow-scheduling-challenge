@@ -22,9 +22,12 @@ $out = '../docs/experiments/54-tail/results'
 python -B -m opportunity48.tail54 --out $out --number 54 --arms full cash safe --workers 6
 python -B -m opportunity48.verify_cycle $out
 python -B -m opportunity48.cycle_report $out
+python -B -m opportunity48.verify_terminal $out
 ~~~
 
 ## نتیجهٔ اجرا
+
+در بازبینی تکمیلی دور ۵۶، پیش‌بینی هر جفت از روی کپی مستقل و ادامهٔ مدل پایه بازتولید شد. [خطای چهار معیار نهایی و تعداد فرصت‌ها](54-tail/results/terminal_audit.json)
 
 **در ۸ گراف از ۹ گراف هزینه کمتر شد. در هیچ گرافی زمان، انرژی یا دیرکرد بالا نرفت. قید دستی فقط ۲۲٪ صرفه‌جویی کنترل هزینه‌محور را حفظ کرد.**
 

@@ -1,0 +1,82 @@
+{
+  "number": 56,
+  "seeds": [
+    56001,
+    56002,
+    56003,
+    56004,
+    56005,
+    56006,
+    56007,
+    56008,
+    56009
+  ],
+  "cases": [
+    [
+      "uniform",
+      0.5
+    ],
+    [
+      "uniform",
+      3
+    ],
+    [
+      "uniform",
+      10
+    ],
+    [
+      "heavy_tail",
+      0.5
+    ],
+    [
+      "heavy_tail",
+      3
+    ],
+    [
+      "heavy_tail",
+      10
+    ],
+    [
+      "narrow",
+      0.5
+    ],
+    [
+      "narrow",
+      3
+    ],
+    [
+      "narrow",
+      10
+    ]
+  ],
+  "arms": [
+    "full",
+    "cost",
+    "soft",
+    "safe",
+    "learned"
+  ],
+  "tasks": 200,
+  "episodes": 20,
+  "workers": 6,
+  "python": "3.13.17",
+  "numpy": "2.2.6",
+  "code": {
+    "deadline-priority-experiment/opportunity48/cycle.py": "60328f47418dd1ef7ccd362352a748cb04337a238973279ff26c348d2943a42c",
+    "docs/experiments/47-single-run-scorecard/develop.py": "ca4fd650815507c89178adc7c15da20741891397bb49b1c58946b53beb4eb5bd",
+    "docs/experiments/47-single-run-scorecard/prior.json": "6a8cd5974b3ef756b6605105244854ca5a3b9708f3d1d1081eb9bdfa943e9a74",
+    "docs/experiments/47-single-run-scorecard/actor.py": "4dbec0ca517c31e1e5f84ba7cbf26b10e714160bc4bf8b6c13f492c8dbf3b510",
+    "deadline-priority-experiment/opportunity48/policy.py": "7b71982a8a753788b03e6ee4b0d1b1930861df3e588fea36d57ddd692d32cf99",
+    "deadline-priority-experiment/opportunity48/fork_ranking.py": "0b4fad7c42e905e5be142e836b5d67a5720f40b4bbc77247856460f21b4e481e",
+    "deadline-priority-experiment/opportunity48/audit.py": "7d759c6d0ede4a339e938d83bd607811ec3574f2635c91d30146f213277b9d2d",
+    "deadline-priority-experiment/opportunity48/run.py": "ed663dbfb17c32bf9f65224d8904925a8ef8634e504b6cdcb3cb180950946389",
+    "deadline-priority-experiment/opportunity48/horizons.py": "93ec4b9b9d19d73772f7c6f7be8e4e316a25b5a2480fdba986d37780402e4d05",
+    "deadline-priority-experiment/opportunity48/joint53.py": "b7d3da05fa239f087811df0a791d5ca451c0e32ee35f00e6400fff14d19bf98c",
+    "deadline-priority-experiment/opportunity48/tail54.py": "f93b00e8fbe505009e9bb4f19288138e70bcb34cb2e05c12dc79e0e3bb92c8ae",
+    "deadline-priority-experiment/opportunity48/soft55.py": "d7078fbcd0f555c2b4a47486c4b5806ae1bf099f97341f4ae3151f428b2f8ab2",
+    "deadline-priority-experiment/opportunity48/learn56.py": "555a6f444b65cd4b0d470501b3e54a9e5c192a108d5009de63f70277f4a49f2d",
+    "deadline-priority-experiment/benchmark/core.py": "44661d80fef95537b9fe1bfbdf1b341d6fc7d9858c96b55fab03767e4d471a9c",
+    "deadline-priority-experiment/rlsched/fastfork.py": "2a85d48e8dc777c97dba01b1600a4cc8c86a0cd2ee925225c6ecf4892f891677",
+    "deadline-priority-experiment/rlsched/baselines/mineft.py": "472e6b0eeb39d1ad8c7feec4f3294165699467cf6f1b4fefdd82be8c8b63d753"
+  }
+}

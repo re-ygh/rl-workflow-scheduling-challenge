@@ -1,0 +1,569 @@
+{
+  "checks": {
+    "unique_forks": 1077,
+    "simulated_steps": 9533,
+    "cache_hits": 48,
+    "candidates": 1273,
+    "wall_s": 3.370914700004505,
+    "workers": 4
+  },
+  "arms": {
+    "full": {
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    "cash": {
+      "states": 153,
+      "candidates": 653,
+      "forecast_steps": 6163,
+      "opportunities": 14,
+      "taken": 11,
+      "chosen_different": 108,
+      "mae": {
+        "makespan_s": 135.88801259359087,
+        "energy_j": 141784.18118033803,
+        "cost_cents": 282.2953695163016,
+        "sla_tardiness_s": 1.9549021454074187
+      }
+    },
+    "safe": {
+      "states": 153,
+      "candidates": 620,
+      "forecast_steps": 6053,
+      "opportunities": 16,
+      "taken": 16,
+      "chosen_different": 81,
+      "mae": {
+        "makespan_s": 0.20718134190236823,
+        "energy_j": 706.6138628329178,
+        "cost_cents": 11.674737303890192,
+        "sla_tardiness_s": 0.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "seed": 54001,
+      "arm": "full",
+      "model": "full/models/dev_200_54001__seed54001.json",
+      "model_sha256": "edea62cf8be0e4f573dd9a3af0254fc30120bd4605bd1e16f3394c1a5f229c54",
+      "wall_s": 0.07373519999964628,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54001,
+      "arm": "cash",
+      "model": "full/models/dev_200_54001__seed54001.json",
+      "model_sha256": "edea62cf8be0e4f573dd9a3af0254fc30120bd4605bd1e16f3394c1a5f229c54",
+      "wall_s": 0.38624770000751596,
+      "states": 17,
+      "candidates": 50,
+      "forecast_steps": 439,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 8,
+      "mae": {
+        "makespan_s": 12.442603616913615,
+        "energy_j": 8311.406557478449,
+        "cost_cents": 52.88724278254599,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54001,
+      "arm": "safe",
+      "model": "full/models/dev_200_54001__seed54001.json",
+      "model_sha256": "edea62cf8be0e4f573dd9a3af0254fc30120bd4605bd1e16f3394c1a5f229c54",
+      "wall_s": 0.1983876999875065,
+      "states": 17,
+      "candidates": 60,
+      "forecast_steps": 493,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 3,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 30.566175804418677,
+        "cost_cents": 2.4778782540302284,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54002,
+      "arm": "full",
+      "model": "full/models/dev_200_54002__seed54002.json",
+      "model_sha256": "c1d4c45db976bb69590092b5efce4836338a56773603bb8b140c6ce5ce243ec6",
+      "wall_s": 0.11345819999405649,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54002,
+      "arm": "cash",
+      "model": "full/models/dev_200_54002__seed54002.json",
+      "model_sha256": "c1d4c45db976bb69590092b5efce4836338a56773603bb8b140c6ce5ce243ec6",
+      "wall_s": 0.7573502999875927,
+      "states": 17,
+      "candidates": 96,
+      "forecast_steps": 1083,
+      "opportunities": 5,
+      "taken": 4,
+      "chosen_different": 11,
+      "mae": {
+        "makespan_s": 170.8381477519754,
+        "energy_j": 168737.64100418153,
+        "cost_cents": 483.65377695146975,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54002,
+      "arm": "safe",
+      "model": "full/models/dev_200_54002__seed54002.json",
+      "model_sha256": "c1d4c45db976bb69590092b5efce4836338a56773603bb8b140c6ce5ce243ec6",
+      "wall_s": 0.7016789999906905,
+      "states": 17,
+      "candidates": 96,
+      "forecast_steps": 1026,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 1.836017667866733,
+        "energy_j": 6130.968421179144,
+        "cost_cents": 92.55916498976705,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54003,
+      "arm": "full",
+      "model": "full/models/dev_200_54003__seed54003.json",
+      "model_sha256": "cd86f90faf13e7c170f5fa7c6b6fb9392cd6d1f5548ce6a263fdba69b7f0b160",
+      "wall_s": 0.07388280000304803,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54003,
+      "arm": "cash",
+      "model": "full/models/dev_200_54003__seed54003.json",
+      "model_sha256": "cd86f90faf13e7c170f5fa7c6b6fb9392cd6d1f5548ce6a263fdba69b7f0b160",
+      "wall_s": 0.37263610000081826,
+      "states": 17,
+      "candidates": 55,
+      "forecast_steps": 457,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 16,
+      "mae": {
+        "makespan_s": 1022.2045849078739,
+        "energy_j": 1087921.0296217527,
+        "cost_cents": 1980.8653065105284,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54003,
+      "arm": "safe",
+      "model": "full/models/dev_200_54003__seed54003.json",
+      "model_sha256": "cd86f90faf13e7c170f5fa7c6b6fb9392cd6d1f5548ce6a263fdba69b7f0b160",
+      "wall_s": 0.2135024000017438,
+      "states": 17,
+      "candidates": 52,
+      "forecast_steps": 454,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54004,
+      "arm": "full",
+      "model": "full/models/dev_200_54004__seed54004.json",
+      "model_sha256": "b2b6fc4cd293f04dbfab8fd7ef5971440f31591174393166e6ff164baadb866f",
+      "wall_s": 0.09980139999242965,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54004,
+      "arm": "cash",
+      "model": "full/models/dev_200_54004__seed54004.json",
+      "model_sha256": "b2b6fc4cd293f04dbfab8fd7ef5971440f31591174393166e6ff164baadb866f",
+      "wall_s": 0.6017530999961309,
+      "states": 17,
+      "candidates": 82,
+      "forecast_steps": 786,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 14,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 134.12448253692128,
+        "cost_cents": 10.84430901095996,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54004,
+      "arm": "safe",
+      "model": "full/models/dev_200_54004__seed54004.json",
+      "model_sha256": "b2b6fc4cd293f04dbfab8fd7ef5971440f31591174393166e6ff164baadb866f",
+      "wall_s": 0.3887978999991901,
+      "states": 17,
+      "candidates": 82,
+      "forecast_steps": 786,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 14,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 135.19524221114733,
+        "cost_cents": 9.328758324399079,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54005,
+      "arm": "full",
+      "model": "full/models/dev_200_54005__seed54005.json",
+      "model_sha256": "d2f5f8d5d76941036d36ab470ca8fedb9714b57231813b5376683c12f6ab3d6b",
+      "wall_s": 0.11023199999181088,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54005,
+      "arm": "cash",
+      "model": "full/models/dev_200_54005__seed54005.json",
+      "model_sha256": "d2f5f8d5d76941036d36ab470ca8fedb9714b57231813b5376683c12f6ab3d6b",
+      "wall_s": 0.4039740000007441,
+      "states": 17,
+      "candidates": 70,
+      "forecast_steps": 539,
+      "opportunities": 3,
+      "taken": 2,
+      "chosen_different": 16,
+      "mae": {
+        "makespan_s": 6.773039110314361,
+        "energy_j": 4730.60231399858,
+        "cost_cents": 8.536591083009412,
+        "sla_tardiness_s": 17.594119308666766
+      }
+    },
+    {
+      "seed": 54005,
+      "arm": "safe",
+      "model": "full/models/dev_200_54005__seed54005.json",
+      "model_sha256": "d2f5f8d5d76941036d36ab470ca8fedb9714b57231813b5376683c12f6ab3d6b",
+      "wall_s": 0.37175659999775235,
+      "states": 17,
+      "candidates": 62,
+      "forecast_steps": 482,
+      "opportunities": 3,
+      "taken": 3,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 19.34104839874678,
+        "cost_cents": 0.251511916579201,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54006,
+      "arm": "full",
+      "model": "full/models/dev_200_54006__seed54006.json",
+      "model_sha256": "e67b40f027f1818eb9d37605469d92a4aee85380b3784102930320c16a1d0e2d",
+      "wall_s": 0.1001554000104079,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54006,
+      "arm": "cash",
+      "model": "full/models/dev_200_54006__seed54006.json",
+      "model_sha256": "e67b40f027f1818eb9d37605469d92a4aee85380b3784102930320c16a1d0e2d",
+      "wall_s": 0.7439766000024974,
+      "states": 17,
+      "candidates": 95,
+      "forecast_steps": 1101,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 6,
+      "mae": {
+        "makespan_s": 9.433227749957885,
+        "energy_j": 5213.742308135369,
+        "cost_cents": 1.293911547012626,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54006,
+      "arm": "safe",
+      "model": "full/models/dev_200_54006__seed54006.json",
+      "model_sha256": "e67b40f027f1818eb9d37605469d92a4aee85380b3784102930320c16a1d0e2d",
+      "wall_s": 0.30323560000397265,
+      "states": 17,
+      "candidates": 93,
+      "forecast_steps": 1082,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 6,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 4.190676251138725,
+        "cost_cents": 0.1423486738710969,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54007,
+      "arm": "full",
+      "model": "full/models/dev_200_54007__seed54007.json",
+      "model_sha256": "41eca33c8671e79872108355ac85d1bfad20d85831658a41b728345bad4db2c0",
+      "wall_s": 0.11019249999662861,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54007,
+      "arm": "cash",
+      "model": "full/models/dev_200_54007__seed54007.json",
+      "model_sha256": "41eca33c8671e79872108355ac85d1bfad20d85831658a41b728345bad4db2c0",
+      "wall_s": 0.5607489999965765,
+      "states": 17,
+      "candidates": 99,
+      "forecast_steps": 789,
+      "opportunities": 2,
+      "taken": 1,
+      "chosen_different": 12,
+      "mae": {
+        "makespan_s": 0.7378814506721011,
+        "energy_j": 623.1281983887311,
+        "cost_cents": 2.4939856233861253,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54007,
+      "arm": "safe",
+      "model": "full/models/dev_200_54007__seed54007.json",
+      "model_sha256": "41eca33c8671e79872108355ac85d1bfad20d85831658a41b728345bad4db2c0",
+      "wall_s": 0.5540803000039887,
+      "states": 17,
+      "candidates": 75,
+      "forecast_steps": 768,
+      "opportunities": 5,
+      "taken": 5,
+      "chosen_different": 13,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 1.8150190602506935,
+        "cost_cents": 0.252997736332264,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54008,
+      "arm": "full",
+      "model": "full/models/dev_200_54008__seed54008.json",
+      "model_sha256": "9a9d0388f9fe0164fc6a05917fd62499b6d27f5729a429f3b0f4dc667e18687c",
+      "wall_s": 0.1085155000037048,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54008,
+      "arm": "cash",
+      "model": "full/models/dev_200_54008__seed54008.json",
+      "model_sha256": "9a9d0388f9fe0164fc6a05917fd62499b6d27f5729a429f3b0f4dc667e18687c",
+      "wall_s": 0.39148890000069514,
+      "states": 17,
+      "candidates": 48,
+      "forecast_steps": 475,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.02861440925458095,
+        "energy_j": 37.448182591414316,
+        "cost_cents": 0.05997584003279478,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54008,
+      "arm": "safe",
+      "model": "full/models/dev_200_54008__seed54008.json",
+      "model_sha256": "9a9d0388f9fe0164fc6a05917fd62499b6d27f5729a429f3b0f4dc667e18687c",
+      "wall_s": 0.11234959999273997,
+      "states": 17,
+      "candidates": 48,
+      "forecast_steps": 475,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 15,
+      "mae": {
+        "makespan_s": 0.02861440925458095,
+        "energy_j": 37.448182591414316,
+        "cost_cents": 0.05997584003279478,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54009,
+      "arm": "full",
+      "model": "full/models/dev_200_54009__seed54009.json",
+      "model_sha256": "b7cce4e807baa1258425cb0f12cc723f20cbd69f5e331de4b44709d0b81b100e",
+      "wall_s": 0.09001400000124704,
+      "states": 0,
+      "candidates": 0,
+      "forecast_steps": 0,
+      "opportunities": 0,
+      "taken": 0,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": null,
+        "energy_j": null,
+        "cost_cents": null,
+        "sla_tardiness_s": null
+      }
+    },
+    {
+      "seed": 54009,
+      "arm": "cash",
+      "model": "full/models/dev_200_54009__seed54009.json",
+      "model_sha256": "b7cce4e807baa1258425cb0f12cc723f20cbd69f5e331de4b44709d0b81b100e",
+      "wall_s": 0.40245529999083374,
+      "states": 17,
+      "candidates": 58,
+      "forecast_steps": 494,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 10,
+      "mae": {
+        "makespan_s": 0.5340143453559395,
+        "energy_j": 348.50795397840216,
+        "cost_cents": 0.02322629776949725,
+        "sla_tardiness_s": 0.0
+      }
+    },
+    {
+      "seed": 54009,
+      "arm": "safe",
+      "model": "full/models/dev_200_54009__seed54009.json",
+      "model_sha256": "b7cce4e807baa1258425cb0f12cc723f20cbd69f5e331de4b44709d0b81b100e",
+      "wall_s": 0.17965629999525845,
+      "states": 17,
+      "candidates": 52,
+      "forecast_steps": 487,
+      "opportunities": 1,
+      "taken": 1,
+      "chosen_different": 0,
+      "mae": {
+        "makespan_s": 0.0,
+        "energy_j": 0.0,
+        "cost_cents": 0.0,
+        "sla_tardiness_s": 0.0
+      }
+    }
+  ]
+}

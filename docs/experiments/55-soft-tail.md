@@ -22,9 +22,12 @@ $out = '../docs/experiments/55-soft-tail/results'
 python -B -m opportunity48.soft55 --out $out --number 55 --arms full cash safe cost soft --workers 6
 python -B -m opportunity48.verify_cycle $out
 python -B -m opportunity48.cycle_report $out
+python -B -m opportunity48.verify_terminal $out
 ~~~
 
 ## نتیجهٔ اجرا
+
+در بازبینی تکمیلی دور ۵۶، پیش‌بینی هر جفت از روی کپی مستقل و ادامهٔ مدل پایه بازتولید شد. [خطای چهار معیار نهایی و تعداد فرصت‌ها](55-soft-tail/results/terminal_audit.json)
 
 **ترکیب نرم چهار معیار زمان را ۱٫۳۳٪ و انرژی را ۰٫۹۹٪ کم کرد، اما هزینه ۰٫۱۱٪ و دیرکرد ۱٫۸۲٪ بیشتر شد.**
 
