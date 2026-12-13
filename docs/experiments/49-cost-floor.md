@@ -62,7 +62,7 @@ python -B -m costfloor49.scorecard ../local-runs/e49/official/validated_metrics.
 | Inspiral | +0.174% | +0.117% | +0.006% | +47.896% |
 | Montage | +2.606% | +1.973% | +0.387% | +85.169% |
 
-هر ۲۴ خانه از ۲۴ خانه بهتر از میانگین چاپی است. هزینهٔ S2 و Inspiral فقط ۰٫۰۲۶٪ و ۰٫۰۰۶٪ جلوترند. شرط «بیش از ۵٪ بهتر» فقط در دیرکرد برقرار است و کران‌های آزمایش ۴۸ نشان می‌دهند در سه معیار دیگر ممکن نیست. [زمان‌بندی‌ها](49-cost-floor/combined/schedules.zip) · [منبع هر گروه](49-cost-floor/combined/sources.csv) · [جدول](49-cost-floor/combined/scorecard.csv) · [هش‌ها](49-cost-floor/SHA256SUMS)
+هر ۲۴ خانه از ۲۴ خانه بهتر از میانگین چاپی است. هزینهٔ S2 و Inspiral فقط ۰٫۰۲۶٪ و ۰٫۰۰۶٪ جلوترند. در این بسته، فقط دیرکرد از آستانهٔ «بیش از ۵٪» عبور کرد. کران‌های آزمایش ۴۸ برای مدل ثابت درس نشان می‌دهند بهبود هم‌زمان بیش از ۵٪ در زمان، انرژی و هزینه نسبت به اعداد چاپی دست‌یافتنی نیست. [کران‌ها](48-opportunity/bounds.csv) · [زمان‌بندی‌ها](49-cost-floor/combined/schedules.zip) · [منبع هر گروه](49-cost-floor/combined/sources.csv) · [جدول](49-cost-floor/combined/scorecard.csv) · [هش‌ها](49-cost-floor/SHA256SUMS)
 
 ## مسیر خروجی خام
 

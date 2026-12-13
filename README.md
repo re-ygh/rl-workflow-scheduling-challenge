@@ -1,35 +1,53 @@
-# پروژهٔ زمان‌بندی گردش کار با یادگیری تقویتی
+# زمان‌بندی گردش کار با یادگیری تقویتی
 
-این پوشه مربوط به Research Challenge 02 درس مبانی رایانش توزیع‌شده است. مسئله، انتخاب هم‌زمان کار و ماشین برای یک گراف وابستگی، با هدف کاهش زمان اتمام، انرژی، هزینه و دیرکرد است.
+این مخزن برای Research Challenge 02 درس مبانی رایانش توزیع‌شده است. زمان‌بند رویدادمحور در هر تصمیم یک جفت «کار آماده، ماشین آزاد» را انتخاب می‌کند. چهار معیار خروجی، زمان اتمام، انرژی، هزینه و دیرکرد کل کارها هستند. [صورت تمرین](docs/course/RL_Research_Challenge.pdf) · [پروتکل ارزیابی](docs/course/BENCHMARK_PROTOCOL.md)
 
-| مسیر | محتوا |
+## آخرین نتیجه
+
+| بررسی | نتیجه |
 |---|---|
-| [وضعیت پروژه و خروجی‌های منتخب](docs/PROJECT_STATUS.md) | نتیجهٔ فعلی، وضعیت هر بخش و مسیر شاخه‌های GitHub |
-| [فهرست آزمایش‌ها](docs/experiments/README.md) | گزارش‌ها، دستورهای بازتولید و شواهد آزمایش‌های ۰۱ تا ۲۳ |
-| [پیشرفت پروژه](docs/PROGRESS.md) | وضعیت فعلی، تغییرات و تصمیم‌های ثبت‌شده |
-| [صورت و پروتکل پروژه](docs/course/) | نسخهٔ خواندنی PDF استاد، قواعد ارزیابی و فهرست داده‌ها |
-| [مقاله‌ها و یادداشت مطالعه](docs/papers/README.md) | منابع رسمی، لینک دسترسی و کاربرد هر مقاله در پروژه |
-| [مسیر پژوهش](docs/RESEARCH_ROADMAP.md) | مقایسهٔ روش‌های مرتبط و کارهای مقاله |
-| [آخرین آزمایش Montage](docs/experiments/23-montage-joint-allocation.md) | بهینه‌سازی مشترک بذر ۴۲، مقایسهٔ چهار معیار و شواهد خام |
-| [ممیزی موعدهای Montage](docs/MONTAGE_DEADLINE_COMPARISON.md) | بازسازی موعدهای minimum-EFT و حدود مقایسهٔ دیرکرد با مقاله |
-| [کد و خروجی‌های آزمایش اول](deadline-priority-experiment/README.md) | دستورهای بازتولید، کد، مدل‌ها، زمان‌بندی‌ها و لاگ‌ها |
-| [شبیه‌ساز](deadline-priority-experiment/benchmark/) و [داده‌ها](deadline-priority-experiment/data/) | فایل‌های اصلی استاد به همراه [موعدها](deadline-priority-experiment/deadlines/) و [هش‌های انتشار](docs/course/RELEASE_SHA256.csv) |
-| [نسخهٔ پایهٔ هم‌تیمی](deadline-priority-experiment/START_HERE.md) | پیاده‌سازی، [گزارش](deadline-priority-experiment/manuscript.pdf)، [اسلایدها](deadline-priority-experiment/research-defense.pptx) و [نتایج](deadline-priority-experiment/submission/RESULTS.md) |
+| اعتبار بستهٔ ترکیبی آزمایش‌های ۴۸ و ۴۹ | **۴۵ از ۴۵** زمان‌بندی معتبر روی ۳۳ گراف |
+| مقایسه با میانگین چاپی DAQ‑TORL | **۲۴ از ۲۴** میانگین بهتر در شش گروه |
+| آستانهٔ سخت‌گیرانهٔ «بیش از ۵٪» | **۶ از ۲۴**، همگی در دیرکرد |
+| مقایسهٔ آماری جفتی با DAQ‑TORL | در انتظار خروجی تک‌اجرای مرجع با ارزیاب مشترک |
 
-مسیر پژوهش کارهای باقی‌مانده و ترتیب اجرا را مشخص می‌کند.
+بستهٔ ترکیبی با انتخاب روش برای هر گروه پس از مشاهدهٔ نتایج ساخته شد. نسخهٔ ثابت آزمایش ۴۸ در **۱۸ از ۲۴** و قاعدهٔ ۴۹ به‌تنهایی در **۱۶ از ۲۴** خانه بهتر از میانگین چاپی‌اند. [وضعیت و کارهای باقی‌مانده](docs/PROJECT_STATUS.md) · [جدول اعداد](docs/experiments/49-cost-floor/combined/scorecard.csv) · [منشأ زمان‌بندی‌ها](docs/experiments/49-cost-floor/combined/sources.csv)
 
-برای نصب نسخه‌های ثبت‌شدهٔ وابستگی‌ها از Python 3.10 تا 3.12 استفاده کنید:
+![بهبود درصدی چهار معیار برای شش گروه. همهٔ مقادیر مثبت‌اند و فقط ستون دیرکرد در هر شش گروه از ۵ درصد عبور می‌کند.](docs/figures/combined-scorecard.png)
+
+## نمونهٔ زمان‌بندی
+
+![خط زمانی ۱۰۰۰ کار روی ماشین‌های مجازی Montage از اجرای بذر ۴۲ در آزمایش ۴۹. کارهای دیرکرددار با رنگ نارنجی مشخص‌اند.](docs/figures/montage-schedule.png)
+
+نمونهٔ بالا یک خروجی واقعی بستهٔ ترکیبی است. در این اجرا، ۹۶۷ کار به‌موقع و ۳۳ کار دیرتر از موعد تمام شدند. زمان اتمام ۳۱۶٫۱۵۱ ثانیه و دیرکرد تجمعی ۳۰٫۳۹۹ ثانیه بود. دیرکرد، مجموع تأخیر تک‌تک کارهاست. [ZIP زمان‌بندی‌ها](docs/experiments/49-cost-floor/combined/schedules.zip) · [جدول تک‌اجراها](docs/experiments/49-cost-floor/combined/validated_metrics.csv)
+
+## اجرا و بازپخش
+
+آزمون‌ها و اجرای نمونه از پوشهٔ کد، با Python 3.10 تا 3.12:
 
 ```powershell
 cd deadline-priority-experiment
 python -m pip install -r requirements.txt
 python -B -m unittest discover -s tests -v
-python -B demo.py
+python -B smoke_test.py
 ```
 
-دو ZIP اولیه در نسخهٔ محلی نگه داشته شده‌اند. فایل‌های مورد نیاز برای اجرای کد، بازپخش زمان‌بندی‌ها و خواندن گزارش‌ها در مسیرهای بالا آماده‌اند.
+برای بازپخش بستهٔ ترکیبی با ارزیاب رسمی، از همان پوشه اجرا کنید:
 
-## Deadline exposure and ready queue displacement
+```powershell
+$replay = Join-Path ([System.IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
+Expand-Archive -LiteralPath ../docs/experiments/49-cost-floor/combined/schedules.zip -DestinationPath $replay
+python -B -m benchmark.batch_validate --schedules $replay --output "$replay/validated_metrics.csv"
+```
 
-The deadline-exposure submission is in [pressure-results](deadline-priority-experiment/pressure-results). Open the [English manuscript](deadline-priority-experiment/pressure-results/delivery/manuscript.pdf), [defense slides](deadline-priority-experiment/pressure-results/delivery/defense.pdf), [12-minute defense guide](docs/DEFENSE_QUEUE.md) and [reproduction guide](docs/REPRODUCE_QUEUE.md). The submission includes the prior displacement study, matched controls, parameter sweeps and independently replayed schedules. The [course reference inventory](docs/COURSE_REFERENCE.md) explains the scope of the DAQ comparison.
+## راهنمای مخزن
 
+| مسیر | محتوا |
+|---|---|
+| [وضعیت تحویل](docs/PROJECT_STATUS.md) و [پیشرفت پروژه](docs/PROGRESS.md) | پاس‌شده‌ها، موارد باز و تاریخچهٔ تغییرات |
+| [فهرست آزمایش‌ها](docs/experiments/README.md) | روش‌ها، دستورها و شواهد آزمایش‌ها |
+| [آزمایش ۴۸](docs/experiments/48-opportunity.md) · [۴۹](docs/experiments/49-cost-floor.md) · [۵۰](docs/experiments/50-reward-timing-actor.md) | بازیگر تطبیقی، جست‌وجوی کف هزینه و آزمون زمان ثبت پاداش دیرکرد |
+| [مرجع درس](docs/COURSE_REFERENCE.md) و [ممیزی موعد Montage](docs/MONTAGE_DEADLINE_COMPARISON.md) | حدود مقایسه با DAQ‑TORL و بازسازی موعدهای کالیبره |
+| [شبیه‌ساز](deadline-priority-experiment/benchmark/) · [داده‌ها](deadline-priority-experiment/data/) · [موعدها](deadline-priority-experiment/deadlines/) | اجزای بنچمارک و [هش فایل‌های انتشار](docs/course/RELEASE_SHA256.csv) |
+| [مقاله‌های مرتبط](docs/papers/README.md) و [مسیر پژوهش](docs/RESEARCH_ROADMAP.md) | منابع و سابقهٔ تصمیم‌های پژوهشی |
+| [نسخهٔ پایه](deadline-priority-experiment/START_HERE.md) و [پژوهش مواجهه با دیرکرد](deadline-priority-experiment/pressure-results/README.md) | خروجی‌های پیشین، [اسلاید دفاع](deadline-priority-experiment/pressure-results/delivery/defense.pdf) و [راهنمای بازتولید](docs/REPRODUCE_QUEUE.md) |

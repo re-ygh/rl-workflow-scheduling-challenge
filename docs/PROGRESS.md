@@ -1,6 +1,6 @@
 # پیشرفت پروژه
 
-آخرین ثبت ۷ دسامبر ۲۰۲۶.
+آخرین ثبت ۱۳ دسامبر ۲۰۲۶. [وضعیت فعلی و کارهای باقی‌مانده](PROJECT_STATUS.md)
 
 نسخهٔ هم‌تیمی یک خط پایهٔ قابل بازپخش است. نخستین تغییر ما، اولویت‌دهی بر اساس موعد خود کار و فرزندانش، در گروه‌های مصنوعی میانگین دیرکرد را بهتر کرد و در گراف‌های علمی بدتر کرد. نسخهٔ قبلی همچنان مبنای مقایسه است و نسخهٔ جدید یک آزمایش اکتشافی محسوب می‌شود.
 
@@ -33,7 +33,7 @@
 
 2026-12-04 — Implemented and tested the master prompt's counterfactual-regret scheduler and a local paper-based DAQ-TORL reconstruction. A 20-episode CPU pilot across six development inputs was independently replayed. On S1 repeat 1, three retrained ablations produced the same schedule as the full agent. The later contrastive forecast exceeded rank correlation 0.3 on seven of nine probe targets on that input. Preference variation and consistent four-metric gains remain development questions. [Study 06](experiments/06-counterfactual-regret.md)
 
-2026-12-05 — The frozen counterfactual scheduler completed the 45-run primary benchmark. Every schedule independently replayed and the auditor checked full pair scoring and greedy selection for all 37,500 decisions. Every run matched minimum-EFT on the four physical outcomes and achieved zero tardiness. Compared with the current submission, 10 of 24 group outcomes improved while makespan and energy rose in every group. The matched synthetic tardiness reduction was significant. Only 13 of 45 runs cleared the preference variation gate. The original course submission stays the primary project reference. [Official comparison](../deadline-priority-experiment/local-runs/eacr/official/results/group_comparisons.csv) · [Study 06](experiments/06-counterfactual-regret.md)
+2026-12-05 — The frozen counterfactual scheduler completed the 45-run primary benchmark. Every schedule independently replayed and the auditor checked full pair scoring and greedy selection for all 37,500 decisions. Every run matched minimum-EFT on the four physical outcomes and achieved zero tardiness. Compared with the current submission, 10 of 24 group outcomes improved while makespan and energy rose in every group. The matched synthetic tardiness reduction was significant. Only 13 of 45 runs cleared the preference variation gate. The original course submission stays the primary project reference. The comparison CSV was recorded under the local output path `deadline-priority-experiment/local-runs/eacr/official/results/group_comparisons.csv`. [Study 06](experiments/06-counterfactual-regret.md)
 
 ## ۷ دسامبر ۲۰۲۶ — اجرای مستقل تک‌ورودی EACR
 
@@ -225,3 +225,25 @@
 ## ۱۳ دسامبر ۲۰۲۶ — آزمایش ۵۰، زمان ثبت دیرکرد روی بازیگر جدید
 
 **اجرا شده.** مقایسهٔ آزمایش ۰۲ (ثبت کامل دیرکرد هنگام تخصیص در برابر ثبت تدریجی) روی بازیگر آزمایش ۴۸ با تنزیل ۰٫۹۹۹ تکرار شد. هر ۹۰ زمان‌بندی پذیرفته شد. روی ۳۰ گراف مصنوعی تفاوت معنادار نبود (Holm p = 1 برای هر چهار معیار) و ۱۶ گراف نقطهٔ یکسان داشتند. اثر آزمایش ۰۲ روی یادگیرندهٔ فضای پارامتر تکرار نشد. [آزمایش ۵۰](experiments/50-reward-timing-actor.md)
+
+## ۷ دسامبر ۲۰۲۶ — دریافت و بررسی تغییرات تیم
+
+**انجام‌شده:** چهار شاخهٔ جدید از GitHub دریافت و آخرین نسخهٔ زنجیره، `640c8b3`، در worktree مستقل بررسی شد؛ `main` روی `242a28c` باقی ماند. دلیل بررسی، ارزیابی تغییرات هم‌تیمی‌ها و اعتبار نتایج بود. ۱۴ تست اصلی، چهار تست پژوهشی، بررسی هش ۷۱ فایل مرجع و smoke test گذشتند. هر ۵۴۰ زمان‌بندی موجودِ آزمایش‌های ۲ تا ۵ و کنترل‌هایشان مستقلاً بازپخش شدند و ۳۱۲ خانهٔ میانگین جدول‌ها تطبیق داشت. محیط نصب‌شده با نسخه‌های قفل‌شده کاملاً یکسان نبود؛ آموزش تازه اجرا نشد. [گزارش بررسی](reviews/2026-12-07/REVIEW.md) · [بررسی‌ها و محیط](reviews/2026-12-07/checks.json) · [نتیجهٔ اعتبارسنجی](reviews/2026-12-07/verification.json) · [معیارهای بازپخش](reviews/2026-12-07/replayed_metrics.csv)
+
+**محدودیت و کار پیشنهادی، اجرا نشده:** مدارک خام آزمایش EACR در شاخهٔ دریافتی نیستند و ده لینک گزارش آن مقصد موجود ندارند. ادعای دیرکرد صفر و تطابق با minimum-EFT فعلاً گزارش خود تیم است. تکمیل بستهٔ شواهد، بررسی checkpoint و یکدست‌کردن متن مرجع تحویل باید پیش از نتیجه‌گیری نهایی انجام شوند. این جلسه ادغام، push یا اصلاح الگوریتم نداشت.
+
+## ۷ دسامبر ۲۰۲۶ — بازبررسی اعداد نسخهٔ پایه پس از طرح تردید
+
+**انجام‌شده:** برای بررسی صحت اعداد گزارش، هر ۴۵ زمان‌بندی اصلی `submission/schedules` روی نسخهٔ `242a28c` با `benchmark.core.replay_schedule` دوباره بازپخش شد. هر ۱۸۰ مقدار تک‌اجرا و ۲۴ میانگین گروهی نسخهٔ full با CSVهای ذخیره‌شده در تلورانس نسبی `1e-10` و مطلق `1e-7` تطبیق داشت؛ مغایرتی دیده نشد. [روش و نتیجه](reviews/2026-12-07/primary-replay-recheck.json)
+
+**محدودیت:** این بررسی، اعتبار محاسبهٔ معیارهای همین زمان‌بندی‌ها را می‌سنجد؛ آموزش، منشأ checkpoint، اعداد نقل‌شده از مقاله و نتایج EACR یا آزمایش‌های ۴۴ و ۴۵ را تأیید نمی‌کند. مشخص‌شدن گزارش و ادعای مورد اعتراض برای ادامهٔ ممیزی لازم است؛ این بخش هنوز اجرا نشده است.
+
+## ۱۳ دسامبر ۲۰۲۶ — پاک‌سازی شاخه‌های GitHub
+
+**انجام‌شده:** برای متمرکز کردن تاریخچهٔ مشترک روی `main`، نوک هر ۹ شاخهٔ فرعی با `main` در GitHub مقایسه شد. هر ۹ کامیت در تاریخچهٔ `22da3ab` بودند. کامیت PR شمارهٔ ۴ از مسیر PR شمارهٔ ۵ وارد `main` شده بود. هر ۹ شاخه در یک عملیات حذف شدند. فهرست شاخه‌های GitHub و `git ls-remote` تأیید کردند که فقط `main` باقی مانده و فهرست PRهای باز خالی است. [شاخه‌های GitHub](https://github.com/re-ygh/rl-workflow-scheduling-challenge/branches) · [کامیت main](https://github.com/re-ygh/rl-workflow-scheduling-challenge/commit/22da3ab5569ea7df0a97b3d649da34d001598a50) · [PR شمارهٔ ۴](https://github.com/re-ygh/rl-workflow-scheduling-challenge/pull/4) · [PR شمارهٔ ۵](https://github.com/re-ygh/rl-workflow-scheduling-challenge/pull/5)
+
+## ۱۳ دسامبر ۲۰۲۶ — بازبینی آمادگی تحویل و به‌روزرسانی مستندات
+
+**انجام‌شده.** برای تعیین وضعیت تحویل، نسخهٔ محلی `main` تا `22da3ab` همگام شد. چهار مجموعهٔ ۴۵تایی آزمایش‌های ۴۹ و ۵۰ بازپخش شدند. ۱۸۰ فایل پذیرفته شدند و هر ۷۲۰ مقدار و شمار تخصیص‌ها با شواهد آرشیو برابر بودند. ۴۵ فایل داخل ZIP تحویل آزمایش ۴۸ هم جداگانه بازپخش شدند و اختلاف از تلورانس ثبت‌شده کمتر بود. ۲۵ تست و smoke test درس در محیط محلی گذشتند. بازشماری بستهٔ ترکیبی تأیید کرد ۲۴ از ۲۴ میانگین پایین‌تر از مرجع چاپی‌اند و ۶ خانه بیش از ۵٪ بهبود دارند. نمودار مقایسه و تصویر زمان‌بندی واقعی Montage به README اضافه شد. [نتایج بازبینی](reviews/2026-12-13/verification.json) · [وضعیت تحویل](PROJECT_STATUS.md) · [README](../README.md)
+
+**باقی‌مانده.** یکپارچه‌سازی بستهٔ نهایی، همگام‌کردن مقاله و دفاع، و دریافت مرجع تک‌اجرا برای مقایسهٔ جفتی. پایداری کامل Inspiral و سطح ممتاز همچنان بازند. [جزئیات و برآورد](PROJECT_STATUS.md#چه-مقدار-کار-مانده)

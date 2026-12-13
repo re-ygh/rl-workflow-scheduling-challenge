@@ -18,6 +18,8 @@ The existing capacity/cost bound also applies to a single seed on a fixed scient
 
 ## Matched replay for research
 
+The current combined experiment 48/49 package is independently replayable and is lower than the printed reference on all 24 group–metric cells. Its group-level selection was made after observing the results. The [current status](PROJECT_STATUS.md) reports the five-seed breakdown, the strict >5% threshold and the remaining evidence requirements.
+
 Paper Tables 9 and 10 are the descriptive reference used here. A statistical comparison against those group means would lack the 30 paired synthetic observations. A verified reference implementation or its 45 schedules would be needed for a matched replay comparison against DAQ-TORL. To reproduce that comparison when the schedules become available, run from deadline-priority-experiment:
 
 ```powershell
