@@ -4,10 +4,23 @@ import numpy as np
 
 from .learn56 import fit, features, probability
 from .asym57 import separate, fit as fit_asymmetric
+from .risk58 import classify, transform, fit as fit_risk
 from .policy import ROOT
 
 
 class TestRanker(unittest.TestCase):
+    def test_risk_heads_independent(self):
+        model = fit_risk()
+        frozen = json.loads((ROOT / "docs/experiments/58-separate-risks/results/ranker.json").read_text())
+        np.testing.assert_allclose(model["beta"], frozen["beta"], atol=1e-12)
+        self.assertEqual(model["tuning"], frozen["tuning"])
+        terminal = np.array([[12., 9., 8., 0.], [12., 9., 7., 0.], [12., 9., 7., .01]])
+        heads = classify(transform(terminal, 0), model["beta"])
+        np.testing.assert_array_equal(heads[1, :3], heads[2, :3])
+        self.assertGreater(heads[1, 3], heads[2, 3])
+        self.assertGreater(heads[1].min(), heads[2].min())
+        self.assertGreater(heads[1, 2], heads[0, 2])
+
     def test_split_preserves_sign_and_zero(self):
         outcomes = np.array([[1., 1., 1., 0.], [1.000001, .999999, 1., 0.]])
         x = separate(features(outcomes, 0))

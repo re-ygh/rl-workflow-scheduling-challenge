@@ -1,0 +1,117 @@
+{
+  "beta": [
+    [
+      3.255989233476805,
+      0.21823348092736738,
+      0.5209422074234913,
+      0.530919076567967,
+      0.530919076567967,
+      -1.578996353484479,
+      -2.172529396294651,
+      -2.1728940988572574,
+      -2.1728940988572574
+    ],
+    [
+      1.965747490336936,
+      0.17216907065467596,
+      0.8723901236706183,
+      1.2993380361767355,
+      1.3344070677645459,
+      -0.9441957550655071,
+      -1.7678558680545744,
+      -2.173828426978663,
+      -2.1806379486567558
+    ],
+    [
+      -1.0759248136886825,
+      0.19215550338458848,
+      1.5925249082477793,
+      2.097080567445544,
+      2.0970806559263258,
+      -0.4657574948334492,
+      -1.246649157374435,
+      -1.4125868375811304,
+      -1.4126832196367674
+    ],
+    [
+      3.385285137959742,
+      0.13792824275275686,
+      0.16033342458717978,
+      0.16033342458718203,
+      0.16033342458718203,
+      -1.3330820203211828,
+      -2.1639096877719877,
+      -2.4500939037821814,
+      -2.4507842028489715
+    ]
+  ],
+  "alpha": 3.0,
+  "tuning": [
+    {
+      "alpha": 0.0,
+      "good": 0,
+      "bad": 0,
+      "objective": 0
+    },
+    {
+      "alpha": 0.1,
+      "good": 21,
+      "bad": 0,
+      "objective": 21
+    },
+    {
+      "alpha": 0.3,
+      "good": 26,
+      "bad": 0,
+      "objective": 26
+    },
+    {
+      "alpha": 1.0,
+      "good": 26,
+      "bad": 0,
+      "objective": 26
+    },
+    {
+      "alpha": 3.0,
+      "good": 27,
+      "bad": 0,
+      "objective": 27
+    },
+    {
+      "alpha": 10.0,
+      "good": 27,
+      "bad": 0,
+      "objective": 27
+    }
+  ],
+  "train_n": 467,
+  "train_positive": [
+    205,
+    121,
+    145,
+    414
+  ],
+  "sources": {
+    "docs/experiments/54-tail/results/paths/54001-safe.jsonl.gz": "5abb747ceac64560789b34ccea80c658b841d7614dbda65e495b932af1a2d4d7",
+    "docs/experiments/54-tail/results/paths/54002-safe.jsonl.gz": "80ee3bc3e2a7c4334e833ba50b6f9df8c8fbd37bf3a3f02ee8959089c0ef86d7",
+    "docs/experiments/54-tail/results/paths/54003-safe.jsonl.gz": "476491b4fce70451e207eadb19f7641d30d7123531a6df2d4e50e9c8f61693aa",
+    "docs/experiments/54-tail/results/paths/54004-safe.jsonl.gz": "763a99e8bbd742e83e87e3b7775f2abd1fbfd9b5c0db2f2e246dd57fac8e664c",
+    "docs/experiments/54-tail/results/paths/54005-safe.jsonl.gz": "1df82dabed61ec679e33679594406d55dd5853b57a0c417c5b24c33a04648921",
+    "docs/experiments/54-tail/results/paths/54006-safe.jsonl.gz": "0d063aaedb301d6fcbb612b9e8e1f5e1249747805da1649ac1b8e756f4f494b8",
+    "docs/experiments/54-tail/results/paths/54007-safe.jsonl.gz": "bb450ef4a5dfc65120ce9f8704592e02caf672f5f5741fab33c311452067594d",
+    "docs/experiments/54-tail/results/paths/54008-safe.jsonl.gz": "084e751ab309d75e18109b5c3622262099acc12b04f1cb2c723faa784d9e2c99",
+    "docs/experiments/54-tail/results/paths/54009-safe.jsonl.gz": "892b2aa91c5e023528f2241d7b5e357d5e3d839095a33d67a78158e8e3d5a3a7",
+    "docs/experiments/55-soft-tail/results/paths/55001-safe.jsonl.gz": "f03daccb0c6a3cc479a0f1a65b2510527304fe1792543d46f626e646bd654f45",
+    "docs/experiments/55-soft-tail/results/paths/55002-safe.jsonl.gz": "6389da985a2bb4d9ceec0bf37fe03f80ff2c62d246fcd80b7e01242c54488243",
+    "docs/experiments/55-soft-tail/results/paths/55003-safe.jsonl.gz": "56958881351b424a601d431faf233d8017d28f4b46b44bbf85bd3e7c0da56307",
+    "docs/experiments/55-soft-tail/results/paths/55004-safe.jsonl.gz": "f340d29a7b9014bcb29785b6bebd2869bb51a2a7f64bf2d5ac9abdb483690820",
+    "docs/experiments/55-soft-tail/results/paths/55005-safe.jsonl.gz": "4b1852b6fe1e8a3cd7b0bebfbb63ec531c3d2522b3b1a15b3209384c4ebbdc81",
+    "docs/experiments/55-soft-tail/results/paths/55006-safe.jsonl.gz": "39058f3dca3e79e3764f0e373e8b9f35dd756d1931dfb27cbba133690c6535ca",
+    "docs/experiments/55-soft-tail/results/paths/55007-safe.jsonl.gz": "bb4581821a5e555ed3564e8d9c733193cd241531969ec758cff3015107457e9e",
+    "docs/experiments/55-soft-tail/results/paths/55008-safe.jsonl.gz": "d11915ede3cea0a397e0c5864c6682936f04728cecc12f7430a7eea33b5e6a6c",
+    "docs/experiments/55-soft-tail/results/paths/55009-safe.jsonl.gz": "0cdab18940f03ea3fc31118fe510833e6168d50ef433904cf365d818dc4d30a9"
+  },
+  "previous": "0f2b04d54d5283bf28a4f7664f85b5c330292dba33a87395c54e522966836975",
+  "updates": 1200,
+  "wall_s": 0.29733390000183135
+}
