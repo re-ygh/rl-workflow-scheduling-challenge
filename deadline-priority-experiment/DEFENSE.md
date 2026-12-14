@@ -1,9 +1,11 @@
 # 12-minute research defense
 
+> **Archived defense (2026-11-30).** This guide belongs to the earlier study. The current defense for the final 45-run submission is in [`../docs/defense/`](../docs/defense/README.md).
+
 **Title**  
 Occupancy-aware child forecasts for event-driven workflow scheduling
 
-Open `research-defense.pptx` and a PowerShell terminal in the project directory. The manuscript and the three PNGs in `submission/figures/` serve as supporting evidence. Use the benchmark terms **makespan**, **energy**, **cost**, and **tardiness** throughout. Run `python -B demo.py` once before the meeting so you know the terminal output.
+Open `research-defense.pptx` and a PowerShell terminal in the project directory. The manuscript and the three PNGs in `pressure-results/submission-2026-11-30/figures/` serve as supporting evidence. Use the benchmark terms **makespan**, **energy**, **cost**, and **tardiness** throughout. Run `python -B demo.py` once before the meeting so you know the terminal output.
 
 ## 0:00–1:30 · The scheduling decision
 
@@ -21,7 +23,7 @@ Point to the three features logged for every candidate: latest child completion 
 
 Show manuscript page 5. Explain that, with 10 ready jobs and five free VMs, the learned policy evaluates all 50 pairs. Four linear heads produce scores, and a learned mixer weights them based on resource availability, progress, deadline pressure, and accumulated outcomes. The categorical actor samples from its scores during training. A saved policy chooses the highest-scoring pair in deterministic inference.
 
-Open the weight trace in `submission/figures/behavior-and-forecasts.png`. Describe where a weight rises and what that says about the model's state inputs. The plotted values alone cannot establish why one particular action changed.
+Open the weight trace in `pressure-results/submission-2026-11-30/figures/behavior-and-forecasts.png`. Describe where a weight rises and what that says about the model's state inputs. The plotted values alone cannot establish why one particular action changed.
 
 ## 5:20–7:00 · Live demonstration
 
@@ -33,13 +35,13 @@ Explain the feasible/scored counts and use the two printed alternatives to show 
 
 In the default replay, decision 170 scores all nine feasible pairs. For task T380, the actor chooses VM_C1. The child forecast on that option includes a 41.7-second occupancy penalty, yet has a lower projected latest child completion delay than the displayed VM_F3 alternative. Show the logits alongside the forecast. The learned score includes all pair inputs and uses the four current weights.
 
-If asked to regenerate a schedule from the model, use the deterministic-inference command in `START_HERE.md`. If running the demonstration offline, show the saved artifact `submission/demo-output.txt`.
+If asked to regenerate a schedule from the model, use the deterministic-inference command in `START_HERE.md`. If running the demonstration offline, show the saved artifact `pressure-results/submission-2026-11-30/demo-output.txt`.
 
 ## 7:00–10:15 · What the experiments found
 
-Show manuscript page 6 or `submission/figures/paper-comparison.png`. Explain 30 independent synthetic DAGs and three fixed Pegasus topologies with five seeds each. Report 20 episodes per trained run, then deterministic evaluation.
+Show manuscript page 6 or `pressure-results/submission-2026-11-30/figures/paper-comparison.png`. Explain 30 independent synthetic DAGs and three fixed Pegasus topologies with five seeds each. Report 20 episodes per trained run, then deterministic evaluation.
 
-Show the ablation chart. Discuss the comparison with the simpler forecast first. Next show what happens when the actor lacks forecasts, when weights stay fixed, and when the actor is initialized without learning. Select one outcome that favored the full method and one that favored a control from the actual tables. Use the sign legend and check the numeric effect and confidence interval in `submission/ablation_paired_stats.csv`.
+Show the ablation chart. Discuss the comparison with the simpler forecast first. Next show what happens when the actor lacks forecasts, when weights stay fixed, and when the actor is initialized without learning. Select one outcome that favored the full method and one that favored a control from the actual tables. Use the sign legend and check the numeric effect and confidence interval in `pressure-results/submission-2026-11-30/ablation_paired_stats.csv`.
 
 Explain the forecast error chart on page 8. Its measured target is direct-child completion under a bounded earliest-finish continuation. The reported errors are conditional on the children becoming observable within the rollout budget. The full actor itself makes no hypothetical simulator calls while scheduling.
 

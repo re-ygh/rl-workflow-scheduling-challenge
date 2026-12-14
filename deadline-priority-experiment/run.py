@@ -20,7 +20,7 @@ from benchmark.batch_validate import evaluation_plan
 from scheduler import Actor, Features, METRICS, VARIANTS, softmax
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT = ROOT / "submission"
+DEFAULT = ROOT / "pressure-results" / "submission-2026-11-30"
 
 
 def episode(env, features, actor, training, trace=None, diagnostics=None, *, tardiness_reward="assignment"):

@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: deadline-priority-experiment
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -B -m unittest discover -s tests -v
+      - run: python -B -m unittest opportunity48.test_policy opportunity48.test_cycle opportunity48.test_horizons -v
+      - run: python -B smoke_test.py
+      - run: python -B -m benchmark.batch_validate --schedules submission/schedules --output /tmp/validated_metrics.csv
+      - run: cmp /tmp/validated_metrics.csv submission/validated_metrics.csv

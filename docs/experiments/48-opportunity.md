@@ -4,13 +4,13 @@
 
 در پوشهٔ deadline-priority-experiment با Python 3.10.2 و NumPy 2.0.2:
 
-~~~powershell
-$env:OPENBLAS_NUM_THREADS=1
-python -B -m opportunity48.run --dev --out C:/Users/Acer/rl48-evidence/dev --workers 5
-python -B -m opportunity48.run --out C:/Users/Acer/rl48-evidence/official --workers 6
+~~~bash
+export OPENBLAS_NUM_THREADS=1   # PowerShell: $env:OPENBLAS_NUM_THREADS=1
+python -B -m opportunity48.run --dev --out ../local-runs/e48/dev --workers 5
+python -B -m opportunity48.run --out ../local-runs/e48/official --workers 6
 ~~~
 
-در توسعه برای دو گراف dev_300_47001 و dev_300_47008 بذرهای ۴۸۰۰۰ و ۴۸۰۰۱ و ۳ اپیزود برای هر نسخهٔ آموزشی به کار رفت. هر ۱۰ اجرا بازپخش شد. وزن اولیه از ۱۵۳۶ اپیزود آزمایش ۴۷ آمده است. پروتکل رسمی شامل ۱۰ گراف در هر گروه مصنوعی، بذر ۴۲ به‌اضافهٔ ۱۰۰۰ ضربدر شمارهٔ تکرار از صفر، و پنج بذر اول همین دنباله روی هر سه گراف علمی است. برای هر کدام از چهار نسخهٔ آموزشی، یک اجرای minimum-EFT برای مقیاس و ۲۰ اپیزود در نظر گرفته شد. کنترل آموزش‌ندیده وزن تصادفی دارد. زمان اتمام، انرژی، هزینه و دیرکرد جدا تحلیل می‌شوند. [تنظیمات ثابت](48-opportunity/protocol.json). محل شواهد خام C:/Users/Acer/rl48-evidence/official است.
+در توسعه برای دو گراف dev_300_47001 و dev_300_47008 بذرهای ۴۸۰۰۰ و ۴۸۰۰۱ و ۳ اپیزود برای هر نسخهٔ آموزشی به کار رفت. هر ۱۰ اجرا بازپخش شد. وزن اولیه از ۱۵۳۶ اپیزود آزمایش ۴۷ آمده است. پروتکل رسمی شامل ۱۰ گراف در هر گروه مصنوعی، بذر ۴۲ به‌اضافهٔ ۱۰۰۰ ضربدر شمارهٔ تکرار از صفر، و پنج بذر اول همین دنباله روی هر سه گراف علمی است. برای هر کدام از چهار نسخهٔ آموزشی، یک اجرای minimum-EFT برای مقیاس و ۲۰ اپیزود در نظر گرفته شد. کنترل آموزش‌ندیده وزن تصادفی دارد. زمان اتمام، انرژی، هزینه و دیرکرد جدا تحلیل می‌شوند. [تنظیمات ثابت](48-opportunity/protocol.json). شواهد خام اجرای اصلی پس از اجرای دستور بالا در `local-runs/e48/official` ساخته می‌شوند.
 
 ## نتیجهٔ آموزش و بازپخش
 
@@ -33,6 +33,6 @@ python -B -m opportunity48.run --out C:/Users/Acer/rl48-evidence/official --work
 
 [تحلیل ثابت](48-opportunity/analysis/groups.csv) · [تحلیل انتخاب مجدد](48-opportunity/exploratory/groups.csv) · [تفاوت‌های زوجی](48-opportunity/analysis/paired.csv) · [هشت گراف تازه](48-opportunity/fresh.csv) · [کران با ارفاق گرد کردن](48-opportunity/bounds.csv) · [دستور بازتولید](48-opportunity/README.md) · [مقاله](48-opportunity/manuscript.pdf) · [دمو](48-opportunity/demo.html)
 
-داده‌های حجیم در C:/Users/Acer/rl48-evidence نگهداری شده است. پوشهٔ official شامل اجرای ثابت و کنترل‌ها، exploratory شامل بازپخش انتخاب جدید و fresh شامل گراف‌های جدید است. بستهٔ تحویل ۴۵ خروجی اکتشافی را جدا از شواهد خام نگه می‌دارد.
+شواهد خام حجیم (همهٔ نسخه‌های کنترل با لاگ کامل) به‌دلیل حجم در مخزن نیستند و با دستورهای بالا دوباره ساخته می‌شوند. پوشهٔ official شامل اجرای ثابت و کنترل‌ها، exploratory شامل بازپخش انتخاب جدید و fresh شامل گراف‌های جدید است. بستهٔ تحویل ۴۵ خروجی اکتشافی را جدا از شواهد خام نگه می‌دارد.
 
 [بستهٔ تحویل با ۴۵ زمان‌بندی، مدل‌ها و لاگ تصمیم‌ها](48-opportunity/Workflow-48.zip) · [هش SHA-256](48-opportunity/Workflow-48.sha256)
