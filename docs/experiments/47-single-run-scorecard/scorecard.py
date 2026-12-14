@@ -38,7 +38,7 @@ def read(path, arm=None, instance=None):
 
 
 def sources():
-    yield "teammate_baseline", read(EXP / "submission/validated_metrics.csv")
+    yield "teammate_baseline", read(EXP / "pressure-results/submission-2026-11-30/validated_metrics.csv")
     yield "deadline_priority", read(EXP / "deadline-results/validated_metrics.csv")
     rt = EXP / "reward-timing-results/official/runs.csv"
     yield "reward_assignment", read(rt, "assignment")

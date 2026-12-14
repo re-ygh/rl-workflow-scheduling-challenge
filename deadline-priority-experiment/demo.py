@@ -13,7 +13,7 @@ SAMPLE = "s2_big_tasks750_vms7_ccr1p0_rep1__seed42"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--schedule", default=SAMPLE, help="Schedule stem without .csv")
-    parser.add_argument("--output", type=Path, default=ROOT / "submission")
+    parser.add_argument("--output", type=Path, default=ROOT / "pressure-results" / "submission-2026-11-30")
     options = parser.parse_args()
     name = options.schedule
     instance = name.rsplit("__seed", 1)[0]
