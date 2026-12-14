@@ -41,6 +41,7 @@ python -B -m benchmark.batch_validate --schedules submission/schedules --output 
 | مسیر | محتوا |
 |---|---|
 | [بستهٔ نهایی تحویل](deadline-priority-experiment/submission/README.md) | ۴۵ زمان‌بندی معتبر، مدل‌ها، لاگ تصمیم‌ها، ممیزی و منشأ هر گروه |
+| [مقالهٔ نهایی](docs/manuscript/manuscript-final.pdf) و [راهنمای دفاع](docs/defense/README.md) | مقالهٔ ۱۱صفحه‌ای انگلیسی با بخش الحاقی آزمایش‌های ۴۹ و ۵۰، و زمان‌بندی ارائه |
 | [وضعیت تحویل](docs/PROJECT_STATUS.md) و [پیشرفت پروژه](docs/PROGRESS.md) | پاس‌شده‌ها، موارد باز و تاریخچهٔ تغییرات |
 | [فهرست آزمایش‌ها](docs/experiments/README.md) | روش‌ها، دستورها و شواهد آزمایش‌ها |
 | [آزمایش ۴۸](docs/experiments/48-opportunity.md) · [۴۹](docs/experiments/49-cost-floor.md) · [۵۰](docs/experiments/50-reward-timing-actor.md) | بازیگر تطبیقی، جست‌وجوی کف هزینه و آزمون زمان ثبت پاداش دیرکرد |
