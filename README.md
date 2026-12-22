@@ -1,4 +1,10 @@
-# زمان‌بندی گردش کار با یادگیری تقویتی
+# RL Workflow Scheduling Challenge
+
+A university research project exploring reinforcement-learning-based workflow scheduling across makespan, energy, cost and tardiness. The Persian report below documents benchmarks, experimental results and limitations, including post-hoc method selection and pending paired statistical validation.
+
+[Engineering portfolio](https://rezayaghoubi.site/)
+
+## فارسی | Persian documentation
 
 این مخزن برای Research Challenge 02 درس مبانی رایانش توزیع‌شده است. زمان‌بند رویدادمحور در هر تصمیم یک جفت «کار آماده، ماشین آزاد» را انتخاب می‌کند. چهار معیار خروجی، زمان اتمام، انرژی، هزینه و دیرکرد کل کارها هستند. [صورت تمرین](docs/course/RL_Research_Challenge.pdf) · [پروتکل ارزیابی](docs/course/BENCHMARK_PROTOCOL.md)
 
