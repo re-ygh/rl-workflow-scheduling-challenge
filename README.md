@@ -29,31 +29,29 @@ A university research project exploring reinforcement-learning-based workflow sc
 
 ## اجرا و بازپخش
 
-آزمون‌ها و اجرای نمونه از پوشهٔ کد، با Python 3.10 تا 3.12:
+بستهٔ نهایی تحویل در [`deadline-priority-experiment/submission`](deadline-priority-experiment/submission/README.md) است: ۴۵ زمان‌بندی، مدل‌ها، دفتر آموزش، لاگ کامل تصمیم‌ها و جدول ممیزی. آزمون‌ها، اجرای نمونه و اعتبارسنجی همین بسته از پوشهٔ کد، با Python 3.10 تا 3.13 (اجراهای ثبت‌شده با 3.10.2 و 3.13 انجام شده‌اند):
 
-```powershell
+```bash
 cd deadline-priority-experiment
 python -m pip install -r requirements.txt
 python -B -m unittest discover -s tests -v
+python -B -m unittest opportunity48.test_policy opportunity48.test_cycle opportunity48.test_horizons
 python -B smoke_test.py
+python -B -m benchmark.batch_validate --schedules submission/schedules --output submission/validated_metrics.csv
 ```
 
-برای بازپخش بستهٔ ترکیبی با ارزیاب رسمی، از همان پوشه اجرا کنید:
-
-```powershell
-$replay = Join-Path ([System.IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
-Expand-Archive -LiteralPath ../docs/experiments/49-cost-floor/combined/schedules.zip -DestinationPath $replay
-python -B -m benchmark.batch_validate --schedules $replay --output "$replay/validated_metrics.csv"
-```
+خروجی مورد انتظار `VALIDATED 45 / 45` است. در PowerShell فقط `cd` و `python` همین دستورها کافی‌اند. ساخت دوبارهٔ بسته از مدل‌ها در [راهنمای بسته](deadline-priority-experiment/submission/README.md#rebuild-this-folder) آمده است.
 
 ## راهنمای مخزن
 
 | مسیر | محتوا |
 |---|---|
+| [بستهٔ نهایی تحویل](deadline-priority-experiment/submission/README.md) | ۴۵ زمان‌بندی معتبر، مدل‌ها، لاگ تصمیم‌ها، ممیزی و منشأ هر گروه |
+| [مقالهٔ نهایی](docs/manuscript/manuscript-final.pdf) و [راهنمای دفاع](docs/defense/README.md) | مقالهٔ ۱۱صفحه‌ای انگلیسی با بخش الحاقی آزمایش‌های ۴۹ و ۵۰، و زمان‌بندی ارائه |
 | [وضعیت تحویل](docs/PROJECT_STATUS.md) و [پیشرفت پروژه](docs/PROGRESS.md) | پاس‌شده‌ها، موارد باز و تاریخچهٔ تغییرات |
 | [فهرست آزمایش‌ها](docs/experiments/README.md) | روش‌ها، دستورها و شواهد آزمایش‌ها |
 | [آزمایش ۴۸](docs/experiments/48-opportunity.md) · [۴۹](docs/experiments/49-cost-floor.md) · [۵۰](docs/experiments/50-reward-timing-actor.md) | بازیگر تطبیقی، جست‌وجوی کف هزینه و آزمون زمان ثبت پاداش دیرکرد |
 | [مرجع درس](docs/COURSE_REFERENCE.md) و [ممیزی موعد Montage](docs/MONTAGE_DEADLINE_COMPARISON.md) | حدود مقایسه با DAQ‑TORL و بازسازی موعدهای کالیبره |
 | [شبیه‌ساز](deadline-priority-experiment/benchmark/) · [داده‌ها](deadline-priority-experiment/data/) · [موعدها](deadline-priority-experiment/deadlines/) | اجزای بنچمارک و [هش فایل‌های انتشار](docs/course/RELEASE_SHA256.csv) |
 | [مقاله‌های مرتبط](docs/papers/README.md) و [مسیر پژوهش](docs/RESEARCH_ROADMAP.md) | منابع و سابقهٔ تصمیم‌های پژوهشی |
-| [نسخهٔ پایه](deadline-priority-experiment/START_HERE.md) و [پژوهش مواجهه با دیرکرد](deadline-priority-experiment/pressure-results/README.md) | خروجی‌های پیشین، [اسلاید دفاع](deadline-priority-experiment/pressure-results/delivery/defense.pdf) و [راهنمای بازتولید](docs/REPRODUCE_QUEUE.md) |
+| [نسخهٔ پایه](deadline-priority-experiment/START_HERE.md) و [پژوهش مواجهه با دیرکرد](deadline-priority-experiment/pressure-results/README.md) | خروجی‌های پیشین، [اسلاید دفاع مطالعهٔ پیشین](deadline-priority-experiment/pressure-results/delivery/defense.pdf) و [راهنمای بازتولید](docs/REPRODUCE_QUEUE.md) |

@@ -1,5 +1,7 @@
 # Scientific defense and live replay
 
+> **Archived (2026-12-07).** This guide belongs to the earlier pressure study. The defense for the final 24-of-24 submission is in [`defense/README.md`](defense/README.md).
+
 Use the PDF slide deck in deadline-priority-experiment/pressure-results/delivery. The complete talk takes about 12 minutes including the demonstration.
 
 | Time | Slide | Speaking notes |

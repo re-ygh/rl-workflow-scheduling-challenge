@@ -18,7 +18,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "baseline-waiting.csv")
     args = parser.parse_args()
-    baseline = ROOT / "submission"
+    baseline = ROOT / "pressure-results" / "submission-2026-11-30"
 
     result = []
     for run in read_rows(baseline / "validated_metrics.csv"):

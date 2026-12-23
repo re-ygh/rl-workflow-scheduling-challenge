@@ -15,7 +15,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=ROOT / "deadline-results")
     args = parser.parse_args()
-    with (ROOT / "submission" / "validated_metrics.csv").open(newline="", encoding="utf-8") as source:
+    with (ROOT / "pressure-results" / "submission-2026-11-30" / "validated_metrics.csv").open(newline="", encoding="utf-8") as source:
         baseline = list(csv.DictReader(source))
     if len(baseline) != 45:
         raise ValueError("Expected all 45 archived benchmark results")
